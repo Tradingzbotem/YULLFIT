@@ -1,0 +1,34 @@
+/* app/globals.css */
+@import "tailwindcss";
+
+:root {
+  --page-bg: #ffffff;
+  /* biel */
+  --page-bg-alt: #f8fafb;
+  /* śnieżno‑kościowy */
+  --muted: #6b7280;
+  /* gray-500 */
+}
+
+
+html,
+body {
+  height: 100%;
+}
+
+
+/* Domyślne tła sekcji */
+.section {
+  background: var(--page-bg);
+}
+
+.section-alt {
+  background: var(--page-bg-alt);
+}
+
+
+/* Fallback tła hero, gdy brak pliku /public/hero.jpg */
+.hero-fallback-bg {
+  background-image: radial-gradient(1200px 400px at 50% 30%, rgba(0, 0, 0, 0.06), transparent),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.03), transparent);
+}
