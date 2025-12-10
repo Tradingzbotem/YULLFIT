@@ -1,0 +1,35 @@
+{
+  "title": "YullFit Level 1 – Module 3: Strength‑Training Principles",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Strength (resistance) training uses external resistance — such as body‑weight, free weights, resistance bands or machines — to stimulate muscles. When performed correctly it increases muscular strength, builds lean tissue, strengthens bones and connective tissues, and supports metabolism. Health agencies recommend including muscle‑strengthening activities for all major muscle groups at least two days per week. Although this module focuses on safe strength training for health and fitness, the same principles also apply to athletes.</p>"
+    },
+    {
+      "id": "progressive-overload",
+      "title": "Progressive overload",
+      "content": "<p>Your muscles and nervous system adapt to the stress of exercise. Progress is fast at first, but repeating the same workout with the same load eventually stops producing results. To keep improving you must gradually increase the demand placed on the body — this is the principle of progressive overload. Most guidance suggests raising load, volume or difficulty by only 2–5% per week.</p><ul><li>Adding a small amount of weight or resistance.</li><li>Performing additional repetitions or sets with the same weight.</li><li>Decreasing rest periods between sets.</li><li>Changing the tempo (e.g., slower eccentric phase).</li><li>Increasing the range of motion (when safe) or the movement’s complexity.</li></ul><p>Make changes slowly so bones, muscles and connective tissues can adapt. Sudden or large increases in load can lead to poor form and injury.</p>"
+    },
+    {
+      "id": "technique-safety",
+      "title": "Technique and safety",
+      "content": "<ol><li><strong>Warm up before lifting.</strong> Spend 5–10 minutes on light aerobic activity and dynamic mobility.</li><li><strong>Start light and focus on form.</strong> Choose a weight you can control for 12–15 reps. Keep alignment and move smoothly; stop if form breaks down.</li><li><strong>Use full range of motion</strong> where possible, but avoid forcing joints into uncomfortable positions.</li><li><strong>Breathe.</strong> Exhale on exertion (when lifting), inhale on the lowering phase; avoid breath‑holding.</li><li><strong>Progress gradually.</strong> Increase weight, reps or sets modestly (about 2–5% per week). If you can’t maintain form, reduce the load.</li><li><strong>Rest between sessions.</strong> Allow at least 48 hours between sessions for the same muscle group.</li><li><strong>Seek instruction.</strong> If unsure about an exercise, consult a qualified trainer or reputable sources.</li></ol>"
+    },
+    {
+      "id": "compound-lifts",
+      "title": "Compound movements and major muscle groups",
+      "content": "<ul><li><strong>Squat.</strong> Quadriceps, gluteus maximus, hamstrings, core.</li><li><strong>Deadlift.</strong> Gluteus maximus, hamstrings, spinal erectors (lower back), core.</li><li><strong>Bench press.</strong> Pectoralis major (chest), deltoids (shoulders), triceps.</li><li><strong>Overhead press.</strong> Deltoids, triceps, upper back.</li><li><strong>Row (bent‑over, seated, etc.).</strong> Latissimus dorsi, rhomboids, biceps.</li></ul><p>Because skeletal muscles act in pairs across joints — when one shortens, the opposing muscle lengthens — training opposing groups (e.g., chest and back, quadriceps and hamstrings) helps maintain balanced strength and joint stability.</p>"
+    },
+    {
+      "id": "injury-recovery",
+      "title": "Injury prevention and recovery",
+      "content": "<ul><li>Warm up and cool down at each session.</li><li>Listen to your body. Sharp pain or persistent soreness means reduce intensity or rest. DOMS after new/intense work is normal and should fade in a few days.</li><li>Cross‑train with aerobic exercise, flexibility and mobility work to support joint health.</li><li>Maintain good posture in daily life and training; strengthen the core to support the spine.</li><li>Stay hydrated and follow a balanced diet to provide recovery nutrients.</li><li>Get enough sleep — many repair processes occur during deep sleep.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Strength training is a key component of overall fitness that builds muscle, supports bone health and improves function. Keep progressing by applying progressive overload (about 2–5% per week), prioritising correct technique, balancing opposing muscle groups, allowing adequate recovery and listening to your body. Consistency and gradual progression will help you build strength safely and effectively.</p>"
+    }
+  ]
+}

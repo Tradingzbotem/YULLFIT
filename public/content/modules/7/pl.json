@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 7: Planowanie posiłków i czytanie etykiet",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Planowanie posiłków z wyprzedzeniem i rozumienie etykiet żywności ułatwia utrzymanie zbilansowanej diety i wspiera trening. W tym module poznasz Talerz Zdrowego Odżywiania oraz nauczysz się czytać etykiety, aby kontrolować porcje, kalorie i kluczowe składniki odżywcze.</p>"
+    },
+    {
+      "id": "plate-portion",
+      "title": "Talerz zdrowego odżywiania i kontrola porcji",
+      "content": "<p>Talerz Zdrowego Odżywiania (Harvard T.H. Chan) to prosty przewodnik wizualny, który kładzie nacisk na jakość diety i proporcje.</p><ul><li><strong>Połowa talerza — warzywa i owoce.</strong> Około 1/2 talerza. Dbaj o różnorodność. Ziemniaki nie wliczają się ze względu na wpływ na glikemię.</li><li><strong>1/4 talerza — pełne ziarna.</strong> Chleb pełnoziarnisty, jęczmień, quinoa, owies, brązowy ryż. Powodują mniejszy wzrost glukozy i insuliny niż zboża rafinowane.</li><li><strong>1/4 talerza — zdrowe białko.</strong> Ryby, drób, rośliny strączkowe, orzechy. Ogranicz czerwone mięso; unikaj mięsa przetworzonego (bekon, kiełbasa).</li><li><strong>Zdrowe oleje.</strong> Umiarkowanie używaj olejów roślinnych (oliwa, rzepakowy, sojowy, kukurydziany, słonecznikowy, arachidowy). Unikaj częściowo utwardzonych olejów (tłuszcze trans).</li><li><strong>Pij wodę lub niesłodzone napoje.</strong> Woda, herbata lub kawa bez cukru. Zrezygnuj ze słodzonych napojów; ogranicz mleko/produkty mleczne do 1–2 porcji/dzień; sok w małej ilości. Aktywność fizyczna wspiera kontrolę masy.</li></ul><p>To wartości przybliżone — talerz pokazuje proporcje, a nie ścisłe normy.</p>"
+    },
+    {
+      "id": "portion-sizes",
+      "title": "Wielkość porcji i porcje",
+      "content": "<ul><li><strong>Sprawdzaj wielkość porcji.</strong> Informacje na etykiecie dotyczą jednej porcji; opakowanie może zawierać kilka. Przelicz, jeśli jesz więcej niż jedną.</li><li><strong>Mniejsze naczynia.</strong> Jedzenie z mniejszego talerza/miski pomaga ograniczyć porcje.</li><li><strong>Dziel porcje w restauracji.</strong> Podziel się posiłkiem lub poproś o połowę porcji.</li></ul>"
+    },
+    {
+      "id": "labels",
+      "title": "Czytanie etykiet żywności",
+      "content": "<ul><li><strong>Wielkość porcji i kalorie.</strong> Sprawdź porsję i liczbę porcji. Kalorie dotyczą jednej porcji — pomnóż przez liczbę porcji, które zjesz.</li><li><strong>Tłuszcze: całkowity, nasycone, trans.</strong> Wybieraj niską zawartość nasyconych i trans. WHO: tłuszcz ogółem <30% energii, nasycone <10%, trans <1%.</li><li><strong>Węglowodany, błonnik i cukry.</strong> Zwróć uwagę na błonnik; ograniczaj cukry dodane/wolne. WHO: wolne cukry <10% energii (najlepiej <5%).</li><li><strong>Białko.</strong> Wybieraj chude źródła, w tym ryby, drób oraz rośliny strączkowe i orzechy.</li><li><strong>Sód (sól).</strong> WHO zaleca <5 g soli/dzień (~2 000 mg sodu). Sprawdzaj sód na porcję i wybieraj produkty o niższej zawartości.</li><li><strong>% Dziennej Wartości (%DV).</strong> Dla diety 2 000 kcal: ≤5% DV to mało, ≥20% DV — dużo. Używaj do porównywania.</li><li><strong>Składniki.</strong> W kolejności malejącej masy. Unikaj produktów, gdzie cukier, zboża rafinowane lub tłuszcze nasycone są wysoko na liście.</li></ul>"
+    },
+    {
+      "id": "meal-prep",
+      "title": "Wskazówki do meal‑prepu",
+      "content": "<ul><li><strong>Planuj tygodniowe menu</strong> w oparciu o Talerz.</li><li><strong>Lista zakupów.</strong> Skup się na warzywach/owocach, pełnych ziarnach i chudych białkach.</li><li><strong>Przygotuj składniki z wyprzedzeniem.</strong> Myj/kroisz warzywa, gotuj ziarna/strączki, porcjuj białka.</li><li><strong>Pakuj zbilansowane lunchboxy.</strong> Połowa warzywa/owoce, 1/4 pełne ziarna, 1/4 białko + zdrowe tłuszcze (np. orzechy, nasiona).</li><li><strong>Rotuj przepisy.</strong> Co tydzień nowe przepisy, różne kuchnie i sezonowość.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑dniowy plan działania",
+      "content": "<ul><li><strong>Tydzień 1:</strong> 3‑dniowy dziennik. Zastosuj Talerz do min. jednego posiłku/dzień i notuj porcje. Sprawdzaj na etykietach cukier, sól i tłuszcze nasycone.</li><li><strong>Tydzień 2:</strong> Zaplanuj posiłki i listę zakupów. Przygotuj ≥2 zbilansowane przepisy; pakuj zdrowe przekąski (orzechy, owoce, krojone warzywa). Regularnie czytaj etykiety.</li><li><strong>Tydzień 3:</strong> Dwa nowe zdrowe przepisy (np. roślinny lub rybny). Kontynuuj Talerz, kontroluj porcje i informacje z etykiet. Przygotuj przekąski z wyprzedzeniem.</li><li><strong>Tydzień 4:</strong> Gotuj na zapas i porcjuj. Przejrzyj dziennik i wyznacz nowe cele. Podziel się planem z bliskimi lub społecznością.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Planowanie posiłków i czytanie etykiet wspiera zdrowsze wybory. Talerz Zdrowego Odżywiania: połowa warzywa/owoce, 1/4 pełne ziarna, 1/4 białko, z niewielkim dodatkiem zdrowych olejów. Etykiety pomagają monitorować cukry, sól i tłuszcze zgodnie z zaleceniami WHO. Przygotowując posiłki z wyprzedzeniem i realizując 30‑dniowy plan, budujesz trwałe nawyki wspierające zdrowie i trening.</p>"
+    }
+  ]
+}

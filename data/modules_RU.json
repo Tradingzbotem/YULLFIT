@@ -1,0 +1,82 @@
+[
+  {
+    "id": "module1",
+    "title": "Введение в здоровый образ жизни",
+    "language": "RU",
+    "slug": "vvedenie",
+    "quizId": "quiz_module1_RU",
+    "order": 1
+  },
+  {
+    "id": "module2",
+    "title": "Опорно‑двигательный аппарат и биомеханика",
+    "language": "RU",
+    "slug": "oporno-dvigatelnyi-biomehanika",
+    "quizId": "quiz_module2_RU",
+    "order": 2
+  },
+  {
+    "id": "module3",
+    "title": "Силовые тренировки",
+    "language": "RU",
+    "slug": "silovye-trenirovki",
+    "quizId": "quiz_module3_RU",
+    "order": 3
+  },
+  {
+    "id": "module4",
+    "title": "Функциональные тренировки и мобильность",
+    "language": "RU",
+    "slug": "funkcionalnye-trenirovki-mobilnost",
+    "quizId": "quiz_module4_RU",
+    "order": 4
+  },
+  {
+    "id": "module5",
+    "title": "Кардио‑ и метаболические тренировки",
+    "language": "RU",
+    "slug": "kardio-metabolicheskie-trenirovki",
+    "quizId": "quiz_module5_RU",
+    "order": 5
+  },
+  {
+    "id": "module6",
+    "title": "Основы диетологии",
+    "language": "RU",
+    "slug": "osnovy-dietologii",
+    "quizId": "quiz_module6_RU",
+    "order": 6
+  },
+  {
+    "id": "module7",
+    "title": "Планирование питания и чтение этикеток",
+    "language": "RU",
+    "slug": "planirovanie-pitaniya-etiketki",
+    "quizId": "quiz_module7_RU",
+    "order": 7
+  },
+  {
+    "id": "module8",
+    "title": "Восстановление и сон",
+    "language": "RU",
+    "slug": "vosstanovlenie-son",
+    "quizId": "quiz_module8_RU",
+    "order": 8
+  },
+  {
+    "id": "module9",
+    "title": "Оценка и диагностика прогресса",
+    "language": "RU",
+    "slug": "ocenka-diagnostika-progressa",
+    "quizId": "quiz_module9_RU",
+    "order": 9
+  },
+  {
+    "id": "module10",
+    "title": "Сводка и личный план",
+    "language": "RU",
+    "slug": "svodka-lichnyi-plan",
+    "quizId": "quiz_module10_RU",
+    "order": 10
+  }
+]

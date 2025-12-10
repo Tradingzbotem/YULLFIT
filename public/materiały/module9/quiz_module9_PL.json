@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Jaki jest główny cel wykonywania ocen sprawności na początku programu treningowego?",
+    "options": [
+      "Aby określić dokładną liczbę spalonych kalorii",
+      "Aby uzyskać diagnozę lekarską",
+      "Aby ustalić punkt wyjścia i realistyczne cele",
+      "Aby zastąpić regularne treningi"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Która formuła służy do obliczania wskaźnika masy ciała (BMI)?",
+    "options": [
+      "Masa (kg) ÷ wzrost (m)",
+      "Masa (kg) ÷ wzrost (m)^2",
+      "Wzrost (m) ÷ masa (kg)",
+      "Masa (lb) × wzrost (in)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zgodnie z wytycznymi zdrowotnymi zwiększone ryzyko dla mężczyzn występuje przy obwodzie talii powyżej ______.",
+    "options": [
+      "80 cm",
+      "94 cm",
+      "35 cali",
+      "89 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki zakres tętna spoczynkowego uważa się za prawidłowy dla większości dorosłych?",
+    "options": [
+      "20–40 uderzeń na minutę",
+      "60–100 uderzeń na minutę",
+      "110–140 uderzeń na minutę",
+      "140–180 uderzeń na minutę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie poprawnie opisuje test pompek?",
+    "options": [
+      "Mierzy maksymalny jednorazowy ciężar przy użyciu sztangi",
+      "Mierzy siłę górnych partii ciała i wytrzymałość z użyciem masy własnej",
+      "Mierzy elastyczność barków",
+      "Mierzy wytrzymałość układu krążenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Według Mayo Clinic dobry wynik pompek dla 25‑letniego mężczyzny to:",
+    "options": [
+      "10 pompek",
+      "28 pompek",
+      "40 pompek",
+      "5 pompek"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki jest cel testu przysiadu z masą własną?",
+    "options": [
+      "Wykonać co najmniej 10 przysiadów w 30 sekund",
+      "Więcej niż 30 przysiadów w ciągu jednej minuty",
+      "Dokładnie 50 przysiadów w dwie minuty",
+      "Wykonywać przysiady aż do wyczerpania"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test deski ocenia:",
+    "options": [
+      "Siłę dolnych partii ciała",
+      "Siłę i wytrzymałość mięśni głębokich",
+      "Wytrzymałość sercowo‑naczyniową",
+      "Elastyczność barków"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak długo początkujący powinien dążyć do utrzymania pozycji deski?",
+    "options": [
+      "5 sekund",
+      "15 sekund",
+      "30 sekund",
+      "Około minuty"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Test stepowy polega na:",
+    "options": [
+      "Biegu pod górę przez trzy minuty",
+      "Wchodzeniu i schodzeniu z podestu o wysokości 30 cm w ustalonym tempie",
+      "Wykonywaniu jak największej liczby podskoków",
+      "Utrzymywaniu pozycji przysiadu na stopniu przez minutę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test skłonu w siadzie przede wszystkim mierzy:",
+    "options": [
+      "Wytrzymałość górnych partii ciała",
+      "Elastyczność mięśni tylnej części uda i dolnego odcinka pleców",
+      "Wytrzymałość sercowo‑naczyniową",
+      "Siłę barków"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co ocenia test zasięgu ramion?",
+    "options": [
+      "Siłę łydek",
+      "Mobilność bioder",
+      "Elastyczność i mobilność barków",
+      "Siłę chwytu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas oceny przysiadu z kijkiem nad głową ograniczenia mobilności może sygnalizować:",
+    "options": [
+      "Kolana poruszające się w linii prostej nad palcami",
+      "Odrywanie pięt od podłoża lub schodzenie się kolan do środka",
+      "Utrzymanie neutralnego kręgosłupa przez cały ruch",
+      "Schodzenie poniżej równoległej pozycji"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak często należy powtarzać samoocenę wyników?",
+    "options": [
+      "Codziennie",
+      "Co sześć miesięcy",
+      "Co cztery tygodnie",
+      "Tylko raz w roku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dlaczego zdjęcia postępów są przydatne?",
+    "options": [
+      "Pozwalają edytować zdjęcia w mediach społecznościowych",
+      "Dostarczają wizualnych dowodów zmian sylwetki i postawy",
+      "Zastępują pomiary liczbowe",
+      "Są obowiązkowe w każdym programie fitness"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Na czym skupia się 4. tydzień 30‑dniowego planu?",
+    "options": [
+      "Tylko na testach elastyczności",
+      "Na powtórzeniu wszystkich pomiarów i wyznaczeniu nowych celów",
+      "Na zmniejszeniu spożycia wody",
+      "Na całkowitym pominięciu ćwiczeń"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wysoki obwód talii wiąże się ze zwiększonym ryzykiem:",
+    "options": [
+      "Wyłącznie zwykłych przeziębień i grypy",
+      "Chorób serca i cukrzycy typu 2",
+      "Poprawy wyników sportowych",
+      "Dłuższego snu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test stepowy ocenia poziom sprawności poprzez pomiar:",
+    "options": [
+      "Prędkości marszu po schodach",
+      "Tętna podczas regeneracji po wysiłku",
+      "Spalonej liczby kalorii",
+      "Elastyczności bioder"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zapisując wyniki w aplikacji lub arkuszu kalkulacyjnym możesz:",
+    "options": [
+      "Ukryć swoje postępy przed sobą",
+      "Zobaczyć trend i monitorować wyniki w czasie",
+      "Zastąpić potrzebę ocen",
+      "Przybrać na wadze"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie o obszarze „ocena i diagnostyka” jest prawdziwe?",
+    "options": [
+      "Całkowicie unika planowania",
+      "Opiera się na zaleceniach naukowych",
+      "Bazuje tylko na zgadywaniu",
+      "Ignoruje bezpieczeństwo"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaka jest dobra częstotliwość początkowa dla „ocena i diagnostyka”?",
+    "options": [
+      "Raz w miesiącu",
+      "2 razy w tygodniu",
+      "Co godzinę",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co wspiera długoterminowe postępy w „ocena i diagnostyka”?",
+    "options": [
+      "Losowe zmiany codziennie",
+      "Stopniowe i mierzalne modyfikacje",
+      "Brak informacji zwrotnej",
+      "Pomijanie odpoczynku"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jakie metryki możesz śledzić w „ocena i diagnostyka”?",
+    "options": [
+      "Tylko niepowiązane nawyki",
+      "Objętość, intensywność lub jakość",
+      "Nic",
+      "Wyłącznie pogodę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Realistyczne okno poprawy w „ocena i diagnostyka” to…",
+    "options": [
+      "Minuty dla każdego",
+      "4–8 tygodni",
+      "1 dzień maks",
+      "Natychmiast"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „częstotliwość”?",
+    "options": [
+      "Należy całkowicie ignorować „częstotliwość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „częstotliwość”",
+      "Opieraj „częstotliwość” na losowych zmianach",
+      "Nigdy nie mierz „częstotliwość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „intensywność”?",
+    "options": [
+      "Należy całkowicie ignorować „intensywność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „intensywność”",
+      "Opieraj „intensywność” na losowych zmianach",
+      "Nigdy nie mierz „intensywność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „objętość”?",
+    "options": [
+      "Należy całkowicie ignorować „objętość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „objętość”",
+      "Opieraj „objętość” na losowych zmianach",
+      "Nigdy nie mierz „objętość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „technika”?",
+    "options": [
+      "Należy całkowicie ignorować „technika”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „technika”",
+      "Opieraj „technika” na losowych zmianach",
+      "Nigdy nie mierz „technika”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „bezpieczeństwo”?",
+    "options": [
+      "Należy całkowicie ignorować „bezpieczeństwo”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „bezpieczeństwo”",
+      "Opieraj „bezpieczeństwo” na losowych zmianach",
+      "Nigdy nie mierz „bezpieczeństwo”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „ocena i diagnostyka” co jest prawidłowe o „progresja”?",
+    "options": [
+      "Należy całkowicie ignorować „progresja”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „progresja”",
+      "Opieraj „progresja” na losowych zmianach",
+      "Nigdy nie mierz „progresja”"
+    ],
+    "correctAnswer": 1
+  }
+]

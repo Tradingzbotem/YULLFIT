@@ -1,0 +1,35 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 3: Zasady treningu siłowego",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Trening siłowy (oporowy) wykorzystuje opór — ciężar własnego ciała, hantle, sztangi, gumy oporowe lub maszyny — aby stymulować mięśnie. Prawidłowo wykonywany zwiększa siłę, buduje beztłuszczową masę, wzmacnia kości i tkanki łączne oraz wspiera metabolizm. Zaleca się, aby dorośli wykonywali ćwiczenia wzmacniające wszystkie główne grupy mięśni co najmniej dwa razy w tygodniu. Choć moduł skupia się na bezpiecznym treningu dla zdrowia i sprawności, te same zasady obowiązują również sportowców.</p>"
+    },
+    {
+      "id": "progressive-overload",
+      "title": "Progresywne przeciążenie",
+      "content": "<p>Mięśnie i układ nerwowy adaptują się do stresu wywołanego ćwiczeniami. Na początku postępy są szybkie, lecz powtarzanie wciąż tego samego treningu z tym samym obciążeniem przestaje przynosić efekty. Aby dalej się rozwijać, stopniowo zwiększaj wymagania — to zasada progresywnego przeciążenia. Większość zaleceń mówi o wzroście ciężaru, objętości lub trudności o około 2–5% tygodniowo.</p><ul><li>Dodawanie niewielkiej masy/oporów.</li><li>Wykonywanie dodatkowych powtórzeń lub serii przy tym samym ciężarze.</li><li>Skracanie przerw między seriami.</li><li>Zmiana tempa (np. wolniejsza faza ekscentryczna).</li><li>Zwiększenie zakresu ruchu (gdy jest to bezpieczne) lub złożoności ruchu.</li></ul><p>Wprowadzaj zmiany powoli, aby kości, mięśnie i tkanki łączne mogły się adaptować. Nagłe duże skoki obciążenia sprzyjają pogorszeniu techniki i urazom.</p>"
+    },
+    {
+      "id": "technique-safety",
+      "title": "Technika i bezpieczeństwo",
+      "content": "<ol><li><strong>Rozgrzewka.</strong> 5–10 minut lekkiej aktywności aerobowej i mobilizacji dynamicznej.</li><li><strong>Zacznij lekko i skup się na formie.</strong> Wybierz ciężar pozwalający na kontrolowane 12–15 powtórzeń; zachowaj ustawienie ciała, ruch płynny; przerwij, jeśli technika się psuje.</li><li><strong>Pełny zakres ruchu</strong> tam, gdzie to możliwe, bez wymuszania niewygodnych pozycji.</li><li><strong>Oddychaj.</strong> Wydech w fazie wysiłku, wdech przy opuszczaniu; nie wstrzymuj oddechu.</li><li><strong>Progresuj stopniowo.</strong> Zwiększaj ciężar/powtórzenia/serie o ok. 2–5% tygodniowo; jeśli forma się sypie, zmniejsz obciążenie.</li><li><strong>Odpoczynek.</strong> Daj tej samej grupie mięśni min. 48 h przerwy między sesjami.</li><li><strong>Instruktaż.</strong> W razie wątpliwości skorzystaj z trenera lub wiarygodnych materiałów.</li></ol>"
+    },
+    {
+      "id": "compound-lifts",
+      "title": "Ćwiczenia złożone i główne grupy mięśni",
+      "content": "<ul><li><strong>Przysiad.</strong> Czworogłowy uda, pośladkowy wielki, dwugłowy uda, core.</li><li><strong>Martwy ciąg.</strong> Pośladkowy wielki, dwugłowy uda, prostowniki grzbietu (dolne plecy), core.</li><li><strong>Wyciskanie na ławce.</strong> Piersiowy większy (klatka), naramienne (barki), tricepsy.</li><li><strong>Wyciskanie nad głową.</strong> Naramienne, tricepsy, górna część pleców.</li><li><strong>Wiosłowanie (opad/siedząc).</strong> Najszerszy grzbietu, równoległoboczne, bicepsy.</li></ul><p>Mięśnie szkieletowe działają parami wokół stawów — gdy jeden mięsień się skraca, przeciwstawny się wydłuża. Trenuj grupy przeciwstawne (np. klatka i plecy, czworogłowy i dwugłowy uda), aby utrzymać równowagę sił i stabilność stawów.</p>"
+    },
+    {
+      "id": "injury-recovery",
+      "title": "Zapobieganie urazom i regeneracja",
+      "content": "<ul><li>Rozgrzewka i schładzanie na każdej sesji.</li><li>Słuchaj ciała — ostry ból lub utrzymująca się bolesność = zmniejsz intensywność lub odpocznij; DOMS po nowym/intensywnym wysiłku jest normalny i mija po kilku dniach.</li><li>Różnicuj trening (aeroby, elastyczność, mobilność) dla zdrowia stawów.</li><li>Utrzymuj prawidłową postawę; wzmacniaj core, aby chronić kręgosłup.</li><li>Nawodnienie i zbilansowana dieta wspierają regenerację.</li><li>Wysypiaj się — wiele procesów naprawczych zachodzi w czasie głębokiego snu.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Trening siłowy to kluczowy element sprawności — buduje mięśnie, wspiera zdrowie kości i poprawia funkcję. Postępuj dzięki progresywnemu przeciążeniu (ok. 2–5% tygodniowo), priorytetowo traktuj poprawną technikę, równoważ rozwój grup przeciwstawnych, dbaj o regenerację i słuchaj ciała. Konsekwencja i stopniowy progres pozwolą bezpiecznie i skutecznie budować siłę.</p>"
+    }
+  ]
+}

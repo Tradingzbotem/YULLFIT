@@ -1,0 +1,192 @@
+[
+  {
+    "question": "Ile minut umiarkowanej aktywności aerobowej tygodniowo zaleca się dorosłym?",
+    "options": [
+      "60 minut",
+      "150 minut",
+      "30 minut",
+      "300 minut"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaką część talerza według Zdrowego Talerza powinny stanowić warzywa i owoce?",
+    "options": [
+      "Jedną czwartą",
+      "Połowę",
+      "Dwie trzecie",
+      "Trzy czwarte"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Większość dorosłych potrzebuje co najmniej ilu godzin snu każdej nocy?",
+    "options": [
+      "5 godzin",
+      "6 godzin",
+      "7 godzin lub więcej",
+      "10 godzin"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Które z poniższych mieści się w zalecanej granicy spożycia wolnych cukrów jako procent całkowitej energii?",
+    "options": [
+      "5–10 %",
+      "15–20 %",
+      "25–30 %",
+      "Powyżej 30 %"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Wytyczne zdrowotne zalecają ograniczenie całkowitego spożycia tłuszczu do jakiego procentu całkowitej energii?",
+    "options": [
+      "10 %",
+      "20 %",
+      "30 %",
+      "40 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "U kobiet zwiększone ryzyko chorób sygnalizuje obwód talii:",
+    "options": [
+      "60 cm",
+      "80 cm lub więcej",
+      "94 cm lub więcej",
+      "102 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który test ocenia siłę i wytrzymałość górnej części ciała?",
+    "options": [
+      "Test stepowy",
+      "Test skłonu w siadzie",
+      "Test pompek",
+      "Test biegu/marszu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Które stwierdzenie o odpoczynku i regeneracji jest prawdziwe?",
+    "options": [
+      "Dorośli mogą funkcjonować na 4 godzinach snu na dobę",
+      "Dni odpoczynku pomagają adaptować się i zapobiegają kontuzjom",
+      "Tylko trening cardio wymaga odpoczynku",
+      "W dni odpoczynku należy unikać jakiegokolwiek ruchu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która zasada pomaga zapobiegać przetrenowaniu?",
+    "options": [
+      "Codzienne trenowanie tej samej grupy mięśni",
+      "Ignorowanie zmęczenia i coraz większe obciążanie",
+      "Planowanie dni odpoczynku i słuchanie swojego ciała",
+      "Dramatyczne zwiększanie intensywności każdego treningu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wybieranie produktów o mniej niż ____% dziennej wartości nasyconego tłuszczu i sodu w porcji wspiera zdrową dietę.",
+    "options": [
+      "5 %",
+      "15 %",
+      "50 %",
+      "75 %"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykładem aktywnej regeneracji jest:",
+    "options": [
+      "Trening interwałowy o wysokiej intensywności",
+      "Oglądanie telewizji na kanapie",
+      "Lekki spacer lub delikatna joga",
+      "Pomijanie snu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Po co robi się zdjęcia postępów?",
+    "options": [
+      "Aby promować nierealistyczne standardy",
+      "Aby wizualnie dokumentować zmiany postawy i składu ciała",
+      "Aby oceniać innych",
+      "Zastąpić wszystkie inne pomiary"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie dotyczące nawodnienia jest prawdziwe?",
+    "options": [
+      "Picie wody jest konieczne tylko w dni treningowe",
+      "Nawodnienie jest ważne dla zdrowia i wydajności",
+      "Nie należy pić wody podczas posiłków",
+      "Nawodnienie nie ma związku z kondycją"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co oznacza termin „aktywna regeneracja”?",
+    "options": [
+      "Całkowity odpoczynek bez ruchu",
+      "Niska intensywność ruchu sprzyjająca regeneracji",
+      "Objadanie się po treningu",
+      "Dodatkowe ciężkie sesje treningowe"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który test mierzy elastyczność mięśni tylnej części uda i dolnego odcinka pleców?",
+    "options": [
+      "Test pompek",
+      "Test stepowy",
+      "Test skłonu w siadzie",
+      "Test deski"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dlaczego warto czytać etykiety produktów?",
+    "options": [
+      "Etykiety mają zdezorientować konsumentów",
+      "Aby porównać składniki i wybrać zdrowsze opcje",
+      "Aby szybciej robić zakupy",
+      "Nie ma żadnej korzyści z czytania etykiet"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który element NIE jest częścią zrównoważonego tygodniowego harmonogramu?",
+    "options": [
+      "Trening siłowy",
+      "Trening cardio i mobilności",
+      "Całkowite unikanie dni odpoczynku",
+      "Odpoczynek i regeneracja"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Które stwierdzenie najlepiej opisuje związek między zarządzaniem stresem a regeneracją?",
+    "options": [
+      "To niepowiązane pojęcia",
+      "Zarządzanie stresem (np. medytacja) może poprawić regenerację",
+      "Regeneracja odnosi się tylko do naprawy mięśni",
+      "Zarządzanie stresem zastępuje potrzebę ruchu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co należy zrobić po ukończeniu programu YullFit Poziom 1?",
+    "options": [
+      "Całkowicie przestać ćwiczyć",
+      "Stosować zdobytą wiedzę do stworzenia własnego planu i kontynuować rozwój",
+      "Powtarzać tylko moduł 1 w nieskończoność",
+      "Ignorować wytyczne i rozpocząć losowy program"
+    ],
+    "correctAnswer": 1
+  }
+]

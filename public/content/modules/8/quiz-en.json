@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Most adults need at least how many hours of sleep each night?",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptations to training primarily occur…",
+    "options": [
+      "During the workout",
+      "At rest and during sleep",
+      "Only when eating",
+      "Only on weekends"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which is NOT a warning sign of overtraining?",
+    "options": [
+      "Persistent fatigue",
+      "Improved mood",
+      "Frequent minor illnesses",
+      "Trouble sleeping"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Example of active recovery:",
+    "options": [
+      "Max sprint repeats",
+      "Heavy deadlifts",
+      "Gentle cycling or walking",
+      "1RM testing"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A sleep‑friendly environment should be…",
+    "options": [
+      "Bright and warm",
+      "Dark, quiet and cool",
+      "Noisy and warm",
+      "Blue‑lit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Digital detox recommendation before bed:",
+    "options": [
+      "Turn off screens ≥30 min before",
+      "Watch TV to fall asleep",
+      "Use phone until lights out",
+      "Play video games"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Effective stress‑management practice:",
+    "options": [
+      "Meditation or breathing",
+      "Doubling training volume",
+      "Skipping meals",
+      "More caffeine"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodisation to avoid overtraining means…",
+    "options": [
+      "Random workouts",
+      "Cycles of high/low intensity with deloads",
+      "Only rest days",
+      "Only HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Passive recovery includes…",
+    "options": [
+      "Race pace intervals",
+      "Foam rolling only",
+      "Planned complete rest and sleep",
+      "Maximal lifting"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily hydration in the plan suggests at least…",
+    "options": [
+      "0.5 litre",
+      "1 litre",
+      "2 litres (adjust as needed)",
+      "4 litres mandatory"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Most adults need at least how many hours of sleep each night?",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptations to training primarily occur…",
+    "options": [
+      "During the workout",
+      "At rest and during sleep",
+      "Only when eating",
+      "Only on weekends"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which is NOT a warning sign of overtraining?",
+    "options": [
+      "Persistent fatigue",
+      "Improved mood",
+      "Frequent minor illnesses",
+      "Trouble sleeping"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Example of active recovery:",
+    "options": [
+      "Max sprint repeats",
+      "Heavy deadlifts",
+      "Gentle cycling or walking",
+      "1RM testing"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A sleep‑friendly environment should be…",
+    "options": [
+      "Bright and warm",
+      "Dark, quiet and cool",
+      "Noisy and warm",
+      "Blue‑lit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Digital detox recommendation before bed:",
+    "options": [
+      "Turn off screens ≥30 min before",
+      "Watch TV to fall asleep",
+      "Use phone until lights out",
+      "Play video games"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Effective stress‑management practice:",
+    "options": [
+      "Meditation or breathing",
+      "Doubling training volume",
+      "Skipping meals",
+      "More caffeine"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodisation to avoid overtraining means…",
+    "options": [
+      "Random workouts",
+      "Cycles of high/low intensity with deloads",
+      "Only rest days",
+      "Only HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Passive recovery includes…",
+    "options": [
+      "Race pace intervals",
+      "Foam rolling only",
+      "Planned complete rest and sleep",
+      "Maximal lifting"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily hydration in the plan suggests at least…",
+    "options": [
+      "0.5 litre",
+      "1 litre",
+      "2 litres (adjust as needed)",
+      "4 litres mandatory"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Most adults need at least how many hours of sleep each night?",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptations to training primarily occur…",
+    "options": [
+      "During the workout",
+      "At rest and during sleep",
+      "Only when eating",
+      "Only on weekends"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which is NOT a warning sign of overtraining?",
+    "options": [
+      "Persistent fatigue",
+      "Improved mood",
+      "Frequent minor illnesses",
+      "Trouble sleeping"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Example of active recovery:",
+    "options": [
+      "Max sprint repeats",
+      "Heavy deadlifts",
+      "Gentle cycling or walking",
+      "1RM testing"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A sleep‑friendly environment should be…",
+    "options": [
+      "Bright and warm",
+      "Dark, quiet and cool",
+      "Noisy and warm",
+      "Blue‑lit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Digital detox recommendation before bed:",
+    "options": [
+      "Turn off screens ≥30 min before",
+      "Watch TV to fall asleep",
+      "Use phone until lights out",
+      "Play video games"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Effective stress‑management practice:",
+    "options": [
+      "Meditation or breathing",
+      "Doubling training volume",
+      "Skipping meals",
+      "More caffeine"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodisation to avoid overtraining means…",
+    "options": [
+      "Random workouts",
+      "Cycles of high/low intensity with deloads",
+      "Only rest days",
+      "Only HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Passive recovery includes…",
+    "options": [
+      "Race pace intervals",
+      "Foam rolling only",
+      "Planned complete rest and sleep",
+      "Maximal lifting"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily hydration in the plan suggests at least…",
+    "options": [
+      "0.5 litre",
+      "1 litre",
+      "2 litres (adjust as needed)",
+      "4 litres mandatory"
+    ],
+    "correctAnswer": 2
+  }
+]

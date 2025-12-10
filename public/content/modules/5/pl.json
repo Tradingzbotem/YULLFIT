@@ -1,0 +1,45 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 5: Trening cardio i metaboliczny",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Trening cardio (aerobowy) poprawia zdolność organizmu do wykorzystania tlenu i utrzymania aktywności przez dłuższy czas. Wzmacnia serce i płuca, zwiększa wytrzymałość i energię, a także zmniejsza ryzyko chorób przewlekłych. Trening metaboliczny, często w formie interwałów o wysokiej intensywności (HIIT), łączy krótkie okresy intensywnego wysiłku z przerwami, poprawiając kondycję aerobową i anaerobową. Ten moduł wyjaśnia, dlaczego cardio i trening metaboliczny są ważne, jak wykonywać je bezpiecznie oraz jak zaplanować je pod swoje cele.</p>"
+    },
+    {
+      "id": "guidelines",
+      "title": "Wytyczne dla dorosłych",
+      "content": "<ul><li><strong>150–300 minut</strong> umiarkowanej aktywności aerobowej tygodniowo, lub</li><li><strong>75–150 minut</strong> intensywnej aktywności aerobowej tygodniowo, lub</li><li>Równoważna kombinacja umiarkowanej i intensywnej aktywności, <em>rozłożona w tygodniu</em>.</li><li>Aktywności wzmacniające mięśnie wszystkich głównych grup <strong>≥ 2 dni/tydzień</strong>.</li><li>Dodatkowe korzyści po przekroczeniu <strong>300 minut</strong> umiarkowanej aktywności; każda aktywność jest lepsza niż żadna.</li></ul>"
+    },
+    {
+      "id": "intensity",
+      "title": "Zrozumienie intensywności",
+      "content": "<p><strong>Umiarkowana intensywność</strong> podnosi tętno i oddech, ale pozwala rozmawiać (np. szybki marsz, rekreacyjna jazda na rowerze, aerobik w wodzie, tenis deblowy, taniec). <strong>Wysoka intensywność</strong> powoduje szybki oddech i utrudnia mówienie pełnymi zdaniami (np. bieganie, szybka jazda na rowerze, pływanie na dystansie, tenis singlowy, podejścia pod górę). Zasada: <strong>1 minuta intensywnej ≈ 2 minuty umiarkowanej</strong>.</p><ul><li><strong>Strefy tętna:</strong> Umiarkowana ≈ 50–70% HRmax (≈ 220 − wiek); Wysoka ≈ 70–85%.</li><li><strong>RPE:</strong> w skali 1–10: Umiarkowana ≈ 5–6, Wysoka ≈ 7–8.</li></ul>"
+    },
+    {
+      "id": "types",
+      "title": "Rodzaje treningu cardio",
+      "content": "<ul><li><strong>Stałe tempo (steady‑state):</strong> 30–60 minut umiarkowanej intensywności (marsz, rower, pływanie).</li><li><strong>Interwały:</strong> Naprzemiennie odcinki umiarkowanej i wysokiej intensywności (np. 2 min szybki bieg + 1 min marsz).</li><li><strong>HIIT:</strong> 20–40 s niemal maksymalnego wysiłku z równą lub dłuższą przerwą; poprawia kondycję aerobową i anaerobową i oszczędza czas.</li><li><strong>Niski wpływ na stawy:</strong> Orbitrek, wioślarz, aerobik w wodzie.</li><li><strong>Cross‑training:</strong> Łącz różne aktywności (rower, pływanie, wędrówki), by ograniczyć monotonię i przeciążenia.</li></ul>"
+    },
+    {
+      "id": "hiit",
+      "title": "Trening metaboliczny (HIIT)",
+      "content": "<p>HIIT polega na naprzemiennych okresach wysiłku ≥ 80% HRmax i odpoczynku (np. 30 s sprintu + 1 min marszu × 6–10). Korzyści: wyższe VO₂max, lepsza wrażliwość na insulinę i tempo metabolizmu oraz oszczędność czasu. Początkujący powinni zaczynać od krótkich odcinków pracy i dłuższych przerw, dbając o technikę. Osoby z chorobami układu krążenia powinny skonsultować się z lekarzem przed rozpoczęciem HIIT.</p>"
+    },
+    {
+      "id": "plan",
+      "title": "Układanie planu cardio (FITT)",
+      "content": "<ul><li><strong>Częstotliwość:</strong> 3–5 dni/tydz.; początkujący 2–3 i stopniowo więcej.</li><li><strong>Intensywność:</strong> Kontroluj tętno lub RPE, by trzymać strefy umiarkowane/intensywne.</li><li><strong>Czas:</strong> <strong>150–300 min umiarkowanego</strong> lub <strong>75–150 min intensywnego</strong> tygodniowo; w HIIT praca łącznie 10–20 minut.</li><li><strong>Rodzaj:</strong> Wybieraj lubiane aktywności i różnicuj je dla różnych grup mięśni.</li></ul>"
+    },
+    {
+      "id": "safety",
+      "title": "Bezpieczeństwo i przygotowanie",
+      "content": "<ul><li>Rozgrzewka 5–10 min lekkim ruchem + rozciąganie dynamiczne.</li><li>Zaczynaj stopniowo; zwiększaj czas i intensywność tygodniowo. Jeśli jeszcze nie osiągasz 150 min/tydz., buduj wynik powoli.</li><li>Nawadniaj się; unikaj skrajnych temperatur.</li><li>Używaj odpowiedniego obuwia i sprzętu.</li><li>Słuchaj ciała: przerwij przy bólu w klatce, zawrotach głowy czy nietypowej duszności.</li><li>Schładzanie: spokojny ruch + delikatne rozciąganie.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Cardio i trening metaboliczny to podstawa zrównoważonego planu. Zalecenia: <strong>150–300 min umiarkowanej</strong> lub <strong>75–150 min intensywnej</strong> aktywności aerobowej tygodniowo + trening siłowy. Umiarkowane aktywności to szybki marsz, rower, taniec; intensywne — bieganie czy szybkie pływanie. HIIT zapewnia korzyści czasowe, ale wymaga ostrożności. Stosując zasadę FITT i dbając o bezpieczeństwo, poprawisz zdrowie serca, wytrzymałość i metabolizm.</p>"
+    }
+  ]
+}

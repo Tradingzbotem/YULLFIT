@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What proportion of your plate should be vegetables and fruits according to the Healthy Eating Plate?",
+    "options": [
+      "1/4 of the plate",
+      "1/2 of the plate",
+      "3/4 of the plate",
+      "The whole plate"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following counts as whole grains?",
+    "options": [
+      "Brown rice and quinoa",
+      "White bread",
+      "Potato chips",
+      "Refined pasta"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "The Healthy Eating Plate recommends limiting which type of protein?",
+    "options": [
+      "Fish and poultry",
+      "Red meat and processed meats",
+      "Beans and nuts",
+      "Eggs"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which type of fat should be used in moderation according to the Healthy Eating Plate?",
+    "options": [
+      "Butter and lard",
+      "Healthy plant oils such as olive oil",
+      "Trans fats",
+      "Solid shortening"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which beverages does the Healthy Eating Plate recommend limiting or avoiding?",
+    "options": [
+      "Water and unsweetened tea",
+      "Sugary drinks",
+      "Unsweetened coffee",
+      "Herbal tea"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "WHO recommends that saturated fat should provide less than __ of total energy.",
+    "options": [
+      "5 %",
+      "10 %",
+      "15 %",
+      "20 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "WHO recommends free sugars contribute less than __ of total energy.",
+    "options": [
+      "5 %",
+      "10 %",
+      "20 %",
+      "30 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The percent Daily Value (%DV) helps you determine ____",
+    "options": [
+      "How expensive a food is",
+      "How much of a nutrient a serving contributes to a 2 000‑calorie diet",
+      "How many servings are in a package",
+      "The brand quality"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A %DV of 5 % means the food is __ in that nutrient.",
+    "options": [
+      "High",
+      "Low",
+      "Moderate",
+      "Undefined"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A %DV of 20 % or more indicates that the food is __ in that nutrient.",
+    "options": [
+      "Low",
+      "High",
+      "Non‑existent",
+      "Unlabelled"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Ingredients on food labels are listed ____",
+    "options": [
+      "In alphabetical order",
+      "In random order",
+      "By weight from most to least",
+      "By nutrient content"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "WHO recommends consuming less than 5 g of salt per day. This equals about __ of sodium.",
+    "options": [
+      "500 mg",
+      "2 000 mg",
+      "5 000 mg",
+      "10 000 mg"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A balanced meal should include which proportion of whole grains?",
+    "options": [
+      "1/4 of the plate",
+      "1/2 of the plate",
+      "No whole grains",
+      "3/4 of the plate"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a healthy snack that fits meal planning principles?",
+    "options": [
+      "Potato chips",
+      "Fruit with nuts",
+      "Candy bar",
+      "Sugary soda"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Batch cooking can help because it ____",
+    "options": [
+      "Increases waste",
+      "Saves time and ensures balanced meals are ready",
+      "Reduces nutrient content",
+      "Requires no planning"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to rotate recipes and use seasonal produce?",
+    "options": [
+      "To make meals monotonous",
+      "To ensure variety and prevent boredom",
+      "To decrease nutrient intake",
+      "To avoid whole grains"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do during Week 1 of the 30‑day plan?",
+    "options": [
+      "Start a restrictive low‑carb diet",
+      "Keep a food diary and apply the Healthy Eating Plate to one meal daily",
+      "Skip meals to cut calories",
+      "Eat only fruits"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "One objective of Week 3 is to ____",
+    "options": [
+      "Eat processed meats",
+      "Try two new healthy recipes",
+      "Avoid all proteins",
+      "Eat only white rice"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do in Week 4?",
+    "options": [
+      "Return to old habits immediately",
+      "Batch cook meals and evaluate progress",
+      "Stop planning meals",
+      "Eliminate vegetables"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which nutrient should be checked to maintain healthy blood pressure?",
+    "options": [
+      "Sodium",
+      "Vitamin C",
+      "Iron",
+      "Calcium"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "A balanced plate includes healthy plant oils ____",
+    "options": [
+      "In unlimited amounts",
+      "In moderation",
+      "Never",
+      "Only when frying"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement about meal planning & label reading is correct?",
+    "options": [
+      "It avoids planning entirely",
+      "It uses evidence‑based guidelines",
+      "It relies only on guesswork",
+      "It ignores safety"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a good starting frequency for meal planning & label reading?",
+    "options": [
+      "Once per month",
+      "2 times per week",
+      "Every hour",
+      "Never"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What helps long‑term progress in meal planning & label reading?",
+    "options": [
+      "Random changes daily",
+      "Progressive, trackable adjustments",
+      "No feedback",
+      "Skipping rest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which metric can you track in meal planning & label reading?",
+    "options": [
+      "Unrelated habits only",
+      "Volume, intensity or quality",
+      "Nothing at all",
+      "Only weather"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A realistic improvement window for meal planning & label reading is…",
+    "options": [
+      "Minutes for everyone",
+      "4–8 weeks",
+      "1 day max",
+      "Instantly"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In meal planning & label reading, which is correct about frequency?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to frequency",
+      "Rely on random changes to frequency",
+      "Never measure frequency"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In meal planning & label reading, which is correct about intensity?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to intensity",
+      "Rely on random changes to intensity",
+      "Never measure intensity"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In meal planning & label reading, which is correct about volume?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to volume",
+      "Rely on random changes to volume",
+      "Never measure volume"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In meal planning & label reading, which is correct about technique?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to technique",
+      "Rely on random changes to technique",
+      "Never measure technique"
+    ],
+    "correctAnswer": 1
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 1: Podstawy zdrowia i stylu życia (Polski)",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie: Dlaczego zdrowy styl życia?",
+      "content": "<p>Wiele chorób niezakaźnych – takich jak choroby serca, udar mózgu, cukrzyca i rak – wiąże się z niezdrową dietą, brakiem aktywności fizycznej, paleniem tytoniu i innymi czynnikami ryzyka. Światowa Organizacja Zdrowia (WHO) podkreśla, że przyjęcie zdrowych nawyków, takich jak zbilansowana dieta, ograniczanie soli i cukru, aktywność fizyczna, unikanie tytoniu oraz regularne badania, może zmniejszyć niedożywienie i pomóc zapobiegać chorobom niezakaźnym. Zdrowy styl życia poprawia energię, nastrój i długość życia.</p>"
+    },
+    {
+      "id": "who10",
+      "title": "10 kluczowych wskazówek zdrowotnych (zalecenia WHO na 2025 r.)",
+      "content": "<ol><li><strong>Jedz zdrowo.</strong> Włącz do diety owoce, warzywa, rośliny strączkowe, orzechy i pełne ziarna. Dorośli powinni spożywać co najmniej 400 g (pięć porcji) owoców i warzyw dziennie.</li><li><strong>Ogranicz sól i cukier.</strong> Ogranicz spożycie soli do około 5 g dziennie i zmniejsz ilość wolnych cukrów do poniżej 10% całkowitego spożycia energii (najlepiej poniżej 5%).</li><li><strong>Ogranicz szkodliwe tłuszcze.</strong> Utrzymuj całkowite spożycie tłuszczu poniżej 30% energii. Ogranicz tłuszcze nasycone do mniej niż 10% i tłuszcze trans do mniej niż 1%; preferuj tłuszcze nienasycone z ryb, awokado, orzechów i zdrowych olejów.</li><li><strong>Nie pal.</strong> Palenie powoduje choroby płuc, serca i udary. Rzucenie palenia przynosi natychmiastowe i długoterminowe korzyści.</li><li><strong>Bądź aktywny.</strong> Dorośli powinni dążyć do co najmniej 150 minut umiarkowanej aktywności tygodniowo (np. szybki marsz) i mogą zwiększyć do 300 minut dla dodatkowych korzyści.</li><li><strong>Regularnie sprawdzaj ciśnienie krwi.</strong> Nadciśnienie to „cichy zabójca”, który może prowadzić do chorób serca, mózgu i nerek. Mierz ciśnienie i skonsultuj się z lekarzem, jeśli jest wysokie.</li><li><strong>Przestrzegaj przepisów drogowych.</strong> Zapinanie pasów, noszenie kasku i unikanie rozproszonej jazdy zmniejszają urazy i zgony.</li><li><strong>Antybiotyki tylko zgodnie z zaleceniami.</strong> Nadużywanie prowadzi do oporności bakterii. Stosuj antybiotyki tylko, gdy są przepisane, i zakończ pełny cykl leczenia.</li><li><strong>Prawidłowo myj ręce.</strong> Gdy ręce są widocznie brudne, myj je wodą i mydłem; w innych przypadkach używaj środka na bazie alkoholu.</li><li><strong>Regularnie się badaj.</strong> Wczesne wykrywanie problemów zdrowotnych poprawia wyniki leczenia.</li></ol>"
+    },
+    {
+      "id": "change",
+      "title": "Zmiana nawyków: etapy i strategie",
+      "content": "<ul><li><strong>Rozważanie</strong> – myślisz o zmianie, ale nie jesteś gotowy, by zacząć. Zastanów się, dlaczego zmiana poprawi Twoje zdrowie i energię.</li><li><strong>Przygotowanie</strong> – postanawiasz zmienić, wyznaczasz konkretne cele i przygotowujesz się do działania. Zidentyfikuj potencjalne przeszkody (czas, koszty, brak wsparcia) i możliwe rozwiązania.</li><li><strong>Działanie</strong> – w ciągu ostatnich miesięcy wprowadzasz zmiany. Regularnie przeglądaj plan, śledź postępy i pokonuj przeszkody. Nagradzaj się za kamienie milowe nagrodami niezwiązanymi z jedzeniem.</li><li><strong>Utrzymanie</strong> – nowe nawyki są rutyną od ponad sześciu miesięcy. Wprowadzaj różnorodność do działań, planuj ewentualne potknięcia i podejmuj nowe wyzwania.</li></ul>"
+    },
+    {
+      "id": "smart",
+      "title": "Ustalanie celów SMART",
+      "content": "<p>Strukturalne podejście zwiększa szanse na sukces. Zaleca się ustalanie celów SMART:</p><ul><li><strong>Sprecyzowane (Specific)</strong> – dokładnie określ, co zrobisz.</li><li><strong>Mierzalne (Measurable)</strong> – uwzględnij sposób śledzenia postępów.</li><li><strong>Osiągalne (Attainable)</strong> – realistyczne względem Twoich możliwości i harmonogramu.</li><li><strong>Istotne (Relevant)</strong> – powiązane z Twoimi potrzebami zdrowotnymi.</li><li><strong>Ograniczone w czasie (Time‑bound)</strong> – z określonym terminem.</li></ul><p>Zamiast mówić „ćwicz więcej”, możesz postanowić spacerować 15 minut po kolacji trzy razy w tygodniu i zwiększyć do pięciu razy w tygodniu w połowie roku. Zacznij od małych kroków – jednej lub dwóch minut dziennie – i stopniowo zwiększaj. Podobnie dodawaj jedną dodatkową porcję warzyw dziennie, aż stanie się to rutyną.</p>"
+    },
+    {
+      "id": "plan-track",
+      "title": "Planowanie i śledzenie",
+      "content": "<ul><li><strong>Ułóż plan.</strong> Zrób listę zdrowych produktów, które lubisz, produktów do ograniczenia oraz sposobów na większą aktywność.</li><li><strong>Zacznij od małych kroków.</strong> Wybierz jedno przystępne działanie, np. chodzenie 10 minut trzy razy w tygodniu.</li><li><strong>Monitoruj postępy.</strong> Zapisuj, co zrobiłeś i jak się czułeś; to pomaga wykrywać mocne strony i przeszkody.</li><li><strong>Rozwiązuj problemy.</strong> Planuj z wyprzedzeniem przeszkody (zła pogoda, brak czasu) i szukaj rozwiązań, takich jak marsz w domu lub przygotowywanie posiłków z wyprzedzeniem.</li><li><strong>Nagradzaj się.</strong> Świętuj osiągnięcia nagrodami niezwiązanymi z jedzeniem, aby wzmocnić pozytywne zachowania.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "Przykładowy 30‑dniowy plan działania",
+      "content": "<ul><li><strong>Tydzień 1</strong> – Ustal cel SMART (np. jedz jeden owoc do śniadania każdego dnia); przez trzy dni śledź jedzenie i aktywność; przeczytaj o korzyściach płynących z aktywności fizycznej i zdrowej diety.</li><li><strong>Tydzień 2</strong> – Dodaj 10‑minutowy szybki spacer trzy razy w tygodniu; zastąp słodzone napoje wodą lub niesłodzoną herbatą; zidentyfikuj przeszkody i zapisz możliwe rozwiązania.</li><li><strong>Tydzień 3</strong> – Zwiększ aktywność fizyczną do 15 minut cztery razy w tygodniu; przygotuj dwa posiłki z dużą ilością warzyw; ćwicz technikę redukcji stresu, np. pięciominutową medytację.</li><li><strong>Tydzień 4</strong> – Dodaj ćwiczenia wzmacniające mięśnie dwa razy w tygodniu (np. ćwiczenia z masą własnego ciała); ogranicz sól, unikając słonych przekąsek i nie dosalając potraw przy stole; zaplanuj profilaktyczne badanie zdrowia lub zmierz ciśnienie krwi.</li></ul><p>Po 30 dniach przeanalizuj swoje postępy, dostosuj plan i wyznacz nowy cel SMART na kolejny miesiąc.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Zdrowy styl życia opiera się na codziennych działaniach: jedzeniu zbilansowanej diety bogatej w owoce, warzywa, pełne ziarna i zdrowe tłuszcze; ograniczaniu soli, cukru i szkodliwych tłuszczów; utrzymywaniu aktywności fizycznej; unikaniu tytoniu oraz regularnych badaniach. Zmiana nawyków wymaga czasu i obejmuje etapy: rozważanie, przygotowanie, działanie i utrzymanie. Ustalając cele SMART, planując małe kroki, monitorując postępy i nagradzając się, możesz wykształcić trwałe zdrowe nawyki i konsekwentnie poprawiać swoje zdrowie.</p>"
+    }
+  ]
+}

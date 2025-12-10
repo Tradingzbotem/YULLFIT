@@ -1,0 +1,60 @@
+{
+  "title": "YullFit Level 1 – Module 6: Fundamentals of Nutrition",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Nutrition supplies the fuel and building blocks the body needs to move, repair tissues and maintain health. A balanced diet provides adequate energy (calories) alongside essential nutrients — carbohydrates, proteins, fats, vitamins, minerals and water. Maintaining balance supports steady energy levels and long‑term well‑being. Diets based on highly processed foods or severe restriction of food groups can lead to imbalances or deficiencies.</p>"
+    },
+    {
+      "id": "macronutrients",
+      "title": "Macronutrients",
+      "content": "<p>Macronutrients supply most of our calories. The three macronutrients — carbohydrates, proteins and fats — play different roles and have recommended proportions in a healthy diet.</p>"
+    },
+    {
+      "id": "carbohydrates",
+      "title": "Carbohydrates",
+      "content": "<p>Carbohydrates are the body’s primary energy source, found in grains, fruits, vegetables, legumes and dairy. <em>Complex carbs</em> (starches and fibre) provide slower‑release energy and promote fullness; <em>simple sugars</em> (table sugar, sweets, sugary drinks) digest quickly and can spike blood glucose. Dietary reference intakes suggest adults consume <strong>45–65%</strong> of total calories from carbohydrates. Whole grains, oats, brown rice, beans, lentils and fruits provide fibre and key vitamins.</p>"
+    },
+    {
+      "id": "proteins",
+      "title": "Proteins",
+      "content": "<p>Proteins build and repair tissues, form enzymes and hormones, and support immune function. Sources include meat, poultry, fish, eggs, dairy, legumes, nuts and seeds. Guidance recommends <strong>10–35%</strong> of total calories from protein. A common rule of thumb is at least <strong>0.8 g/kg</strong> body weight for sedentary adults (higher for athletes and older adults). Prefer lean meat, fish, legumes and low‑fat dairy to limit saturated fat.</p>"
+    },
+    {
+      "id": "fats",
+      "title": "Fats",
+      "content": "<p>Fats provide energy, aid absorption of vitamins A, D, E and K, and are essential for cell membranes and hormone production. Total fat should be about <strong>20–35%</strong> of total calories. Quality matters:</p><ul><li><strong>Unsaturated fats</strong> (olive oil, avocados, nuts, seeds, oily fish) support heart health.</li><li><strong>Saturated fats</strong> (fatty meat, butter, palm oil) should be <strong>&lt;10%</strong> of energy; WHO advises total fat &lt;30% of energy, saturated fat &lt;10% and trans fat &lt;1%.</li><li><strong>Trans fats</strong> (partially hydrogenated oils, some packaged snacks) should be avoided whenever possible.</li></ul>"
+    },
+    {
+      "id": "micronutrients",
+      "title": "Micronutrients",
+      "content": "<p>Micronutrients — vitamins and minerals — are required in smaller amounts but are vital for metabolism, immunity and bone health. A varied diet with colourful fruits and vegetables, whole grains, nuts, seeds and lean protein usually covers needs. Adults should eat at least <strong>five portions (~400 g)</strong> of fruit and vegetables per day. Iron, calcium and vitamin D are commonly under‑consumed; include leafy greens, beans, dairy or fortified plant milks and oily fish.</p>"
+    },
+    {
+      "id": "hydration",
+      "title": "Hydration",
+      "content": "<p>Water is essential for digestion, circulation and temperature regulation. Drinking fluids regularly helps concentration and physical performance. Plain water, herbal teas and other unsweetened beverages are good choices. Sugary drinks raise free‑sugar intake; WHO recommends free sugars provide <strong>&lt;10%</strong> of total energy (ideally <strong>&lt;5%</strong>). Choosing water instead of sugary drinks helps manage weight and protect teeth.</p>"
+    },
+    {
+      "id": "meal-planning",
+      "title": "Balanced meal planning",
+      "content": "<ol><li><strong>Fill half your plate</strong> with vegetables and fruit for fibre, vitamins and minerals — aim for a variety of colours across the week.</li><li><strong>Allocate a quarter</strong> to protein: fish, poultry, beans, lentils, tofu or low‑fat dairy; mix plant and animal proteins for a full amino‑acid range.</li><li><strong>Reserve the remaining quarter</strong> for complex carbohydrates: brown rice, quinoa, oats or whole‑grain bread to support steady blood sugar.</li><li><strong>Add healthy fats</strong> in small amounts: olive oil, nuts, seeds or avocado.</li></ol>"
+    },
+    {
+      "id": "plan-track",
+      "title": "Other tips",
+      "content": "<ul><li>Limit salt to <strong>&lt;5 g</strong> (~1 tsp) per day — chronic high sodium intake is linked to hypertension.</li><li>Read nutrition labels for added sugars, saturated fat and trans fat.</li><li>Cook more at home to control ingredients and portions.</li><li>Limit highly processed foods (fast food, sugary snacks, processed meats, packaged sweets).</li><li>Enjoy treats in moderation rather than following highly restrictive diets.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑day action plan",
+      "content": "<ul><li><strong>Weeks 1–2</strong> — Keep a food diary; increase water intake (carry a bottle, choose water over sugary drinks); add one extra serving of vegetables or fruit daily.</li><li><strong>Weeks 3–4</strong> — Replace refined grains with whole‑grain options (e.g., brown rice); prepare balanced plate‑method meals; reduce added salt and sugary snacks, flavour with herbs, spices and citrus.</li></ul><p>At 30 days, review your diary, note improvements and set new goals. Sustainable changes come from gradual adjustments rather than drastic restrictions.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Nutrition underpins health, energy and performance. A balanced diet emphasises complex carbohydrates, lean proteins, healthy fats, plenty of fruit and vegetables, adequate hydration and moderation of salt, sugar and saturated and trans fats. With meal planning and gradual changes, you can build lasting eating habits that support your fitness journey.</p>"
+    }
+  ]
+}

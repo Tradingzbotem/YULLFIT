@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Większość dorosłych potrzebuje co najmniej… godzin snu każdej nocy",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptacje treningowe zachodzą głównie…",
+    "options": [
+      "W trakcie treningu",
+      "W czasie odpoczynku i snu",
+      "Tylko podczas jedzenia",
+      "Tylko w weekendy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który sygnał NIE wskazuje na przetrenowanie?",
+    "options": [
+      "Przewlekłe zmęczenie",
+      "Poprawa nastroju",
+      "Częste drobne infekcje",
+      "Problemy ze snem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywnej regeneracji:",
+    "options": [
+      "Sprinty maksymalne",
+      "Ciężkie martwe ciągi",
+      "Lekka jazda na rowerze lub spacer",
+      "Testowanie 1RM"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Sypialnia przyjazna snu powinna być…",
+    "options": [
+      "Jasna i ciepła",
+      "Ciemna, cicha i chłodna",
+      "Głośna i ciepła",
+      "Z niebieskim światłem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Detoks cyfrowy przed snem:",
+    "options": [
+      "Wyłącz ekrany ≥30 min wcześniej",
+      "Oglądaj TV, by zasnąć",
+      "Używaj telefonu do zaśnięcia",
+      "Graj na konsoli"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Skuteczna redukcja stresu:",
+    "options": [
+      "Medytacja/oddech",
+      "Podwój objętość treningu",
+      "Pomijaj posiłki",
+      "Więcej kofeiny"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodizacja oznacza…",
+    "options": [
+      "Losowe treningi",
+      "Cykle wysokiej/niskiej intensywności z odciążeniem",
+      "Same dni wolne",
+      "Tylko HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Regeneracja pasywna obejmuje…",
+    "options": [
+      "Interwały w tempie startowym",
+      "Tylko rolowanie",
+      "Zaplanowany pełny odpoczynek i sen",
+      "Maksymalne dźwiganie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne nawodnienie w planie sugeruje co najmniej…",
+    "options": [
+      "0,5 l",
+      "1 l",
+      "2 l (według potrzeb)",
+      "4 l obowiązkowo"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Większość dorosłych potrzebuje co najmniej… godzin snu każdej nocy",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptacje treningowe zachodzą głównie…",
+    "options": [
+      "W trakcie treningu",
+      "W czasie odpoczynku i snu",
+      "Tylko podczas jedzenia",
+      "Tylko w weekendy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który sygnał NIE wskazuje na przetrenowanie?",
+    "options": [
+      "Przewlekłe zmęczenie",
+      "Poprawa nastroju",
+      "Częste drobne infekcje",
+      "Problemy ze snem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywnej regeneracji:",
+    "options": [
+      "Sprinty maksymalne",
+      "Ciężkie martwe ciągi",
+      "Lekka jazda na rowerze lub spacer",
+      "Testowanie 1RM"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Sypialnia przyjazna snu powinna być…",
+    "options": [
+      "Jasna i ciepła",
+      "Ciemna, cicha i chłodna",
+      "Głośna i ciepła",
+      "Z niebieskim światłem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Detoks cyfrowy przed snem:",
+    "options": [
+      "Wyłącz ekrany ≥30 min wcześniej",
+      "Oglądaj TV, by zasnąć",
+      "Używaj telefonu do zaśnięcia",
+      "Graj na konsoli"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Skuteczna redukcja stresu:",
+    "options": [
+      "Medytacja/oddech",
+      "Podwój objętość treningu",
+      "Pomijaj posiłki",
+      "Więcej kofeiny"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodizacja oznacza…",
+    "options": [
+      "Losowe treningi",
+      "Cykle wysokiej/niskiej intensywności z odciążeniem",
+      "Same dni wolne",
+      "Tylko HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Regeneracja pasywna obejmuje…",
+    "options": [
+      "Interwały w tempie startowym",
+      "Tylko rolowanie",
+      "Zaplanowany pełny odpoczynek i sen",
+      "Maksymalne dźwiganie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne nawodnienie w planie sugeruje co najmniej…",
+    "options": [
+      "0,5 l",
+      "1 l",
+      "2 l (według potrzeb)",
+      "4 l obowiązkowo"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Większość dorosłych potrzebuje co najmniej… godzin snu każdej nocy",
+    "options": [
+      "5+",
+      "6+",
+      "7+",
+      "9+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adaptacje treningowe zachodzą głównie…",
+    "options": [
+      "W trakcie treningu",
+      "W czasie odpoczynku i snu",
+      "Tylko podczas jedzenia",
+      "Tylko w weekendy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który sygnał NIE wskazuje na przetrenowanie?",
+    "options": [
+      "Przewlekłe zmęczenie",
+      "Poprawa nastroju",
+      "Częste drobne infekcje",
+      "Problemy ze snem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywnej regeneracji:",
+    "options": [
+      "Sprinty maksymalne",
+      "Ciężkie martwe ciągi",
+      "Lekka jazda na rowerze lub spacer",
+      "Testowanie 1RM"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Sypialnia przyjazna snu powinna być…",
+    "options": [
+      "Jasna i ciepła",
+      "Ciemna, cicha i chłodna",
+      "Głośna i ciepła",
+      "Z niebieskim światłem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Detoks cyfrowy przed snem:",
+    "options": [
+      "Wyłącz ekrany ≥30 min wcześniej",
+      "Oglądaj TV, by zasnąć",
+      "Używaj telefonu do zaśnięcia",
+      "Graj na konsoli"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Skuteczna redukcja stresu:",
+    "options": [
+      "Medytacja/oddech",
+      "Podwój objętość treningu",
+      "Pomijaj posiłki",
+      "Więcej kofeiny"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Periodizacja oznacza…",
+    "options": [
+      "Losowe treningi",
+      "Cykle wysokiej/niskiej intensywności z odciążeniem",
+      "Same dni wolne",
+      "Tylko HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Regeneracja pasywna obejmuje…",
+    "options": [
+      "Interwały w tempie startowym",
+      "Tylko rolowanie",
+      "Zaplanowany pełny odpoczynek i sen",
+      "Maksymalne dźwiganie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne nawodnienie w planie sugeruje co najmniej…",
+    "options": [
+      "0,5 l",
+      "1 l",
+      "2 l (według potrzeb)",
+      "4 l obowiązkowo"
+    ],
+    "correctAnswer": 2
+  }
+]

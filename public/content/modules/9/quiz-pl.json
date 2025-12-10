@@ -1,0 +1,302 @@
+[
+  {
+    "question": "BMI oblicza się jako…",
+    "options": [
+      "masa (kg) / wzrost (m)",
+      "masa (kg) / wzrost (m)^2",
+      "wzrost (m) / masa (kg)",
+      "talia (cm) / wzrost (m)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wyższe ryzyko zdrowotne: talia mężczyzn > …, kobiet > …",
+    "options": [
+      "80 cm; 94 cm",
+      "94 cm; 80 cm",
+      "102 cm; 89 cm",
+      "89 cm; 102 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Typowe spoczynkowe tętno dorosłych to…",
+    "options": [
+      "40–60 bpm",
+      "60–100 bpm",
+      "100–140 bpm",
+      "20–40 bpm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W teście pompek pamiętaj, aby…",
+    "options": [
+      "Wstrzymywać oddech",
+      "Utrzymywać prostą linię i pełny zakres",
+      "Wyginać plecy",
+      "Robić połówkowe ruchy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dobry cel w 1‑min teście przysiadu to…",
+    "options": [
+      "10+",
+      "20+",
+      "30+",
+      "50+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Cel początkowy w desce to…",
+    "options": [
+      "20 s",
+      "40 s",
+      "60 s",
+      "180 s"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Orientacyjny wynik 2,4 km (1,5 mili): kobieta ~…, mężczyzna ~…",
+    "options": [
+      "11:30; 13:30",
+      "13:30; 11:30",
+      "10:00; 9:00",
+      "15:00; 13:00"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Po 3‑min teście stepowym mierzysz…",
+    "options": [
+      "Ciśnienie krwi od razu",
+      "Puls przez 30 s i ×2",
+      "Saturację",
+      "Mleczan"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak często powtarzać oceny?",
+    "options": [
+      "Codziennie",
+      "Co tydzień",
+      "Co 4 tygodnie",
+      "Co 6 miesięcy"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Gdy podczas testu pojawi się ból/zawroty głowy…",
+    "options": [
+      "Kontynuuj",
+      "Przerwij i skonsultuj się",
+      "Zignoruj raz",
+      "Wypij kawę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "BMI oblicza się jako…",
+    "options": [
+      "masa (kg) / wzrost (m)",
+      "masa (kg) / wzrost (m)^2",
+      "wzrost (m) / masa (kg)",
+      "talia (cm) / wzrost (m)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wyższe ryzyko zdrowotne: talia mężczyzn > …, kobiet > …",
+    "options": [
+      "80 cm; 94 cm",
+      "94 cm; 80 cm",
+      "102 cm; 89 cm",
+      "89 cm; 102 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Typowe spoczynkowe tętno dorosłych to…",
+    "options": [
+      "40–60 bpm",
+      "60–100 bpm",
+      "100–140 bpm",
+      "20–40 bpm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W teście pompek pamiętaj, aby…",
+    "options": [
+      "Wstrzymywać oddech",
+      "Utrzymywać prostą linię i pełny zakres",
+      "Wyginać plecy",
+      "Robić połówkowe ruchy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dobry cel w 1‑min teście przysiadu to…",
+    "options": [
+      "10+",
+      "20+",
+      "30+",
+      "50+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Cel początkowy w desce to…",
+    "options": [
+      "20 s",
+      "40 s",
+      "60 s",
+      "180 s"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Orientacyjny wynik 2,4 km (1,5 mili): kobieta ~…, mężczyzna ~…",
+    "options": [
+      "11:30; 13:30",
+      "13:30; 11:30",
+      "10:00; 9:00",
+      "15:00; 13:00"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Po 3‑min teście stepowym mierzysz…",
+    "options": [
+      "Ciśnienie krwi od razu",
+      "Puls przez 30 s i ×2",
+      "Saturację",
+      "Mleczan"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak często powtarzać oceny?",
+    "options": [
+      "Codziennie",
+      "Co tydzień",
+      "Co 4 tygodnie",
+      "Co 6 miesięcy"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Gdy podczas testu pojawi się ból/zawroty głowy…",
+    "options": [
+      "Kontynuuj",
+      "Przerwij i skonsultuj się",
+      "Zignoruj raz",
+      "Wypij kawę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "BMI oblicza się jako…",
+    "options": [
+      "masa (kg) / wzrost (m)",
+      "masa (kg) / wzrost (m)^2",
+      "wzrost (m) / masa (kg)",
+      "talia (cm) / wzrost (m)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wyższe ryzyko zdrowotne: talia mężczyzn > …, kobiet > …",
+    "options": [
+      "80 cm; 94 cm",
+      "94 cm; 80 cm",
+      "102 cm; 89 cm",
+      "89 cm; 102 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Typowe spoczynkowe tętno dorosłych to…",
+    "options": [
+      "40–60 bpm",
+      "60–100 bpm",
+      "100–140 bpm",
+      "20–40 bpm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W teście pompek pamiętaj, aby…",
+    "options": [
+      "Wstrzymywać oddech",
+      "Utrzymywać prostą linię i pełny zakres",
+      "Wyginać plecy",
+      "Robić połówkowe ruchy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dobry cel w 1‑min teście przysiadu to…",
+    "options": [
+      "10+",
+      "20+",
+      "30+",
+      "50+"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Cel początkowy w desce to…",
+    "options": [
+      "20 s",
+      "40 s",
+      "60 s",
+      "180 s"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Orientacyjny wynik 2,4 km (1,5 mili): kobieta ~…, mężczyzna ~…",
+    "options": [
+      "11:30; 13:30",
+      "13:30; 11:30",
+      "10:00; 9:00",
+      "15:00; 13:00"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Po 3‑min teście stepowym mierzysz…",
+    "options": [
+      "Ciśnienie krwi od razu",
+      "Puls przez 30 s i ×2",
+      "Saturację",
+      "Mleczan"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak często powtarzać oceny?",
+    "options": [
+      "Codziennie",
+      "Co tydzień",
+      "Co 4 tygodnie",
+      "Co 6 miesięcy"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Gdy podczas testu pojawi się ból/zawroty głowy…",
+    "options": [
+      "Kontynuuj",
+      "Przerwij i skonsultuj się",
+      "Zignoruj raz",
+      "Wypij kawę"
+    ],
+    "correctAnswer": 1
+  }
+]

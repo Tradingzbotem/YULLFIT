@@ -1,0 +1,30 @@
+{
+  "title": "YullFit Level 1 – Module 10: Summary & Personal Plan",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Congratulations on completing YullFit Level 1! You have covered healthy living basics, anatomy and movement, strength training, functional fitness, cardio and metabolic conditioning, nutrition and meal planning, recovery and self‑assessment. This final module ties everything together and guides you in creating a personalised plan to maintain progress and keep growing.</p>"
+    },
+    {
+      "id": "principles",
+      "title": "Core principles recap",
+      "content": "<ul><li><strong>Move regularly and with purpose.</strong> Adults should aim for at least <strong>150–300 minutes</strong> of moderate‑intensity activity or <strong>75–150 minutes</strong> of vigorous activity per week, plus muscle‑strengthening work on ≥2 days. Use progressive overload in strength (increase load ~<strong>2–5%</strong> weekly as appropriate), include functional patterns and varied‑intensity cardio.</li><li><strong>Eat for health and energy.</strong> Follow the <em>Healthy Eating Plate</em>: half vegetables/fruit, one quarter whole grains, one quarter healthy proteins with plant oils in moderation. Limit free sugars to <strong>&lt;10%</strong> of energy (ideally <strong>&lt;5%</strong>); keep total fat <strong>&lt;30%</strong> with saturated fat <strong>&lt;10%</strong> and trans fat <strong>&lt;1%</strong>. Stay hydrated and plan balanced meals.</li><li><strong>Rest and recover.</strong> Most adults need <strong>7+ hours</strong> of sleep each night. Schedule rest days, use active recovery and stress‑management techniques, and listen to your body to prevent overtraining.</li><li><strong>Assess and adapt.</strong> Track body composition (weight, BMI, waist), strength, endurance, mobility and flexibility every four weeks. Use progress photos, journals or apps and adjust training based on results and how you feel.</li></ul>"
+    },
+    {
+      "id": "personal-plan",
+      "title": "Building your personal plan",
+      "content": "<ol><li><strong>Set SMART goals.</strong> Specific, Measurable, Achievable, Relevant and Time‑bound (e.g., “Walk briskly 30 minutes five days per week” instead of “exercise more”).</li><li><strong>Design a weekly schedule.</strong> Allocate time for strength (≥2 sessions covering all major muscle groups), cardio (moderate and vigorous), flexibility/mobility and rest. Include meal prep, stretching/foam rolling and stress‑reduction (meditation or yoga).</li><li><strong>Create nutrition guidelines.</strong> Use the Healthy Eating Plate for each meal. Plan your shopping around whole foods, aim for colour variety, limit ultra‑processed foods high in salt, sugar and unhealthy fats. Watch portions and use labels to choose items with <strong>&lt;10% DV</strong> saturated fat and sodium per serving.</li><li><strong>Plan for recovery.</strong> Schedule 1–2 rest days weekly. Use active recovery (walking, light cycling, yoga), keep consistent sleep routines, hydrate and manage stress with breathing or journaling.</li><li><strong>Monitor and adjust.</strong> Retest monthly. Celebrate progress and refine goals. If waist stays above risk thresholds (&gt;94 cm men, &gt;80 cm women), prioritise nutrition and aerobic work. If push‑ups or run time stagnate, tweak strength or cardio. Progress needs both challenge and recovery.</li></ol>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑day personal action plan",
+      "content": "<table><thead><tr><th>Week</th><th>Focus</th><th>Suggested actions</th></tr></thead><tbody><tr><td>Week 1</td><td>Goal‑setting & baseline</td><td>Write SMART goals for fitness, nutrition and wellbeing. Record baseline (weight, BMI, waist, push‑ups, plank, 1.5‑mile run or 10‑min walk, flexibility tests). Plan your weekly schedule incl. training, meal prep and sleep.</td></tr><tr><td>Week 2</td><td>Establish routines</td><td>Follow the schedule. Use the Healthy Plate at each meal, batch‑cook, hydrate. Keep consistent bed/wake times. Note energy and mood.</td></tr><tr><td>Week 3</td><td>Reflect and refine</td><td>Evaluate adherence. Adjust intensity (add weight/reps if ready). Try new healthy recipes and relaxation. Check resting HR; journal how recovery affects stress and sleep.</td></tr><tr><td>Week 4</td><td>Reassessment & planning ahead</td><td>Retest and compare with Week 1. Note improvements in waist, strength, endurance and mobility. Revise next‑month goals and reward consistency with a non‑food treat.</td></tr></tbody></table>"
+    },
+    {
+      "id": "summary",
+      "title": "Conclusion",
+      "content": "<p>This programme has given you foundations for lifelong health. Keep moving, eat nourishing foods, prioritise rest and monitor your progress. By setting clear goals, creating a balanced schedule and making small adjustments based on regular self‑assessments, you can continue improving your fitness and wellbeing. Celebrate milestones and stay curious — there is always more to learn on your path to a healthier, stronger you.</p>"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Tygodniowe zalecenie dla umiarkowanego cardio to…",
+    "options": [
+      "60–90 min",
+      "100–140 min",
+      "150–300 min",
+      "350–500 min"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "1 minuta intensywnej aktywności to w przeliczeniu…",
+    "options": [
+      "0,5 min umiarkowanej",
+      "1 min umiarkowanej",
+      "2 min umiarkowanej",
+      "Zależy od wieku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Przykład umiarkowanej aktywności:",
+    "options": [
+      "Sprinty",
+      "Szybki marsz",
+      "Maksymalny martwy ciąg",
+      "Tabata na rowerze"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywności o wysokiej intensywności:",
+    "options": [
+      "Rekreacyjna jazda na rowerze",
+      "Aerobik w wodzie",
+      "Bieganie",
+      "Lekka praca w ogrodzie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Umiarkowana strefa tętna to ok.…",
+    "options": [
+      "30–50% HRmax",
+      "50–70% HRmax",
+      "70–85% HRmax",
+      "85–95% HRmax"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład interwału HIIT z modułu:",
+    "options": [
+      "30 s sprint : 1 min marsz",
+      "5 min trucht : 5 min marsz",
+      "10 s sprint : 10 s sprint",
+      "2 min sprint : 2 min sprint"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "FITT: zalecana częstotliwość cardio to…",
+    "options": [
+      "1 dzień/tydz.",
+      "2 dni/tydz.",
+      "3–5 dni/tydz.",
+      "7 dni/tydz."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Opcja niskiego wpływu na stawy:",
+    "options": [
+      "Sprinty po schodach",
+      "Orbitrek lub wioślarz",
+      "Box jumpy",
+      "Tylko skakanka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowy krok bezpieczeństwa przed cardio/HIIT:",
+    "options": [
+      "Pominąć rozgrzewkę",
+      "Rozgrzewka 5–10 minut",
+      "Długie statyczne >60 s",
+      "Post 24 h"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sygnał do zakończenia sesji to…",
+    "options": [
+      "Lekki pot",
+      "Pieczenie mięśni nóg",
+      "Ból w klatce piersiowej lub zawroty głowy",
+      "Swobodna rozmowa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Tygodniowe zalecenie dla umiarkowanego cardio to…",
+    "options": [
+      "60–90 min",
+      "100–140 min",
+      "150–300 min",
+      "350–500 min"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "1 minuta intensywnej aktywności to w przeliczeniu…",
+    "options": [
+      "0,5 min umiarkowanej",
+      "1 min umiarkowanej",
+      "2 min umiarkowanej",
+      "Zależy od wieku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Przykład umiarkowanej aktywności:",
+    "options": [
+      "Sprinty",
+      "Szybki marsz",
+      "Maksymalny martwy ciąg",
+      "Tabata na rowerze"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywności o wysokiej intensywności:",
+    "options": [
+      "Rekreacyjna jazda na rowerze",
+      "Aerobik w wodzie",
+      "Bieganie",
+      "Lekka praca w ogrodzie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Umiarkowana strefa tętna to ok.…",
+    "options": [
+      "30–50% HRmax",
+      "50–70% HRmax",
+      "70–85% HRmax",
+      "85–95% HRmax"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład interwału HIIT z modułu:",
+    "options": [
+      "30 s sprint : 1 min marsz",
+      "5 min trucht : 5 min marsz",
+      "10 s sprint : 10 s sprint",
+      "2 min sprint : 2 min sprint"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "FITT: zalecana częstotliwość cardio to…",
+    "options": [
+      "1 dzień/tydz.",
+      "2 dni/tydz.",
+      "3–5 dni/tydz.",
+      "7 dni/tydz."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Opcja niskiego wpływu na stawy:",
+    "options": [
+      "Sprinty po schodach",
+      "Orbitrek lub wioślarz",
+      "Box jumpy",
+      "Tylko skakanka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowy krok bezpieczeństwa przed cardio/HIIT:",
+    "options": [
+      "Pominąć rozgrzewkę",
+      "Rozgrzewka 5–10 minut",
+      "Długie statyczne >60 s",
+      "Post 24 h"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sygnał do zakończenia sesji to…",
+    "options": [
+      "Lekki pot",
+      "Pieczenie mięśni nóg",
+      "Ból w klatce piersiowej lub zawroty głowy",
+      "Swobodna rozmowa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Tygodniowe zalecenie dla umiarkowanego cardio to…",
+    "options": [
+      "60–90 min",
+      "100–140 min",
+      "150–300 min",
+      "350–500 min"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "1 minuta intensywnej aktywności to w przeliczeniu…",
+    "options": [
+      "0,5 min umiarkowanej",
+      "1 min umiarkowanej",
+      "2 min umiarkowanej",
+      "Zależy od wieku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Przykład umiarkowanej aktywności:",
+    "options": [
+      "Sprinty",
+      "Szybki marsz",
+      "Maksymalny martwy ciąg",
+      "Tabata na rowerze"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład aktywności o wysokiej intensywności:",
+    "options": [
+      "Rekreacyjna jazda na rowerze",
+      "Aerobik w wodzie",
+      "Bieganie",
+      "Lekka praca w ogrodzie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Umiarkowana strefa tętna to ok.…",
+    "options": [
+      "30–50% HRmax",
+      "50–70% HRmax",
+      "70–85% HRmax",
+      "85–95% HRmax"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przykład interwału HIIT z modułu:",
+    "options": [
+      "30 s sprint : 1 min marsz",
+      "5 min trucht : 5 min marsz",
+      "10 s sprint : 10 s sprint",
+      "2 min sprint : 2 min sprint"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "FITT: zalecana częstotliwość cardio to…",
+    "options": [
+      "1 dzień/tydz.",
+      "2 dni/tydz.",
+      "3–5 dni/tydz.",
+      "7 dni/tydz."
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Opcja niskiego wpływu na stawy:",
+    "options": [
+      "Sprinty po schodach",
+      "Orbitrek lub wioślarz",
+      "Box jumpy",
+      "Tylko skakanka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowy krok bezpieczeństwa przed cardio/HIIT:",
+    "options": [
+      "Pominąć rozgrzewkę",
+      "Rozgrzewka 5–10 minut",
+      "Długie statyczne >60 s",
+      "Post 24 h"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sygnał do zakończenia sesji to…",
+    "options": [
+      "Lekki pot",
+      "Pieczenie mięśni nóg",
+      "Ból w klatce piersiowej lub zawroty głowy",
+      "Swobodna rozmowa"
+    ],
+    "correctAnswer": 2
+  }
+]

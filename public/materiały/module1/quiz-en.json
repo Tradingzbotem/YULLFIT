@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What does a healthy diet include?",
+    "options": [
+      "Fruits, vegetables, legumes, nuts and whole grains",
+      "Only meat and dairy products",
+      "High-sugar snacks and drinks",
+      "Fried fast foods"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How many servings of fruits and vegetables should adults consume daily?",
+    "options": [
+      "1 serving",
+      "3 servings",
+      "At least 5 servings (about 400 g)",
+      "10 servings"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the recommended daily limit for salt intake?",
+    "options": [
+      "1 g",
+      "5 g",
+      "10 g",
+      "No limit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Free sugars should make up less than what percentage of total energy intake?",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Total fat should be kept under what percentage of energy intake?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which type of fat should be favored in a healthy diet?",
+    "options": [
+      "Saturated fats",
+      "Trans fats",
+      "Unsaturated fats",
+      "No fats"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What health benefit does quitting smoking provide?",
+    "options": [
+      "None",
+      "Short-term benefits only",
+      "Immediate and long-term benefits",
+      "It causes weight gain"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "How many minutes of moderate-intensity physical activity should adults aim for each week?",
+    "options": [
+      "50 minutes",
+      "90 minutes",
+      "150 minutes",
+      "300 minutes"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is hypertension often called because it can go unnoticed?",
+    "options": [
+      "Friendly helper",
+      "Silent killer",
+      "Easy issue",
+      "Heart helper"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following helps prevent injuries while driving?",
+    "options": [
+      "Ignoring traffic laws",
+      "Driving while texting",
+      "Wearing seatbelts and helmets",
+      "Drinking alcohol before driving"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "When should antibiotics be taken?",
+    "options": [
+      "Whenever you feel sick",
+      "Only when prescribed by a doctor",
+      "After meals",
+      "With all infections"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is proper hand hygiene?",
+    "options": [
+      "Washing hands only when they look dirty",
+      "Using oil to clean hands",
+      "Washing with soap or using alcohol-based hand rub",
+      "Never washing hands"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Why are regular health check-ups important?",
+    "options": [
+      "They make you sick",
+      "They help detect health issues early",
+      "They are unnecessary",
+      "They delay treatment"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In the contemplation stage of behavior change, what are you doing?",
+    "options": [
+      "Actively making changes",
+      "Thinking about change but not ready to start",
+      "Maintaining a new habit",
+      "Setting goals"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In which stage do you set specific goals and prepare to act?",
+    "options": [
+      "Contemplation",
+      "Preparation",
+      "Action",
+      "Maintenance"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "During the action stage, what is important to do?",
+    "options": [
+      "Forget your plan",
+      "Track progress and overcome roadblocks",
+      "Never adjust your plan",
+      "Ignore setbacks"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What describes the maintenance stage?",
+    "options": [
+      "New habits are routine for more than six months",
+      "Thinking about change",
+      "Just starting to change",
+      "Giving up"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What does the 'S' in SMART stand for?",
+    "options": [
+      "Silly",
+      "Specific",
+      "Soft",
+      "Secret"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is an example of a SMART goal?",
+    "options": [
+      "Walk for 15 minutes after dinner three times per week",
+      "Eat as much as you want whenever",
+      "Never exercise",
+      "Set no time frame for goals"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why start small when setting goals?",
+    "options": [
+      "It’s easier to quit",
+      "It increases risk of injury",
+      "It helps build habits gradually",
+      "It has no benefit"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A good way to add vegetables to your diet is to…",
+    "options": [
+      "Avoid vegetables",
+      "Add one extra portion of vegetables daily",
+      "Only eat meat",
+      "Drink sugary juices"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "When making a plan, what should you do?",
+    "options": [
+      "List healthy foods you like and ways to be active",
+      "Ignore your preferences",
+      "Plan nothing",
+      "Eat only one type of food"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is an example of a small first step?",
+    "options": [
+      "Walking 10 minutes three times per week",
+      "Running a marathon immediately",
+      "Lifting heavy weights daily",
+      "No physical activity"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why track your progress?",
+    "options": [
+      "To identify strengths and setbacks",
+      "To make no changes",
+      "To discourage yourself",
+      "It’s unnecessary"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How can you plan ahead for obstacles like bad weather?",
+    "options": [
+      "Skip exercise entirely",
+      "Complain about it",
+      "Find alternatives like indoor walking or meal prep",
+      "Ignore planning"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is an appropriate reward for achieving a milestone?",
+    "options": [
+      "Eating junk food",
+      "A non-food reward",
+      "Stopping all progress",
+      "Skipping exercise for a week"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does Week 1 of the 30-day plan involve?",
+    "options": [
+      "Setting a SMART goal and tracking food and activity",
+      "Running 10 miles every day",
+      "Stopping all exercise",
+      "Skipping meals"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What should be added in Week 2 of the 30-day plan?",
+    "options": [
+      "10-minute brisk walks three times a week and replacing sugary drinks",
+      "Staying inactive",
+      "Eating more salty snacks",
+      "Skipping breakfast"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What change is suggested in Week 3?",
+    "options": [
+      "Increase activity to 15 minutes four times per week and cook vegetable-rich meals",
+      "Stop exercising",
+      "Eat only fast food",
+      "Drink no water"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What does Week 4 suggest?",
+    "options": [
+      "Add muscle-strengthening activities and reduce salt intake",
+      "Do nothing",
+      "Increase salt intake",
+      "Avoid health checks"
+    ],
+    "correctAnswer": 0
+  }
+]

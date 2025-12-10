@@ -1,0 +1,222 @@
+[
+  {
+    "question": "How many minutes of moderate‑intensity aerobic activity per week are recommended for adults?",
+    "options": [
+      "60 minutes",
+      "150 minutes",
+      "30 minutes",
+      "300 minutes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What proportion of your plate should be filled with vegetables and fruits according to the Healthy Eating Plate?",
+    "options": [
+      "One quarter",
+      "One half",
+      "Two thirds",
+      "Three quarters"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Most adults need at least how many hours of sleep each night?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "7 hours or more",
+      "10 hours"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which of the following is within the recommended limit for free sugars as a percentage of total energy intake?",
+    "options": [
+      "5–10%",
+      "15–20%",
+      "25–30%",
+      "Over 30%"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Health guidelines advise keeping total fat intake below what percentage of total energy?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which test assesses upper‑body strength and endurance?",
+    "options": [
+      "Step test",
+      "Sit‑and‑reach test",
+      "Push‑up test",
+      "Run/walk test"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which statement about rest and recovery is true?",
+    "options": [
+      "Adults can thrive on 4 hours of sleep per night",
+      "Rest days help the body adapt and prevent injury",
+      "Only cardio training requires rest",
+      "You should avoid any movement on rest days"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is one benefit of meal prepping?",
+    "options": [
+      "It encourages reliance on fast food",
+      "It simplifies eating well by having healthy options ready",
+      "It removes the need to read nutrition labels",
+      "It guarantees weight loss with no effort"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to retest fitness metrics every four weeks?",
+    "options": [
+      "To copy other people's progress",
+      "To determine whether to quit training",
+      "To track improvements and adjust the plan",
+      "Retesting is unnecessary"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which guideline helps prevent overtraining?",
+    "options": [
+      "Training the same muscle group every day",
+      "Ignoring tiredness and pushing harder",
+      "Scheduling rest days and listening to your body",
+      "Drastically increasing training intensity every session"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Choosing foods with less than ____% Daily Value of saturated fat and sodium per serving helps support a healthy diet.",
+    "options": [
+      "5%",
+      "15%",
+      "50%",
+      "75%"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "An example of an active recovery activity is:",
+    "options": [
+      "High‑intensity interval training",
+      "Watching TV on the couch",
+      "Light walking or gentle yoga",
+      "Skipping sleep"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the purpose of taking progress photos?",
+    "options": [
+      "To promote unrealistic body standards",
+      "To visually document changes in posture and body composition",
+      "To judge others",
+      "To replace all other measurements"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement is true about hydration?",
+    "options": [
+      "Drinking water is only necessary on workout days",
+      "Staying hydrated is important for overall health and performance",
+      "You should avoid water during meals",
+      "Hydration has nothing to do with fitness"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does the term “active recovery” mean?",
+    "options": [
+      "Complete rest with no movement",
+      "Low‑intensity movement that aids recovery",
+      "Binge eating after workouts",
+      "Doing extra training sessions"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which test measures hamstring and lower‑back flexibility?",
+    "options": [
+      "Push‑up test",
+      "Step test",
+      "Sit‑and‑reach test",
+      "Plank test"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the primary benefit of setting SMART goals?",
+    "options": [
+      "They make goals sound fancy",
+      "They provide clarity and structure",
+      "They guarantee immediate success",
+      "They are complicated and hard to remember"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to read nutrition labels?",
+    "options": [
+      "Labels are designed to confuse consumers",
+      "To compare nutrients and choose healthier options",
+      "To save time shopping",
+      "There is no benefit to reading labels"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a sign that you may need to adjust your training plan?",
+    "options": [
+      "Progress photos show improvement",
+      "BMI is within the normal range",
+      "Waist circumference remains above risk thresholds after several weeks",
+      "You enjoy your workouts consistently"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which component is NOT part of a balanced weekly schedule?",
+    "options": [
+      "Strength training",
+      "Cardio and mobility work",
+      "Complete avoidance of rest days",
+      "Rest and recovery"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which statement best describes the relationship between stress management and recovery?",
+    "options": [
+      "They are unrelated concepts",
+      "Managing stress through techniques like meditation can improve recovery",
+      "Recovery only refers to muscle repair",
+      "Stress management replaces the need for exercise"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do after completing the YullFit Level 1 programme?",
+    "options": [
+      "Stop exercising altogether",
+      "Use the knowledge to create a personalised plan and continue your journey",
+      "Repeat only Module 1 indefinitely",
+      "Ignore the guidelines and start a new random programme"
+    ],
+    "correctAnswer": 1
+  }
+]

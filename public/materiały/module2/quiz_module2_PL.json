@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Układ mięśniowo‑szkieletowy składa się z kości, mięśni, stawów, chrząstki, więzadeł i ________.",
+    "options": [
+      "nerwów",
+      "narządów",
+      "ścięgien",
+      "naczyń krwionośnych"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Przybliżona liczba mięśni szkieletowych w ciele człowieka wynosi:",
+    "options": [
+      "60",
+      "600",
+      "120",
+      "2000"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięsień szkieletowy przyczepia się do kości za pomocą ______.",
+    "options": [
+      "więzadeł",
+      "ścięgien",
+      "chrząstki",
+      "nerwów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który typ mięśnia jest kontrolowany świadomie?",
+    "options": [
+      "Mięsień sercowy",
+      "Mięsień gładki",
+      "Mięsień szkieletowy",
+      "Mięsień endokrynny"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Mięśnie gładkie znajdują się w:",
+    "options": [
+      "sercu",
+      "przewodzie pokarmowym i naczyniach krwionośnych",
+      "bicepsie",
+      "czworogłowym uda"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięsień sercowy jest rodzajem:",
+    "options": [
+      "mięśnia szkieletowego",
+      "mięśnia gładkiego",
+      "mięśnia sercowego",
+      "mięśnia maziowego"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas uginania przedramienia biceps działa jako _______, a triceps jako ______.",
+    "options": [
+      "antagonista / agonista",
+      "agonista / antagonista",
+      "stabilizator / agonista",
+      "synergista / agonista"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie o parach mięśni jest prawdziwe?",
+    "options": [
+      "Mięśnie często działają pojedynczo",
+      "Agonista i antagonista kurczą się jednocześnie",
+      "Gdy jeden mięsień się kurczy, jego antagonista się rozluźnia",
+      "Mięśnie antagonistyczne nigdy się nie aktywują"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Która z tych nie jest główną grupą mięśniową?",
+    "options": [
+      "Klatka piersiowa",
+      "Plecy",
+      "Szyja",
+      "Nogi"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Głównymi mięśniami pchającymi górnej części ciała są:",
+    "options": [
+      "Bicepsy",
+      "Tricepsy",
+      "Piersiowe",
+      "Dwugłowe uda"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Która grupa mięśni jest odpowiedzialna za ruchy przyciągające i wspiera postawę?",
+    "options": [
+      "Piersiowe",
+      "Latissimus dorsi i mięśnie górnej części pleców",
+      "Bicepsy",
+      "Tricepsy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięśnie naramienne znajdują się głównie w:",
+    "options": [
+      "Klatce piersiowej",
+      "Ramionach",
+      "Rękach",
+      "Nogach"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który mięsień prostuje staw łokciowy?",
+    "options": [
+      "Biceps ramienia",
+      "Triceps ramienia",
+      "Czworogłowy uda",
+      "Dwugłowy uda"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Core obejmuje wszystkie poniższe, z wyjątkiem:",
+    "options": [
+      "Prosty brzucha",
+      "Skośne",
+      "Mięsień poprzeczny brzucha",
+      "Gastrocnemius"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Największym mięśniem pośladkowym, który prostuje biodro, jest:",
+    "options": [
+      "Pośladkowy mały",
+      "Pośladkowy średni",
+      "Pośladkowy wielki",
+      "Iliopsoas"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Czworogłowy uda znajduje się na ____ uda.",
+    "options": [
+      "przedniej stronie",
+      "tylnej stronie",
+      "wewnętrznej stronie",
+      "zewnętrznej stronie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Funkcja mięśni dwugłowych uda to:",
+    "options": [
+      "Prostowanie kolana",
+      "Zginanie kolana i prostowanie biodra",
+      "Rotacja barku",
+      "Stabilizacja kostki"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięśnie łydki (gastrocnemius i soleus) głównie:",
+    "options": [
+      "Prostują kolano",
+      "Zginają staw skokowy",
+      "Zginają biodro",
+      "Prostują łokieć"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Stawy maziowe znajdują się zazwyczaj w:",
+    "options": [
+      "Czaszce",
+      "Kręgosłupie i żebrach",
+      "Ramionach i nogach",
+      "Zębach"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który typ stawu umożliwia bardzo mały lub brak ruchu?",
+    "options": [
+      "Maziowy",
+      "Chrzęstny",
+      "Włóknisty",
+      "Elastyczny"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Zgięcie oznacza ______.",
+    "options": [
+      "Zwiększenie kąta między dwiema kośćmi",
+      "Zmniejszenie kąta między dwiema kośćmi",
+      "Oddalenie kończyny od osi ciała",
+      "Obrót kończyny na zewnątrz"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Odwodzenie odnosi się do:",
+    "options": [
+      "Ruchu w kierunku osi ciała",
+      "Ruchu od osi ciała",
+      "Rotacji wokół osi",
+      "Żadna z powyższych"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Obrócenie dłoni z pozycji zwróconej w dół do pozycji zwróconej w górę nazywa się:",
+    "options": [
+      "Pronacja",
+      "Supinacja",
+      "Odwodzenie",
+      "Przywodzenie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wzorzec ruchowy polegający na zginaniu w biodrach przy zachowaniu neutralnego kręgosłupa nazywa się:",
+    "options": [
+      "Przysiad",
+      "Zawias biodrowy",
+      "Wykrok",
+      "Pompka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Aby zmniejszyć ryzyko urazu, obciążenie treningowe powinno być:",
+    "options": [
+      "Znacznie zwiększane w krótkich okresach",
+      "Stopniowo zwiększane w czasie",
+      "Utrzymywane na stałym poziomie na zawsze",
+      "Bez znaczenia dla ryzyka urazu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dlaczego ważne jest trenowanie zarówno agonistycznych, jak i antagonistycznych mięśni?",
+    "options": [
+      "Aby tylko zwiększyć rozmiar mięśnia",
+      "Aby zapobiec dysbalansom i poprawić stabilność stawów",
+      "Aby unikać rozgrzewki",
+      "Nie ma powodu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który z poniższych jest przykładem grupy wzorców ruchowych, które należy trenować?",
+    "options": [
+      "Tylko ćwiczenia na klatkę piersiową",
+      "Przyciągania, pchnięcia, przysiady, zawiasy, wykroki, rotacje i stabilizacja core",
+      "Tylko bieganie",
+      "Tylko rozciąganie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Właściwa rozgrzewka powinna zawierać:",
+    "options": [
+      "Sprinty maksymalnej intensywności",
+      "Lekką aktywność aerobową i ćwiczenia mobilizacyjne",
+      "Wstrzymywanie oddechu i napinanie mięśni",
+      "Tylko statyczne rozciąganie przez 30 minut"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która wskazówka pomaga utrzymać elastyczność i zdrowie stawów?",
+    "options": [
+      "Trenowanie tego samego mięśnia codziennie",
+      "Włączanie regularnych ćwiczeń rozciągających i mobilizacyjnych",
+      "Eliminowanie dni odpoczynku",
+      "Skupianie się tylko na podnoszeniu ciężarów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Grupa iliopsoas głównie:",
+    "options": [
+      "Prostuje kolano",
+      "Zgina biodro",
+      "Rotuje ramię",
+      "Prostuje łokieć"
+    ],
+    "correctAnswer": 1
+  }
+]

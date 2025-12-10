@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 8: Regeneracja i sen",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Regeneracja jest tak samo ważna jak sam trening. Bez odpowiedniego odpoczynku organizm nie zaadaptuje się do bodźców, wyniki stoją w miejscu, a ryzyko kontuzji i wypalenia rośnie. Regeneracja obejmuje aspekty fizyczne i psychiczne — sen, dni wolne, nawodnienie, żywienie oraz zarządzanie stresem — kluczowe dla zdrowego stylu życia.</p>"
+    },
+    {
+      "id": "why-recovery",
+      "title": "1. Dlaczego regeneracja jest ważna",
+      "content": "<ul><li><strong>Adaptacja zachodzi w czasie odpoczynku.</strong> Po treningu ciało naprawia mikrouszkodzenia, uzupełnia energię i wzmacnia układ nerwowy. Bez odpoczynku adaptacje słabną, narasta zmęczenie.</li><li><strong>Profilaktyka urazów.</strong> Przewlekłe zmęczenie i napięcie mięśni zwiększają ryzyko przeciążeń. Zrównoważony plan z dniami wolnymi zmniejsza to ryzyko.</li><li><strong>Regeneracja psychiczna.</strong> Stres, brak snu i „ciągła gotowość” sprzyjają wypaleniu. Czas na relaks i refleksję podtrzymuje motywację.</li></ul>"
+    },
+    {
+      "id": "types",
+      "title": "2. Rodzaje regeneracji",
+      "content": "<h4>Regeneracja aktywna</h4><p>Niska intensywność: spacer, lekka jazda na rowerze, pływanie, joga. Zwiększa przepływ krwi, pomaga usuwać produkty przemiany materii i utrzymuje mobilność bez dużego obciążenia. Można dodać rolowanie/automasaż.</p><h4>Regeneracja pasywna</h4><p>Całkowity odpoczynek — zaplanowane dni bez treningu. Sen jest najpotężniejszą formą; dorośli powinni dążyć do pełnej nocy wypoczynku.</p><h4>Regeneracja stylu życia</h4><ul><li><strong>Nawodnienie i żywienie:</strong> odpowiednia ilość płynów i zbilansowane posiłki z białkiem i mikroskładnikami wspierają naprawę tkanek.</li><li><strong>Zarządzanie stresem:</strong> uważność, medytacja, oddech lub hobby obniżają kortyzol i wspierają regenerację.</li></ul>"
+    },
+    {
+      "id": "sleep",
+      "title": "3. Sen — supermoc regeneracyjna",
+      "content": "<p>Podczas snu organizm naprawia tkanki, konsoliduje pamięć i reguluje hormony. Większość dorosłych potrzebuje <strong>7+ godzin</strong> snu każdej nocy; nastolatkowie 8–10 h, młodsze dzieci jeszcze więcej.</p><ul><li><strong>Stały rytm.</strong> Kładź się i wstawaj o stałych porach, także w weekendy.</li><li><strong>Przyjazna sypialnia.</strong> Ciemno, cicho, chłodno; zasłony/maska i redukcja hałasu.</li><li><strong>Mniej stymulantów.</strong> Ogranicz kofeinę, nikotynę i obfite posiłki wieczorne; ewentualnie lekka przekąska białkowa lub węglowodany złożone.</li><li><strong>Detoks cyfrowy.</strong> Wyłącz ekrany ≥30 min przed snem — niebieskie światło hamuje melatoninę.</li><li><strong>Rutyna relaksacyjna.</strong> Delikatne rozciąganie, czytanie, dziennik, ćwiczenia oddechowe.</li></ul><p>Jeśli regularnie śpisz <7 h lub czujesz zmęczenie mimo snu, skonsultuj się z lekarzem — zaburzenia snu (bezsenność, bezdech) wymagają diagnostyki.</p>"
+    },
+    {
+      "id": "overtraining",
+      "title": "4. Przetrenowanie i zarządzanie stresem",
+      "content": "<p><strong>Sygnały ostrzegawcze:</strong></p><ul><li>Przewlekłe zmęczenie / „ciężkie nogi”</li><li>Spadek wyników lub stagnacja mimo większego wysiłku</li><li>Wahania nastroju — drażliwość, obniżony nastrój, lęk</li><li>Długotrwałe zakwasy, częste drobne infekcje</li><li>Kłopoty ze snem lub brak apetytu</li></ul><p><strong>Strategie:</strong></p><ul><li><strong>Periodizacja.</strong> Cykle wyższej i niższej intensywności; po ciężkim tygodniu lżejszy blok lub dodatkowy odpoczynek.</li><li><strong>Słuchaj ciała.</strong> Zamień mocną sesję na aktywną regenerację lub dzień wolny, gdy czujesz przeciążenie.</li><li><strong>Uważność i oddech.</strong> Medytacja, joga, tai‑chi, dziennik redukują stres i poprawiają sen.</li><li><strong>Wsparcie.</strong> Rozmawiaj z trenerem, specjalistą lub bliską osobą.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "5. 30‑dniowy plan poprawy regeneracji",
+      "content": "<h4>Tydzień 1</h4><ul><li>Notuj długość i jakość snu.</li><li>Zaplanuj ≥1 pełny dzień odpoczynku i 2 aktywności o niskiej intensywności (20–30 min marszu lub lekkiej jazdy).</li><li>Po treningu 5–10 min rozciągania zaangażowanych mięśni.</li></ul><h4>Tydzień 2</h4><ul><li>Stała rutyna snu; ekrany wyłącz 30 min przed snem; 5 min oddechu lub czytania.</li><li>Dodaj jedną sesję jogi/mobilności (20–30 min).</li><li>Pij co najmniej 2 litry wody dziennie (dostosuj do warunków i aktywności).</li></ul><h4>Tydzień 3</h4><ul><li>3× w tygodniu 10 min uważności/medytacji; obserwuj wpływ na stres i sen.</li><li>Zweryfikuj intensywność treningu; w razie przemęczenia zmniejsz objętość/intensywność na kilka dni.</li><li>Kontynuuj monitorowanie snu i mobilność.</li></ul><h4>Tydzień 4</h4><ul><li>Utrzymuj rutynę i cel 7–9 h snu.</li><li>Wprowadź rolowanie/automasaż 2×/tydz.</li><li>Podsumuj nawyki, które poprawiły energię i nastrój; zaplanuj utrzymanie.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "6. Podsumowanie",
+      "content": "<p>Regeneracja to fundament postępów. Aktywna regeneracja, odpowiedni sen i zarządzanie stresem wzmacniają ciało i odporność psychiczną. Większość dorosłych potrzebuje <strong>7+ godzin</strong> snu. Planując dni wolne, priorytetyzując sen i słuchając ciała, poprawisz wyniki, zmniejszysz ryzyko urazów i zwiększysz satysfakcję z treningu.</p>"
+    }
+  ]
+}

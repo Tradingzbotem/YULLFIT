@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Level 1 – Module 2: Fundamentals of Anatomy and Biomechanics",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Understanding the musculoskeletal system is essential for safe exercise and effective training. Bones, muscles, joints and connective tissues such as ligaments and tendons work together to support the body and produce movement. More than 600 skeletal muscles attach to bones via tendons and act across joints to create movement and maintain posture. In this module you will learn about major muscle groups and their functions, types of muscle tissue and joint structures, basic movement terminology and injury prevention.</p>"
+    },
+    {
+      "id": "system-overview",
+      "title": "Components of the musculoskeletal system and muscle types",
+      "content": "<ul><li><strong>Bones and joints.</strong> Bones give the body shape, protect organs and store minerals (e.g., calcium). Joints connect bones. <em>Synovial</em> joints (in the limbs) contain cartilage and synovial fluid and allow a wide range of motion; <em>cartilaginous</em> joints (such as in the spine) provide flexibility; <em>fibrous</em> joints (such as in the skull) are immovable.</li><li><strong>Skeletal muscle.</strong> Voluntary muscles attached to bones by tendons. When they contract, they move the body. They often work in pairs: when the agonist contracts, the antagonist relaxes. This coordination enables smooth movement (e.g., biceps contract while triceps relax during elbow flexion). Skeletal muscles also assist with thermoregulation and glucose metabolism.</li><li><strong>Smooth muscle.</strong> Found in blood vessels and organs; works involuntarily to move food through the digestive tract and regulate blood pressure.</li><li><strong>Cardiac muscle.</strong> Specialised muscle found only in the heart; beats involuntarily to pump blood.</li></ul>"
+    },
+    {
+      "id": "major-muscles",
+      "title": "Major muscle groups",
+      "content": "<ol><li><strong>Chest (pectorals).</strong> Responsible for pushing movements (push‑ups, bench press).</li><li><strong>Back.</strong> Includes latissimus dorsi and upper‑back muscles (rhomboids, trapezius); perform pulling movements, extend and stabilise the spine and support posture.</li><li><strong>Shoulders (deltoids).</strong> Control abduction, flexion and rotation of the shoulder; important for overhead actions and joint stability.</li><li><strong>Arms.</strong> Biceps flex the elbow, triceps extend it; forearm muscles control wrist and fingers.</li><li><strong>Core.</strong> Rectus abdominis, obliques, transverse abdominis and lower‑back muscles stabilise the trunk, support breathing and protect the spine.</li><li><strong>Hips and glutes.</strong> Gluteus maximus, medius and minimus extend and rotate the hip and stabilise the pelvis; hip flexors (iliopsoas) lift the thigh.</li><li><strong>Legs.</strong> Quadriceps extend the knee; hamstrings flex the knee and extend the hip; calves (gastrocnemius, soleus) plantar‑flex the ankle.</li></ol><p>Appreciating each group’s role helps design balanced workouts and maintain good posture.</p>"
+    },
+    {
+      "id": "joints-terms",
+      "title": "Joints and movement terminology",
+      "content": "<ul><li><strong>Flexion and extension.</strong> Flexion decreases the angle between bones (elbow, knee); extension increases it.</li><li><strong>Abduction and adduction.</strong> Abduction moves a limb away from the body’s mid‑line; adduction moves it toward the mid‑line.</li><li><strong>Rotation.</strong> Turning a bone around its axis: external rotation moves outward; internal rotation moves inward.</li><li><strong>Pronation and supination.</strong> Rotation of the forearm/foot so the palm/sole faces down (pronation) or up (supination).</li></ul><p>Most movements involve several joints working together, supported by coordinated muscle contractions.</p>"
+    },
+    {
+      "id": "muscle-actions",
+      "title": "Muscle actions and movement patterns",
+      "content": "<p>Skeletal muscles often work in agonist/antagonist pairs (e.g., during an elbow curl, biceps act as the agonist and triceps as the antagonist). In a squat, the quadriceps extend the knee while the hamstrings act as stabilisers. Key patterns include horizontal/vertical pushes, pulls, hip hinges, squats, lunges, rotation and core stabilisation. Training all patterns develops balanced strength and reduces injury risk.</p>"
+    },
+    {
+      "id": "injury-prevention",
+      "title": "Injury prevention and safe training",
+      "content": "<ul><li><strong>Warm up and cool down.</strong> Begin with light aerobic activity and mobility; finish with a cool down to aid recovery.</li><li><strong>Progress gradually.</strong> Use progressive overload (resistance, repetitions, duration); avoid sudden jumps in training volume.</li><li><strong>Use proper form.</strong> Maintain posture, control full range of motion and avoid jerky or uncontrolled movements.</li><li><strong>Balance muscle development.</strong> Train agonists and antagonists equally (e.g., quadriceps and hamstrings).</li><li><strong>Rest and recovery.</strong> Allow adequate rest and listen to your body; persistent pain is a signal to stop and seek advice.</li><li><strong>Maintain flexibility and mobility.</strong> Include stretching and mobility work to support joint health.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>The musculoskeletal system enables movement, supports the body and allows everyday tasks. Understanding the roles of bones, joints and muscle tissues, the differences between skeletal, smooth and cardiac muscle, and how major muscle groups work together lets you train safely and effectively. By learning basic movement terminology and following sound training principles, you can build balanced strength, reduce injury risk and prepare for more advanced work in later modules.</p>"
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "name": "Jajko",
+    "calories": 143,
+    "protein": 13,
+    "carbs": 1.1,
+    "fat": 10,
+    "sugar": 1.1,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 56
+  },
+  {
+    "name": "Pierś z kurczaka",
+    "calories": 165,
+    "protein": 31,
+    "carbs": 0,
+    "fat": 3.6,
+    "sugar": 0
+  },
+  {
+    "name": "Ryż biały (gotowany)",
+    "calories": 130,
+    "protein": 2.7,
+    "carbs": 28,
+    "fat": 0.3,
+    "sugar": 0
+  },
+  {
+    "name": "Ryż biały (suchy)",
+    "calories": 360,
+    "protein": 7,
+    "carbs": 79,
+    "fat": 0.6,
+    "sugar": 0
+  },
+  {
+    "name": "Ryż brązowy (gotowany)",
+    "calories": 111,
+    "protein": 2.6,
+    "carbs": 23,
+    "fat": 0.9,
+    "sugar": 0.5
+  },
+  {
+    "name": "Ryż brązowy (suchy)",
+    "calories": 370,
+    "protein": 7.5,
+    "carbs": 76,
+    "fat": 2.7,
+    "sugar": 1
+  },
+  {
+    "name": "Płatki owsiane",
+    "calories": 379,
+    "protein": 13,
+    "carbs": 67,
+    "fat": 7,
+    "sugar": 1
+  },
+  {
+    "name": "Makaron pełnoziarnisty (suchy)",
+    "calories": 348,
+    "protein": 13,
+    "carbs": 72,
+    "fat": 2,
+    "sugar": 3
+  },
+  {
+    "name": "Chleb pełnoziarnisty",
+    "calories": 247,
+    "protein": 13,
+    "carbs": 41,
+    "fat": 4,
+    "sugar": 6
+  },
+  {
+    "name": "Twaróg chudy",
+    "calories": 99,
+    "protein": 19,
+    "carbs": 3.4,
+    "fat": 0.5,
+    "sugar": 3
+  },
+  {
+    "name": "Jogurt naturalny 2%",
+    "calories": 61,
+    "protein": 3.5,
+    "carbs": 4.7,
+    "fat": 2,
+    "sugar": 4.7
+  },
+  {
+    "name": "Mleko 2%",
+    "calories": 50,
+    "protein": 3.4,
+    "carbs": 5,
+    "fat": 2,
+    "sugar": 5
+  },
+  {
+    "name": "Ser żółty",
+    "calories": 356,
+    "protein": 25,
+    "carbs": 1.3,
+    "fat": 27,
+    "sugar": 0.5
+  },
+  {
+    "name": "Tuńczyk w sosie własnym",
+    "calories": 132,
+    "protein": 29,
+    "carbs": 0,
+    "fat": 1,
+    "sugar": 0
+  },
+  {
+    "name": "Łosoś",
+    "calories": 208,
+    "protein": 20,
+    "carbs": 0,
+    "fat": 13,
+    "sugar": 0
+  },
+  {
+    "name": "Indyk (pierś)",
+    "calories": 135,
+    "protein": 29,
+    "carbs": 0,
+    "fat": 1,
+    "sugar": 0
+  },
+  {
+    "name": "Wołowina chuda",
+    "calories": 187,
+    "protein": 26,
+    "carbs": 0,
+    "fat": 9,
+    "sugar": 0
+  },
+  {
+    "name": "Schab wieprzowy",
+    "calories": 242,
+    "protein": 27,
+    "carbs": 0,
+    "fat": 14,
+    "sugar": 0
+  },
+  {
+    "name": "Soczewica gotowana",
+    "calories": 116,
+    "protein": 9,
+    "carbs": 20,
+    "fat": 0.4,
+    "sugar": 1.8
+  },
+  {
+    "name": "Ciecierzyca gotowana",
+    "calories": 164,
+    "protein": 9,
+    "carbs": 27,
+    "fat": 2.6,
+    "sugar": 4.8
+  },
+  {
+    "name": "Fasola czerwona gotowana",
+    "calories": 127,
+    "protein": 8.7,
+    "carbs": 22.8,
+    "fat": 0.5,
+    "sugar": 0.3
+  },
+  {
+    "name": "Tofu",
+    "calories": 76,
+    "protein": 8,
+    "carbs": 1.9,
+    "fat": 4.8,
+    "sugar": 0.6
+  },
+  {
+    "name": "Tempeh",
+    "calories": 192,
+    "protein": 20,
+    "carbs": 7.6,
+    "fat": 11,
+    "sugar": 0.5
+  },
+  {
+    "name": "Brokuł",
+    "calories": 34,
+    "protein": 2.8,
+    "carbs": 7,
+    "fat": 0.4,
+    "sugar": 1.7
+  },
+  {
+    "name": "Marchew",
+    "calories": 41,
+    "protein": 0.9,
+    "carbs": 10,
+    "fat": 0.2,
+    "sugar": 4.7
+  },
+  {
+    "name": "Pomidor",
+    "calories": 18,
+    "protein": 0.9,
+    "carbs": 3.9,
+    "fat": 0.2,
+    "sugar": 2.6
+  },
+  {
+    "name": "Ogórek",
+    "calories": 16,
+    "protein": 0.7,
+    "carbs": 3.6,
+    "fat": 0.1,
+    "sugar": 1.7
+  },
+  {
+    "name": "Papryka czerwona",
+    "calories": 31,
+    "protein": 1,
+    "carbs": 6,
+    "fat": 0.3,
+    "sugar": 4.2
+  },
+  {
+    "name": "Awokado",
+    "calories": 160,
+    "protein": 2,
+    "carbs": 9,
+    "fat": 15,
+    "sugar": 0.7
+  },
+  {
+    "name": "Jabłko",
+    "calories": 52,
+    "protein": 0.3,
+    "carbs": 14,
+    "fat": 0.2,
+    "sugar": 10
+  },
+  {
+    "name": "Banan",
+    "calories": 89,
+    "protein": 1.1,
+    "carbs": 23,
+    "fat": 0.3,
+    "sugar": 12
+  },
+  {
+    "name": "Pomarańcza",
+    "calories": 47,
+    "protein": 0.9,
+    "carbs": 12,
+    "fat": 0.1,
+    "sugar": 9
+  },
+  {
+    "name": "Truskawki",
+    "calories": 32,
+    "protein": 0.7,
+    "carbs": 7.7,
+    "fat": 0.3,
+    "sugar": 4.9
+  },
+  {
+    "name": "Borówki",
+    "calories": 57,
+    "protein": 0.7,
+    "carbs": 14,
+    "fat": 0.3,
+    "sugar": 10
+  },
+  {
+    "name": "Orzechy włoskie",
+    "calories": 654,
+    "protein": 15,
+    "carbs": 14,
+    "fat": 65,
+    "sugar": 2.6
+  },
+  {
+    "name": "Migdały",
+    "calories": 579,
+    "protein": 21,
+    "carbs": 22,
+    "fat": 50,
+    "sugar": 4.4
+  },
+  {
+    "name": "Nerkowce",
+    "calories": 553,
+    "protein": 18,
+    "carbs": 30,
+    "fat": 44,
+    "sugar": 6
+  },
+  {
+    "name": "Masło orzechowe",
+    "calories": 588,
+    "protein": 25,
+    "carbs": 20,
+    "fat": 50,
+    "sugar": 9
+  },
+  {
+    "name": "Nasiona chia",
+    "calories": 486,
+    "protein": 16,
+    "carbs": 42,
+    "fat": 31,
+    "sugar": 0
+  },
+  {
+    "name": "Komosa ryżowa (quinoa, sucha)",
+    "calories": 368,
+    "protein": 14,
+    "carbs": 64,
+    "fat": 6,
+    "sugar": 0
+  },
+  {
+    "name": "Kasza gryczana (sucha)",
+    "calories": 343,
+    "protein": 13,
+    "carbs": 72,
+    "fat": 3.4,
+    "sugar": 0.9
+  },
+  {
+    "name": "Ziemniaki gotowane",
+    "calories": 87,
+    "protein": 1.9,
+    "carbs": 20,
+    "fat": 0.1,
+    "sugar": 1
+  },
+  {
+    "name": "Bataty",
+    "calories": 86,
+    "protein": 1.6,
+    "carbs": 20,
+    "fat": 0.1,
+    "sugar": 4.2
+  },
+  {
+    "name": "Oliwa z oliwek",
+    "calories": 884,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 100,
+    "sugar": 0,
+    "defaultUnit": "ml",
+    "density": 0.91
+  },
+  {
+    "name": "Oliwki zielone",
+    "calories": 145,
+    "protein": 1,
+    "carbs": 6,
+    "fat": 15,
+    "sugar": 0
+  },
+  {
+    "name": "Ser feta",
+    "calories": 265,
+    "protein": 14,
+    "carbs": 4,
+    "fat": 21,
+    "sugar": 4
+  },
+  {
+    "name": "Gruszka",
+    "calories": 57,
+    "protein": 0.4,
+    "carbs": 15,
+    "fat": 0.1,
+    "sugar": 10
+  },
+  {
+    "name": "Winogrona",
+    "calories": 69,
+    "protein": 0.7,
+    "carbs": 18,
+    "fat": 0.2,
+    "sugar": 15
+  },
+  {
+    "name": "Ananas",
+    "calories": 50,
+    "protein": 0.5,
+    "carbs": 13,
+    "fat": 0.1,
+    "sugar": 10
+  },
+  {
+    "name": "Mango",
+    "calories": 60,
+    "protein": 0.8,
+    "carbs": 15,
+    "fat": 0.4,
+    "sugar": 14
+  },
+  {
+    "name": "Kiwi",
+    "calories": 61,
+    "protein": 1.1,
+    "carbs": 15,
+    "fat": 0.5,
+    "sugar": 9
+  },
+  {
+    "name": "Arbuz",
+    "calories": 30,
+    "protein": 0.6,
+    "carbs": 8,
+    "fat": 0.2,
+    "sugar": 6
+  },
+  {
+    "name": "Melon",
+    "calories": 34,
+    "protein": 0.8,
+    "carbs": 8,
+    "fat": 0.2,
+    "sugar": 8
+  },
+  {
+    "name": "Brzoskwinia",
+    "calories": 39,
+    "protein": 0.9,
+    "carbs": 10,
+    "fat": 0.3,
+    "sugar": 8
+  },
+  {
+    "name": "Nektarynka",
+    "calories": 44,
+    "protein": 1.1,
+    "carbs": 11,
+    "fat": 0.3,
+    "sugar": 8
+  },
+  {
+    "name": "Śliwka",
+    "calories": 46,
+    "protein": 0.7,
+    "carbs": 11,
+    "fat": 0.3,
+    "sugar": 10
+  },
+  {
+    "name": "Czereśnie",
+    "calories": 63,
+    "protein": 1.1,
+    "carbs": 16,
+    "fat": 0.2,
+    "sugar": 13
+  },
+  {
+    "name": "Wiśnie",
+    "calories": 50,
+    "protein": 1,
+    "carbs": 12,
+    "fat": 0.3,
+    "sugar": 8
+  },
+  {
+    "name": "Morele",
+    "calories": 48,
+    "protein": 1.4,
+    "carbs": 11,
+    "fat": 0.4,
+    "sugar": 9
+  },
+  {
+    "name": "Grejpfrut",
+    "calories": 42,
+    "protein": 0.8,
+    "carbs": 11,
+    "fat": 0.1,
+    "sugar": 7
+  },
+  {
+    "name": "Granat",
+    "calories": 83,
+    "protein": 1.7,
+    "carbs": 19,
+    "fat": 1.2,
+    "sugar": 14
+  },
+  {
+    "name": "Cytryna",
+    "calories": 29,
+    "protein": 1.1,
+    "carbs": 9,
+    "fat": 0.3,
+    "sugar": 2.5
+  },
+  {
+    "name": "Limonka",
+    "calories": 30,
+    "protein": 0.7,
+    "carbs": 11,
+    "fat": 0.2,
+    "sugar": 1.7
+  },
+  {
+    "name": "Mandarynka",
+    "calories": 53,
+    "protein": 0.8,
+    "carbs": 13,
+    "fat": 0.3,
+    "sugar": 11
+  },
+  {
+    "name": "Maliny",
+    "calories": 52,
+    "protein": 1.2,
+    "carbs": 12,
+    "fat": 0.7,
+    "sugar": 4.4
+  },
+  {
+    "name": "Jeżyny",
+    "calories": 43,
+    "protein": 1.4,
+    "carbs": 10,
+    "fat": 0.5,
+    "sugar": 4.9
+  },
+  {
+    "name": "Sałata lodowa",
+    "calories": 14,
+    "protein": 0.9,
+    "carbs": 3,
+    "fat": 0.1,
+    "sugar": 2
+  },
+  {
+    "name": "Szpinak",
+    "calories": 23,
+    "protein": 2.9,
+    "carbs": 3.6,
+    "fat": 0.4,
+    "sugar": 0.4
+  },
+  {
+    "name": "Jarmuż",
+    "calories": 35,
+    "protein": 2.9,
+    "carbs": 4.4,
+    "fat": 1.5,
+    "sugar": 1.2
+  },
+  {
+    "name": "Rukola",
+    "calories": 25,
+    "protein": 2.6,
+    "carbs": 3.7,
+    "fat": 0.7,
+    "sugar": 2
+  },
+  {
+    "name": "Cukinia",
+    "calories": 17,
+    "protein": 1.2,
+    "carbs": 3.1,
+    "fat": 0.3,
+    "sugar": 2.5
+  },
+  {
+    "name": "Bakłażan",
+    "calories": 25,
+    "protein": 1,
+    "carbs": 6,
+    "fat": 0.2,
+    "sugar": 3.5
+  },
+  {
+    "name": "Kalafior",
+    "calories": 25,
+    "protein": 1.9,
+    "carbs": 5,
+    "fat": 0.3,
+    "sugar": 2
+  },
+  {
+    "name": "Kapusta biała",
+    "calories": 25,
+    "protein": 1.3,
+    "carbs": 6,
+    "fat": 0.1,
+    "sugar": 3.2
+  },
+  {
+    "name": "Kapusta czerwona",
+    "calories": 31,
+    "protein": 1.4,
+    "carbs": 7,
+    "fat": 0.2,
+    "sugar": 3.8
+  },
+  {
+    "name": "Kapusta kiszona",
+    "calories": 19,
+    "protein": 1,
+    "carbs": 4,
+    "fat": 0.1,
+    "sugar": 1.8
+  },
+  {
+    "name": "Burak",
+    "calories": 43,
+    "protein": 1.6,
+    "carbs": 10,
+    "fat": 0.2,
+    "sugar": 7
+  },
+  {
+    "name": "Cebula",
+    "calories": 40,
+    "protein": 1.1,
+    "carbs": 9,
+    "fat": 0.1,
+    "sugar": 4.2
+  },
+  {
+    "name": "Czosnek",
+    "calories": 149,
+    "protein": 6.4,
+    "carbs": 33,
+    "fat": 0.5,
+    "sugar": 1
+  },
+  {
+    "name": "Por",
+    "calories": 61,
+    "protein": 1.5,
+    "carbs": 14,
+    "fat": 0.3,
+    "sugar": 3.9
+  },
+  {
+    "name": "Kukurydza konserwowa",
+    "calories": 96,
+    "protein": 3.4,
+    "carbs": 21,
+    "fat": 1.5,
+    "sugar": 4.5
+  },
+  {
+    "name": "Groszek zielony",
+    "calories": 81,
+    "protein": 5.4,
+    "carbs": 14,
+    "fat": 0.4,
+    "sugar": 6
+  },
+  {
+    "name": "Fasolka szparagowa",
+    "calories": 31,
+    "protein": 1.8,
+    "carbs": 7,
+    "fat": 0.1,
+    "sugar": 3.3
+  },
+  {
+    "name": "Pieczarki",
+    "calories": 22,
+    "protein": 3.1,
+    "carbs": 3.3,
+    "fat": 0.3,
+    "sugar": 2
+  },
+  {
+    "name": "Szparagi",
+    "calories": 20,
+    "protein": 2.2,
+    "carbs": 3.9,
+    "fat": 0.1,
+    "sugar": 1.9
+  },
+  {
+    "name": "Seler naciowy",
+    "calories": 16,
+    "protein": 0.7,
+    "carbs": 3,
+    "fat": 0.2,
+    "sugar": 1.3
+  },
+  {
+    "name": "Seler korzeniowy",
+    "calories": 42,
+    "protein": 1.5,
+    "carbs": 9,
+    "fat": 0.3,
+    "sugar": 1.6
+  },
+  {
+    "name": "Pietruszka (korzeń)",
+    "calories": 75,
+    "protein": 1.5,
+    "carbs": 18,
+    "fat": 0.3,
+    "sugar": 6
+  },
+  {
+    "name": "Rzodkiewka",
+    "calories": 16,
+    "protein": 0.7,
+    "carbs": 3.4,
+    "fat": 0.1,
+    "sugar": 2
+  },
+  {
+    "name": "Dynia",
+    "calories": 26,
+    "protein": 1,
+    "carbs": 6.5,
+    "fat": 0.1,
+    "sugar": 2.8
+  },
+  {
+    "name": "Brukselka",
+    "calories": 43,
+    "protein": 3.4,
+    "carbs": 9,
+    "fat": 0.3,
+    "sugar": 2.2
+  },
+  {
+    "name": "Woda niegazowana",
+    "calories": 0,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Woda gazowana",
+    "calories": 0,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Coca-Cola",
+    "calories": 42,
+    "protein": 0,
+    "carbs": 10.6,
+    "fat": 0,
+    "sugar": 10.6
+  },
+  {
+    "name": "Coca-Cola Zero",
+    "calories": 1,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Pepsi",
+    "calories": 42,
+    "protein": 0,
+    "carbs": 10.6,
+    "fat": 0,
+    "sugar": 10.6
+  },
+  {
+    "name": "Pepsi Max",
+    "calories": 1,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Sprite",
+    "calories": 38,
+    "protein": 0,
+    "carbs": 9,
+    "fat": 0,
+    "sugar": 9
+  },
+  {
+    "name": "Fanta pomarańczowa",
+    "calories": 46,
+    "protein": 0,
+    "carbs": 11.6,
+    "fat": 0,
+    "sugar": 11.6
+  },
+  {
+    "name": "Ice tea brzoskwiniowa",
+    "calories": 30,
+    "protein": 0,
+    "carbs": 7,
+    "fat": 0,
+    "sugar": 7
+  },
+  {
+    "name": "Red Bull",
+    "calories": 45,
+    "protein": 0,
+    "carbs": 11,
+    "fat": 0,
+    "sugar": 11
+  },
+  {
+    "name": "Monster Energy",
+    "calories": 45,
+    "protein": 0,
+    "carbs": 11,
+    "fat": 0,
+    "sugar": 11
+  },
+  {
+    "name": "Sok pomarańczowy 100%",
+    "calories": 45,
+    "protein": 0.7,
+    "carbs": 10,
+    "fat": 0.2,
+    "sugar": 8.4
+  },
+  {
+    "name": "Sok jabłkowy 100%",
+    "calories": 46,
+    "protein": 0.1,
+    "carbs": 11,
+    "fat": 0.1,
+    "sugar": 10
+  },
+  {
+    "name": "Sok marchwiowy",
+    "calories": 40,
+    "protein": 0.7,
+    "carbs": 9,
+    "fat": 0.2,
+    "sugar": 3.9
+  },
+  {
+    "name": "Sok z czarnej porzeczki 100%",
+    "calories": 54,
+    "protein": 0.7,
+    "carbs": 13,
+    "fat": 0.2,
+    "sugar": 10.6
+  },
+  {
+    "name": "Kawa czarna",
+    "calories": 1,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Herbata czarna",
+    "calories": 1,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  },
+  {
+    "name": "Piwo jasne",
+    "calories": 43,
+    "protein": 0.5,
+    "carbs": 3.6,
+    "fat": 0,
+    "sugar": 0.3
+  },
+  {
+    "name": "Wino czerwone wytrawne",
+    "calories": 85,
+    "protein": 0,
+    "carbs": 2.7,
+    "fat": 0,
+    "sugar": 0.6
+  },
+  {
+    "name": "Wino białe wytrawne",
+    "calories": 82,
+    "protein": 0,
+    "carbs": 2.6,
+    "fat": 0,
+    "sugar": 0.6
+  },
+  {
+    "name": "Wódka 40%",
+    "calories": 231,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
+    "sugar": 0
+  }
+]

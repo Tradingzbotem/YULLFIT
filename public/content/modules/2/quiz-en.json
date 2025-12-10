@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Which tissue connects muscle to bone?",
+    "options": [
+      "Ligaments",
+      "Tendons",
+      "Cartilage",
+      "Fascia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which joint type allows the widest range of motion in the limbs?",
+    "options": [
+      "Fibrous",
+      "Cartilaginous",
+      "Synovial",
+      "Fixed"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "During elbow flexion, which muscle acts as the agonist?",
+    "options": [
+      "Triceps brachii",
+      "Biceps brachii",
+      "Deltoid",
+      "Latissimus dorsi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Flexion is defined as…",
+    "options": [
+      "Increasing the angle between bones",
+      "Decreasing the angle between bones",
+      "Rotating a bone outward",
+      "Moving a limb toward the mid‑line"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which group primarily produces pushing movements like the bench press?",
+    "options": [
+      "Back (upper back)",
+      "Shoulders (deltoids)",
+      "Chest (pectorals)",
+      "Hamstrings"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which pattern is a hip hinge movement?",
+    "options": [
+      "Deadlift",
+      "Overhead press",
+      "Lunge",
+      "Sit‑up"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progressive overload means…",
+    "options": [
+      "Keeping training load constant",
+      "Randomly changing exercises daily",
+      "Gradually increasing resistance/reps/duration",
+      "Training until failure every set"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A proper warm‑up mainly helps by…",
+    "options": [
+      "Reducing blood flow",
+      "Increasing blood flow and mobility",
+      "Exhausting muscles before training",
+      "Only burning extra calories"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The core muscles primarily…",
+    "options": [
+      "Move the elbows",
+      "Stabilise the trunk and protect the spine",
+      "Only rotate the shoulder",
+      "Extend the knee"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which pair are calf muscles?",
+    "options": [
+      "Quadriceps and hamstrings",
+      "Gastrocnemius and soleus",
+      "Biceps and triceps",
+      "Gluteus maximus and medius"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which tissue connects muscle to bone?",
+    "options": [
+      "Ligaments",
+      "Tendons",
+      "Cartilage",
+      "Fascia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which joint type allows the widest range of motion in the limbs?",
+    "options": [
+      "Fibrous",
+      "Cartilaginous",
+      "Synovial",
+      "Fixed"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "During elbow flexion, which muscle acts as the agonist?",
+    "options": [
+      "Triceps brachii",
+      "Biceps brachii",
+      "Deltoid",
+      "Latissimus dorsi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Flexion is defined as…",
+    "options": [
+      "Increasing the angle between bones",
+      "Decreasing the angle between bones",
+      "Rotating a bone outward",
+      "Moving a limb toward the mid‑line"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which group primarily produces pushing movements like the bench press?",
+    "options": [
+      "Back (upper back)",
+      "Shoulders (deltoids)",
+      "Chest (pectorals)",
+      "Hamstrings"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which pattern is a hip hinge movement?",
+    "options": [
+      "Deadlift",
+      "Overhead press",
+      "Lunge",
+      "Sit‑up"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progressive overload means…",
+    "options": [
+      "Keeping training load constant",
+      "Randomly changing exercises daily",
+      "Gradually increasing resistance/reps/duration",
+      "Training until failure every set"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A proper warm‑up mainly helps by…",
+    "options": [
+      "Reducing blood flow",
+      "Increasing blood flow and mobility",
+      "Exhausting muscles before training",
+      "Only burning extra calories"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The core muscles primarily…",
+    "options": [
+      "Move the elbows",
+      "Stabilise the trunk and protect the spine",
+      "Only rotate the shoulder",
+      "Extend the knee"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which pair are calf muscles?",
+    "options": [
+      "Quadriceps and hamstrings",
+      "Gastrocnemius and soleus",
+      "Biceps and triceps",
+      "Gluteus maximus and medius"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which tissue connects muscle to bone?",
+    "options": [
+      "Ligaments",
+      "Tendons",
+      "Cartilage",
+      "Fascia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which joint type allows the widest range of motion in the limbs?",
+    "options": [
+      "Fibrous",
+      "Cartilaginous",
+      "Synovial",
+      "Fixed"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "During elbow flexion, which muscle acts as the agonist?",
+    "options": [
+      "Triceps brachii",
+      "Biceps brachii",
+      "Deltoid",
+      "Latissimus dorsi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Flexion is defined as…",
+    "options": [
+      "Increasing the angle between bones",
+      "Decreasing the angle between bones",
+      "Rotating a bone outward",
+      "Moving a limb toward the mid‑line"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which group primarily produces pushing movements like the bench press?",
+    "options": [
+      "Back (upper back)",
+      "Shoulders (deltoids)",
+      "Chest (pectorals)",
+      "Hamstrings"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which pattern is a hip hinge movement?",
+    "options": [
+      "Deadlift",
+      "Overhead press",
+      "Lunge",
+      "Sit‑up"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progressive overload means…",
+    "options": [
+      "Keeping training load constant",
+      "Randomly changing exercises daily",
+      "Gradually increasing resistance/reps/duration",
+      "Training until failure every set"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A proper warm‑up mainly helps by…",
+    "options": [
+      "Reducing blood flow",
+      "Increasing blood flow and mobility",
+      "Exhausting muscles before training",
+      "Only burning extra calories"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The core muscles primarily…",
+    "options": [
+      "Move the elbows",
+      "Stabilise the trunk and protect the spine",
+      "Only rotate the shoulder",
+      "Extend the knee"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which pair are calf muscles?",
+    "options": [
+      "Quadriceps and hamstrings",
+      "Gastrocnemius and soleus",
+      "Biceps and triceps",
+      "Gluteus maximus and medius"
+    ],
+    "correctAnswer": 1
+  }
+]

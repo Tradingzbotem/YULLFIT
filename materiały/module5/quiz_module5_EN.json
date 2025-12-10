@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What is the recommended amount of moderate‑intensity aerobic activity per week for adults?",
+    "options": [
+      "150–300 minutes",
+      "30–60 minutes",
+      "60–90 minutes",
+      "15–30 minutes"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How many minutes of vigorous‑intensity aerobic activity per week provide substantial health benefits?",
+    "options": [
+      "75–150 minutes",
+      "15–30 minutes",
+      "300–450 minutes",
+      "90–150 minutes"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which type of exercise raises heart rate and breathing but still allows conversation?",
+    "options": [
+      "Moderate‑intensity",
+      "Vigorous‑intensity",
+      "HIIT",
+      "Anaerobic"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Examples of moderate‑intensity exercise include:",
+    "options": [
+      "Brisk walking",
+      "Running",
+      "Sprinting",
+      "High‑intensity interval training"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Examples of vigorous‑intensity exercise include:",
+    "options": [
+      "Running or fast cycling",
+      "Casual yoga",
+      "Leisure walking",
+      "Light stretching"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which statement about vigorous‑intensity activity is true?",
+    "options": [
+      "1 minute of vigorous activity counts the same as 2 minutes of moderate activity",
+      "It always requires equipment",
+      "It is safer than moderate activity",
+      "It doesn’t elevate breathing"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "HIIT training involves:",
+    "options": [
+      "Alternating short bursts of high‑intensity effort with recovery periods",
+      "Only steady‑state long workouts",
+      "Stretching and mobility exercises",
+      "Lifting heavy weights"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Benefits of cardiovascular training include:",
+    "options": [
+      "Improved heart health",
+      "Decreased endurance",
+      "Weaker bones",
+      "Lower energy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a low‑impact cardio option suitable for joint concerns?",
+    "options": [
+      "Elliptical training",
+      "Sprint intervals",
+      "Jumping rope",
+      "Football scrimmage"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "The “F” in FITT stands for:",
+    "options": [
+      "Frequency",
+      "Flexibility",
+      "Force",
+      "Function"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following describes steady‑state cardio?",
+    "options": [
+      "Maintaining a consistent moderate intensity",
+      "Short bursts at maximum effort",
+      "Alternating high and low intensities",
+      "Circuit training"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which is a characteristic of vigorous‑intensity exercise?",
+    "options": [
+      "Rapid breathing and inability to speak full sentences",
+      "Easy conversation possible",
+      "Heart rate unchanged",
+      "Low impact only"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What should you do before beginning a cardio session?",
+    "options": [
+      "Warm up for 5–10 minutes",
+      "Start with maximum effort",
+      "Skip warm‑up",
+      "Stay immobile"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "A simple way to estimate moderate intensity is that your heart rate is ______ of your maximum heart rate.",
+    "options": [
+      "50–70 %",
+      "30–40 %",
+      "80–90 %",
+      "95–100 %"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why is cross‑training beneficial?",
+    "options": [
+      "It prevents boredom and reduces repetitive stress",
+      "It is mandatory",
+      "It reduces strength",
+      "It shortens recovery"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a safety guideline for cardio and HIIT?",
+    "options": [
+      "Gradually increase duration and intensity",
+      "Skip hydration",
+      "Always exercise in extreme heat",
+      "Avoid warming up"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which statement about high‑intensity interval training is FALSE?",
+    "options": [
+      "It requires continuous sustained moderate intensity",
+      "Beginners should start with longer recovery periods",
+      "HIIT improves VO₂ max",
+      "It alternates intense bouts with rest"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Metabolic training primarily aims to:",
+    "options": [
+      "Improve both aerobic and anaerobic conditioning",
+      "Increase flexibility only",
+      "Replace all strength training",
+      "Focus solely on stretching"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which benefit is associated with cardiovascular training?",
+    "options": [
+      "Reduced risk of type 2 diabetes",
+      "Weaker immune system",
+      "Decreased bone density",
+      "Increased risk of heart disease"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "The recommended range of vigorous‑intensity minutes per week (75–150) is equivalent to how many minutes of moderate‑intensity activity?",
+    "options": [
+      "150–300 minutes",
+      "10–20 minutes",
+      "30–45 minutes",
+      "500–600 minutes"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How can you reduce the risk of injury during cardio?",
+    "options": [
+      "Use proper footwear and equipment",
+      "Ignore pain",
+      "Avoid rest",
+      "Overtrain"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is one indicator of vigorous‑intensity exercise?",
+    "options": [
+      "Breathing is rapid and conversation is difficult",
+      "Heart rate remains at resting level",
+      "Very little sweat",
+      "Relaxed posture"
+    ],
+    "correctAnswer": 0
+  }
+]

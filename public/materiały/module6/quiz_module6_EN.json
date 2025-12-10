@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Which macronutrient is the body's primary energy source?",
+    "options": [
+      "Carbohydrates",
+      "Protein",
+      "Fat",
+      "Vitamins"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What percentage of total calories should typically come from carbohydrates according to dietary reference intakes?",
+    "options": [
+      "10–20 %",
+      "30–40 %",
+      "45–65 %",
+      "70–80 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Complex carbohydrates are found in ____",
+    "options": [
+      "Whole grains",
+      "Candy",
+      "Soft drinks",
+      "Butter"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Simple sugars digest quickly and can cause ____",
+    "options": [
+      "Steady blood sugar",
+      "Blood sugar spikes",
+      "Dehydration",
+      "Weight loss"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Protein should make up roughly what percentage of daily calories?",
+    "options": [
+      "5–10 %",
+      "10–35 %",
+      "40–50 %",
+      "60–70 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of these is a plant‑based source of protein?",
+    "options": [
+      "Chicken breast",
+      "Brown rice",
+      "Lentils",
+      "Butter"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Healthy fats include unsaturated fats found in ____",
+    "options": [
+      "Butter and lard",
+      "Olive oil and nuts",
+      "Fried chicken skin",
+      "Hydrogenated margarine"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The WHO recommends that total fat intake should be __ of total energy.",
+    "options": [
+      "Less than 10 %",
+      "Less than 20 %",
+      "Less than 30 %",
+      "Less than 40 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Saturated fats should be limited to less than __ of total energy.",
+    "options": [
+      "5 %",
+      "10 %",
+      "20 %",
+      "30 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Trans fats are commonly found in ____",
+    "options": [
+      "Fresh fruits",
+      "Partially hydrogenated oils",
+      "Steamed vegetables",
+      "Plain yogurt"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Micronutrients include ____",
+    "options": [
+      "Carbohydrates",
+      "Proteins",
+      "Vitamins and minerals",
+      "Fats"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Adults should eat at least how many portions of fruit and vegetables per day?",
+    "options": [
+      "Two portions (≈150 g)",
+      "Three portions (≈200 g)",
+      "Five portions (≈400 g)",
+      "Eight portions (≈700 g)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Free sugars should account for less than what proportion of total energy intake according to WHO?",
+    "options": [
+      "5 %",
+      "10 %",
+      "20 %",
+      "30 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which beverage is best to stay hydrated without adding free sugars?",
+    "options": [
+      "Soft drinks",
+      "100 % fruit juice",
+      "Herbal tea",
+      "Sweetened coffee"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A quarter of the plate should be reserved for complex carbohydrates such as ____",
+    "options": [
+      "White rice",
+      "Potato chips",
+      "Brown rice or quinoa",
+      "Candies"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which of these is a healthy snack rich in fibre and unsaturated fats?",
+    "options": [
+      "Celery sticks with peanut butter",
+      "Bacon strips",
+      "Chocolate bar",
+      "Fried potato chips"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Excessive sodium intake is associated with ____",
+    "options": [
+      "High blood pressure",
+      "Increased muscle growth",
+      "Better hydration",
+      "Improved vision"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Reading nutrition labels helps you monitor ____",
+    "options": [
+      "Added sugars and saturated fat",
+      "Only calories",
+      "Colourful packaging",
+      "Cooking time"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a good tip for increasing fibre intake?",
+    "options": [
+      "Choose refined grains",
+      "Drink sugary beverages",
+      "Eat more vegetables and legumes",
+      "Skip breakfast"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which vitamin helps with calcium absorption and is often under‑consumed?",
+    "options": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin B12"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How can you reduce free sugar intake?",
+    "options": [
+      "Drink water instead of sweetened beverages",
+      "Add extra sugar to coffee",
+      "Eat candy as snacks",
+      "Skip breakfast"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is a common sign of dehydration?",
+    "options": [
+      "Clear urine",
+      "Feeling energetic",
+      "Thirst and dark‑coloured urine",
+      "Improved focus"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Why is it important to include healthy fats in the diet?",
+    "options": [
+      "They are the primary energy source for the brain",
+      "They help absorb fat‑soluble vitamins",
+      "They supply no calories",
+      "They replace proteins"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which food is high in saturated fat and should be eaten in moderation?",
+    "options": [
+      "Avocado",
+      "Olive oil",
+      "Butter",
+      "Almonds"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Whole grains provide more __ than refined grains.",
+    "options": [
+      "Sugars",
+      "Fibre and nutrients",
+      "Trans fats",
+      "Sodium"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement about proteins is true?",
+    "options": [
+      "They are only found in animal products",
+      "They help build and repair tissues",
+      "They are not needed for immune function",
+      "They should make up more than half of your calories"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does the 30‑day plan recommend in the first two weeks?",
+    "options": [
+      "Start a strict low‑carb diet",
+      "Keep a food diary and increase water intake",
+      "Skip meals to reduce calories",
+      "Eat only fruit"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do after completing the 30‑day plan?",
+    "options": [
+      "Return to old habits immediately",
+      "Analyse your food diary and set new goals",
+      "Stop monitoring your diet completely",
+      "Try a different crash diet each month"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which macronutrient is the body's primary energy source?",
+    "options": [
+      "Carbohydrates",
+      "Protein",
+      "Fat",
+      "Vitamins"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What percentage of total calories should typically come from carbohydrates according to dietary reference intakes?",
+    "options": [
+      "10–20 %",
+      "30–40 %",
+      "45–65 %",
+      "70–80 %"
+    ],
+    "correctAnswer": 2
+  }
+]

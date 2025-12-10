@@ -1,0 +1,55 @@
+{
+  "title": "YullFit Level 1 – Module 4: Functional Training & Mobility",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Functional training focuses on movements that replicate activities of daily life. Unlike machine‑based isolation exercises, it uses compound patterns such as squats, lifts and pushes that recruit multiple muscle groups. Because these exercises mimic sitting down, picking up groceries or climbing stairs, they enhance your ability to perform everyday tasks and improve overall mobility. This module explains why functional training and mobility work are essential in a balanced program and how to perform them safely.</p>"
+    },
+    {
+      "id": "what-is-functional",
+      "title": "What is functional training?",
+      "content": "<p>Functional strength training builds usable strength that carries over to daily life — the aim is to improve how your body functions, not just increase muscle size.</p><ul><li><strong>Real‑life movements.</strong> Exercises mimic common motions such as lifting, pushing and squatting; multiple joints and muscles work together.</li><li><strong>Multi‑joint, multi‑muscle work.</strong> For example, a squat engages quadriceps, glutes, hamstrings and core.</li><li><strong>Stability and coordination.</strong> Because the body moves through space, these exercises challenge balance and proprioception, strengthening stabilisers that support the joints.</li><li><strong>Body‑weight or free‑weight tools.</strong> Many movements use just body weight, dumbbells, kettlebells or bands.</li></ul>"
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits of functional training",
+      "content": "<ul><li><strong>Improved balance and coordination.</strong> Compound patterns engage the core and stabilisers.</li><li><strong>Greater strength and flexibility.</strong> Working through full ranges recruits different muscles and improves joint flexibility.</li><li><strong>Enhanced mobility.</strong> Promotes full range of motion at the joints, reducing stiffness risk.</li><li><strong>Better performance in daily tasks.</strong> Training squats, hinges, pushes and pulls makes lifting, stair‑climbing and standing up easier.</li><li><strong>Injury prevention.</strong> Strengthening stabilisers and patterns helps manage loads efficiently and reduces the likelihood of strains and falls.</li></ul>"
+    },
+    {
+      "id": "movement-patterns",
+      "title": "Key functional movement patterns",
+      "content": "<ol><li><strong>Squat pattern.</strong> e.g., bodyweight squat, goblet squat, box squat — mimics sitting down and standing up.</li><li><strong>Hinge pattern.</strong> e.g., deadlift, hip hinge, Romanian deadlift — bend at the hips with a neutral spine; engages hamstrings and glutes.</li><li><strong>Push pattern.</strong> e.g., push‑up, overhead press — pushing weight away using chest, shoulders and triceps.</li><li><strong>Pull pattern.</strong> e.g., row, pull‑up, face pull — back and biceps pull weight toward the body.</li><li><strong>Lunge pattern.</strong> e.g., forward/reverse lunge, step‑up — builds unilateral strength and stability.</li><li><strong>Rotate and anti‑rotate.</strong> e.g., woodchop, Russian twist, Pallof press — trains core control in rotational and anti‑rotational tasks.</li></ol><p>Include at least one exercise from each pattern. Start with body‑weight variations to master technique and add resistance gradually.</p>"
+    },
+    {
+      "id": "mobility-flexibility",
+      "title": "Mobility and flexibility",
+      "content": "<p>Mobility is the ability of a joint to move through its full range of motion. Functional training improves mobility by targeting frequently used muscles and joints and promoting large ranges of motion. Flexibility refers to muscle/soft‑tissue length; stretching helps maintain or improve it.</p><ul><li><strong>Static stretching.</strong> Holding at end‑range can lengthen soft tissue; can be assisted or unassisted.</li><li><strong>Dynamic stretching.</strong> Moving through ranges without holding the end position; warms muscles and soft tissues.</li><li><strong>PNF.</strong> Combines static stretching with muscle contractions.</li></ul>"
+    },
+    {
+      "id": "stretching-recommendations",
+      "title": "Stretching recommendations",
+      "content": "<p>To acutely increase range of motion, perform two bouts of 5–30 seconds of stretching per muscle. Any technique (static, dynamic or PNF) shows similar short‑term effects. For long‑term flexibility, use static or PNF stretching for 2–3 sets daily, each held 30–120 seconds per muscle. Avoid prolonged static stretches (>60 s per muscle) before maximal strength or explosive work, as they may reduce force. Short static stretching within a dynamic warm‑up and dynamic stretching do not impair performance and can increase range of motion.</p>"
+    },
+    {
+      "id": "core-balance",
+      "title": "Core stability and balance",
+      "content": "<ul><li>Practise anti‑rotation exercises (Pallof press, planks) to teach the core to resist unwanted movement.</li><li>Include dynamic core drills like bird‑dog, dead bug and mountain climbers that coordinate limbs with trunk stability.</li><li>Use unilateral (single‑leg/arm) variations to challenge balance and proprioception.</li></ul><p>A strong core enhances posture, reduces back pain and supports functional movements.</p>"
+    },
+    {
+      "id": "assessing-mobility",
+      "title": "Assessing mobility and progress",
+      "content": "<ul><li><strong>Overhead squat test.</strong> Look for compensations such as heels lifting or knees collapsing inward.</li><li><strong>Ankle dorsiflexion test.</strong> From ~5 cm from a wall, lunge forward keeping the heel down; inability to touch indicates limited mobility.</li><li><strong>Shoulder reach test.</strong> Hands reaching to touch from over‑shoulder and behind‑back; limitation suggests tight chest/shoulders/triceps.</li></ul><p>Record results and retest every 4–6 weeks.</p>"
+    },
+    {
+      "id": "safety",
+      "title": "Safety and injury prevention",
+      "content": "<ol><li><strong>Warm up dynamically.</strong> 5–10 minutes light cardio plus dynamic stretches; avoid long static stretches before heavy lifting.</li><li><strong>Master technique.</strong> Start with bodyweight; keep a neutral spine before adding load.</li><li><strong>Progress gradually.</strong> Increase load/complexity in small steps.</li><li><strong>Listen to your body.</strong> Mild stretch discomfort is normal; stop if you feel pain or joint instability; rest adequately.</li><li><strong>Seek guidance if needed.</strong> Consult a certified trainer or physiotherapist for personalised advice.</li></ol>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Functional training uses daily‑life patterns to build strength, balance and mobility, recruiting multiple muscles and joints to improve coordination and reduce injury risk. Incorporate squats, hinges, pushes, pulls, lunges and rotational work; use dynamic warm‑ups and static/PNF stretches after sessions. Short 5–30 s stretches suit warm‑ups, while 30–120 s holds improve flexibility over time. Practising these principles refines movement patterns, maintains joint health and expands freedom of movement.</p>"
+    }
+  ]
+}

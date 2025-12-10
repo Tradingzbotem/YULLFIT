@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Jaka jest zalecana ilość umiarkowanie intensywnej aktywności aerobowej dla dorosłych tygodniowo?",
+    "options": [
+      "150–300 minut",
+      "30–60 minut",
+      "60–90 minut",
+      "15–30 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Ile minut intensywnej aktywności aerobowej tygodniowo zapewnia znaczące korzyści zdrowotne?",
+    "options": [
+      "75–150 minut",
+      "15–30 minut",
+      "300–450 minut",
+      "90–150 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady umiarkowanie intensywnych ćwiczeń to:",
+    "options": [
+      "Szybki marsz",
+      "Bieganie",
+      "Sprint",
+      "Trening HIIT"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady intensywnych ćwiczeń to:",
+    "options": [
+      "Bieganie lub szybka jazda na rowerze",
+      "Ćwiczenia jogi",
+      "Spacer rekreacyjny",
+      "Lekkie rozciąganie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Według wytycznych dorośli powinni wykonywać trening siłowy obejmujący wszystkie główne grupy mięśni przez ile dni w tygodniu?",
+    "options": [
+      "Co najmniej 2 dni",
+      "5 dni",
+      "7 dni",
+      "1 dzień"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które stwierdzenie o aktywności o wysokiej intensywności jest prawdziwe?",
+    "options": [
+      "1 minuta intensywnej aktywności liczy się tak samo jak 2 minuty umiarkowanej aktywności",
+      "Zawsze wymaga sprzętu",
+      "Jest bezpieczniejsza niż umiarkowana aktywność",
+      "Nie zwiększa oddechu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Trening HIIT polega na:",
+    "options": [
+      "Naprzemiennym wykonywaniu krótkich serii wysiłku o wysokiej intensywności i okresów odpoczynku",
+      "Wyłącznie długich sesjach stałego tempa",
+      "Ćwiczeniach rozciągających i mobilizacyjnych",
+      "Podnoszeniu ciężarów"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Korzyści z treningu cardio obejmują:",
+    "options": [
+      "Poprawę zdrowia serca",
+      "Zmniejszenie wytrzymałości",
+      "Oslabienie kości",
+      "Zmniejszenie energii"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych opcji jest niskoudarową aktywnością cardio odpowiednią przy problemach ze stawami?",
+    "options": [
+      "Trening na orbitreku",
+      "Trening sprintu",
+      "Skakanie na skakance",
+      "Mecz piłki nożnej"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "W zasadzie FITT litera „I” oznacza:",
+    "options": [
+      "Intensywność",
+      "Interwał",
+      "Integracja",
+      "Uderzenie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Litera „F” w zasadzie FITT oznacza:",
+    "options": [
+      "Częstotliwość",
+      "Elastyczność",
+      "Siła",
+      "Funkcja"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Do monitorowania intensywności można użyć skali:",
+    "options": [
+      "Odczuwanego wysiłku (RPE)",
+      "Masy ciała",
+      "Współczynnika oddechowego",
+      "Elektrokardiogramu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które z poniższych opisuje trening cardio w stałym tempie?",
+    "options": [
+      "Utrzymanie stałej umiarkowanej intensywności",
+      "Krótki maksymalny wysiłek",
+      "Naprzemienne wysoka i umiarkowana intensywność",
+      "Trening obwodowy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która cecha charakteryzuje ćwiczenia o wysokiej intensywności?",
+    "options": [
+      "Szybkie oddychanie i trudność mówienia pełnymi zdaniami",
+      "Łatwa rozmowa",
+      "Brak zmiany tętna",
+      "Tylko niski wpływ"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Co powinieneś zrobić przed rozpoczęciem sesji cardio?",
+    "options": [
+      "Wykonać rozgrzewkę przez 5–10 minut",
+      "Rozpocząć od maksymalnego wysiłku",
+      "Pominąć rozgrzewkę",
+      "Pozostać nieruchomo"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Prosty sposób na określenie umiarkowanej intensywności to tętno na poziomie ______ maksymalnego tętna.",
+    "options": [
+      "50–70 %",
+      "30–40 %",
+      "80–90 %",
+      "95–100 %"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Dlaczego cross‑training jest korzystny?",
+    "options": [
+      "Zapobiega znudzeniu i zmniejsza przeciążenia",
+      "Jest obowiązkowy",
+      "Zmniejsza siłę",
+      "Skraca regenerację"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych jest zasadą bezpieczeństwa podczas cardio i HIIT?",
+    "options": [
+      "Stopniowo zwiększaj czas i intensywność",
+      "Pomiń nawodnienie",
+      "Zawsze ćwicz w ekstremalnym upale",
+      "Unikaj rozgrzewki"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które stwierdzenie dotyczące HIIT jest FAŁSZYWE?",
+    "options": [
+      "Wymaga ciągłej umiarkowanej intensywności",
+      "Początkujący powinni zaczynać od dłuższych przerw regeneracyjnych",
+      "HIIT poprawia VO₂ max",
+      "Trening polega na naprzemiennym wysiłku i odpoczynku"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Trening metaboliczny przede wszystkim ma na celu:",
+    "options": [
+      "Poprawę kondycji aerobowej i anaerobowej",
+      "Zwiększenie wyłącznie elastyczności",
+      "Zastąpienie całego treningu siłowego",
+      "Skupienie się tylko na rozciąganiu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Podczas HIIT odcinki wysiłku zwykle trwają:",
+    "options": [
+      "20–40 sekund",
+      "5–10 minut",
+      "60 minut",
+      "2 minuty"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która korzyść jest związana z treningiem cardio?",
+    "options": [
+      "Zmniejszone ryzyko cukrzycy typu 2",
+      "Oslabiony układ odpornościowy",
+      "Zmniejszona gęstość kości",
+      "Zwiększone ryzyko chorób serca"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Zakres minut intensywnej aktywności tygodniowo (75–150) odpowiada ilu minutom umiarkowanej aktywności?",
+    "options": [
+      "150–300 minut",
+      "10–20 minut",
+      "30–45 minut",
+      "500–600 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jak możesz zmniejszyć ryzyko kontuzji podczas cardio?",
+    "options": [
+      "Używać odpowiedniego obuwia i sprzętu",
+      "Ignorować ból",
+      "Unikać odpoczynku",
+      "Nadmiernie trenować"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaki wskaźnik świadczy o wysokiej intensywności ćwiczeń?",
+    "options": [
+      "Szybkie oddychanie i trudność rozmowy",
+      "Tętno pozostaje na poziomie spoczynkowym",
+      "Bardzo niewielkie pocenie",
+      "Wyprostowana sylwetka"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Czas całkowitej pracy w treningu HIIT zazwyczaj mieści się w przedziale:",
+    "options": [
+      "10–20 minut",
+      "60–90 minut",
+      "90–120 minut",
+      "1–2 minuty"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaka jest zalecana ilość umiarkowanie intensywnej aktywności aerobowej dla dorosłych tygodniowo?",
+    "options": [
+      "150–300 minut",
+      "30–60 minut",
+      "60–90 minut",
+      "15–30 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Ile minut intensywnej aktywności aerobowej tygodniowo zapewnia znaczące korzyści zdrowotne?",
+    "options": [
+      "75–150 minut",
+      "15–30 minut",
+      "300–450 minut",
+      "90–150 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady umiarkowanie intensywnych ćwiczeń to:",
+    "options": [
+      "Szybki marsz",
+      "Bieganie",
+      "Sprint",
+      "Trening HIIT"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady intensywnych ćwiczeń to:",
+    "options": [
+      "Bieganie lub szybka jazda na rowerze",
+      "Ćwiczenia jogi",
+      "Spacer rekreacyjny",
+      "Lekkie rozciąganie"
+    ],
+    "correctAnswer": 0
+  }
+]

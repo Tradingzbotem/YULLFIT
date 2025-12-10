@@ -1,0 +1,82 @@
+[
+  {
+    "id": "module1",
+    "title": "Introduction to Healthy Lifestyle",
+    "language": "EN",
+    "slug": "introduction",
+    "quizId": "quiz_module1_EN",
+    "order": 1
+  },
+  {
+    "id": "module2",
+    "title": "Musculoskeletal System and Biomechanics",
+    "language": "EN",
+    "slug": "musculoskeletal-biomechanics",
+    "quizId": "quiz_module2_EN",
+    "order": 2
+  },
+  {
+    "id": "module3",
+    "title": "Strength Training",
+    "language": "EN",
+    "slug": "strength-training",
+    "quizId": "quiz_module3_EN",
+    "order": 3
+  },
+  {
+    "id": "module4",
+    "title": "Functional Training & Mobility",
+    "language": "EN",
+    "slug": "functional-training-mobility",
+    "quizId": "quiz_module4_EN",
+    "order": 4
+  },
+  {
+    "id": "module5",
+    "title": "Cardio & Metabolic Training",
+    "language": "EN",
+    "slug": "cardio-metabolic-training",
+    "quizId": "quiz_module5_EN",
+    "order": 5
+  },
+  {
+    "id": "module6",
+    "title": "Basics of Nutrition",
+    "language": "EN",
+    "slug": "basics-nutrition",
+    "quizId": "quiz_module6_EN",
+    "order": 6
+  },
+  {
+    "id": "module7",
+    "title": "Meal Planning & Label Reading",
+    "language": "EN",
+    "slug": "meal-planning-label-reading",
+    "quizId": "quiz_module7_EN",
+    "order": 7
+  },
+  {
+    "id": "module8",
+    "title": "Recovery & Sleep",
+    "language": "EN",
+    "slug": "recovery-sleep",
+    "quizId": "quiz_module8_EN",
+    "order": 8
+  },
+  {
+    "id": "module9",
+    "title": "Assessment & Diagnostics",
+    "language": "EN",
+    "slug": "assessment-diagnostics",
+    "quizId": "quiz_module9_EN",
+    "order": 9
+  },
+  {
+    "id": "module10",
+    "title": "Summary & Personal Plan",
+    "language": "EN",
+    "slug": "summary-personal-plan",
+    "quizId": "quiz_module10_EN",
+    "order": 10
+  }
+]

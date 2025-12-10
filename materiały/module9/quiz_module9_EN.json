@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is the main purpose of performing fitness assessments at the start of a training program?",
+    "options": [
+      "To determine exact calories burned",
+      "To get a medical diagnosis",
+      "To establish a baseline and set realistic goals",
+      "To replace regular workouts"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which formula is used to calculate Body Mass Index (BMI)?",
+    "options": [
+      "Weight (kg) ÷ height (m)",
+      "Weight (kg) ÷ height (m)^2",
+      "Height (m) ÷ weight (kg)",
+      "Weight (lb) × height (in)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Where should you place a tape measure to accurately measure your waist circumference?",
+    "options": [
+      "Around the hips as low as possible",
+      "Just above the hipbones at belly‑button level",
+      "Across the ribcage",
+      "At the narrowest point of the chest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How do you check your resting heart rate?",
+    "options": [
+      "Exercise for 10 minutes then count heart beats for a minute",
+      "Count your pulse for 15 seconds and multiply by four",
+      "Count breaths per minute",
+      "Use a blood pressure cuff"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is a healthy resting heart rate range for most adults?",
+    "options": [
+      "20–40 beats per minute",
+      "60–100 beats per minute",
+      "110–140 beats per minute",
+      "140–180 beats per minute"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement correctly describes the push‑up test?",
+    "options": [
+      "It measures your one‑repetition maximum using weights",
+      "It measures upper‑body strength and endurance using body weight",
+      "It measures flexibility in the shoulders",
+      "It measures cardiovascular endurance"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The plank test assesses:",
+    "options": [
+      "Lower‑body power",
+      "Core strength and endurance",
+      "Cardio fitness",
+      "Shoulder flexibility"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How long should a beginner aim to hold a plank?",
+    "options": [
+      "5 seconds",
+      "15 seconds",
+      "30 seconds",
+      "About one minute"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "The step test requires you to:",
+    "options": [
+      "Run up and down a hill for three minutes",
+      "Step up and down on a 30 cm platform at a steady pace",
+      "Do as many jumping jacks as possible",
+      "Hold a squat position on a step for one minute"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The sit‑and‑reach test primarily measures:",
+    "options": [
+      "Upper‑body endurance",
+      "Hamstring and lower‑back flexibility",
+      "Cardio fitness",
+      "Shoulder strength"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does the shoulder reach test assess?",
+    "options": [
+      "Calf strength",
+      "Hip mobility",
+      "Shoulder flexibility and mobility",
+      "Grip strength"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Why are progress photos useful?",
+    "options": [
+      "They allow you to edit images for social media",
+      "They provide visual evidence of changes in posture and body composition",
+      "They replace numerical measurements",
+      "They are mandatory for all fitness programs"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following is part of the Week 2 tasks?",
+    "options": [
+      "Ignoring daily step counts",
+      "Adding flexibility tests and a step test",
+      "Increasing work hours to train less",
+      "Eliminating all strength exercises"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "During Week 3 of the plan you should:",
+    "options": [
+      "Retest everything and compare to Week 1",
+      "Practice overhead squats to identify mobility restrictions",
+      "Stop training altogether",
+      "Double your calorie intake"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the focus of Week 4 in the 30‑day plan?",
+    "options": [
+      "Testing only flexibility",
+      "Repeating all measurements and setting new goals",
+      "Reducing water intake",
+      "Skipping exercise entirely"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which BMI category corresponds to a result of 23.0?",
+    "options": [
+      "Underweight",
+      "Normal weight",
+      "Overweight",
+      "Obesity"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to “listen to your body” during tests?",
+    "options": [
+      "To push through pain regardless of injury",
+      "To understand if you should stop when you feel pain or dizziness",
+      "To compare yourself only to others",
+      "To avoid tracking any metrics"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "High waist circumference is associated with an increased risk of:",
+    "options": [
+      "Common colds and flu only",
+      "Heart disease and type 2 diabetes",
+      "Improved athletic performance",
+      "Longer sleep periods"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The step test evaluates your fitness by measuring:",
+    "options": [
+      "How fast you can walk up stairs",
+      "Your post‑exercise heart rate recovery",
+      "The number of calories burned",
+      "Flexibility in the hips"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Using an app or spreadsheet to record your scores can help you:",
+    "options": [
+      "Hide your progress from yourself",
+      "Track numbers and see trends over time",
+      "Replace the need for assessments",
+      "Increase your body weight"
+    ],
+    "correctAnswer": 2
+  }
+]

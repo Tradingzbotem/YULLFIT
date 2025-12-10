@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What is a primary benefit of strength training?",
+    "options": [
+      "It builds muscle and strengthens bones",
+      "It reduces the need for any aerobic exercise",
+      "It burns only fat with no effect on muscle",
+      "It should replace all other forms of training"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What does the principle of progressive overload mean?",
+    "options": [
+      "Doing the same workout every time",
+      "Gradually increasing the demand on your body to continue making progress",
+      "Exercising as hard as possible from the start",
+      "Working only on flexibility"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following is NOT a way to apply progressive overload?",
+    "options": [
+      "Add a small amount of weight",
+      "Add additional repetitions",
+      "Shorten rest periods",
+      "Skip warm-up"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "What should be your primary focus when learning a new lift?",
+    "options": [
+      "Lifting as much weight as possible",
+      "Performing maximum repetitions quickly",
+      "Perfecting technique and form",
+      "Avoiding breathing during exertion"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "How many repetitions should you be able to perform when selecting an initial weight?",
+    "options": [
+      "3–5",
+      "12–15",
+      "25–30",
+      "50"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How should you breathe during strength exercises?",
+    "options": [
+      "Hold your breath until the end of the set",
+      "Exhale on exertion and inhale as you lower the weight",
+      "Inhale on exertion and exhale when lowering",
+      "Breathing doesn't matter"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How long should you rest between workouts for the same muscle group?",
+    "options": [
+      "At least 24 hours",
+      "At least 48 hours",
+      "No rest is needed",
+      "One week"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the purpose of warming up before lifting?",
+    "options": [
+      "To burn extra calories",
+      "To increase blood flow and prepare joints",
+      "To tire yourself out",
+      "None – it’s unnecessary"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which exercise primarily works the upper back muscles such as the latissimus dorsi?",
+    "options": [
+      "Row",
+      "Bench press",
+      "Squat",
+      "Overhead press"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why is it important to train opposing muscle groups?",
+    "options": [
+      "To decrease flexibility",
+      "To improve imbalance and joint stability",
+      "Because they are easier",
+      "To avoid cardio exercises"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "When should you increase the range of motion of an exercise?",
+    "options": [
+      "When it is unsafe",
+      "Only after you have mastered proper form with a smaller range",
+      "At the very beginning",
+      "Never"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following is part of good recovery?",
+    "options": [
+      "Training the same muscle every day",
+      "Drinking plenty of water and getting enough sleep",
+      "Eating only high-sugar snacks",
+      "Avoiding any aerobic activity"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do if you feel sharp pain during a lift?",
+    "options": [
+      "Push through",
+      "Increase the weight",
+      "Stop and reassess form or rest",
+      "Keep going until the pain stops"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which muscle group is predominantly trained by the overhead press?",
+    "options": [
+      "Quadriceps",
+      "Triceps and shoulders",
+      "Hamstrings",
+      "Chest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does a proper cool-down help with?",
+    "options": [
+      "Increasing intensity",
+      "Preventing blood pooling and aiding recovery",
+      "Burning additional calories",
+      "None of the above"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which is NOT a compound exercise?",
+    "options": [
+      "Leg extension machine",
+      "Squat",
+      "Deadlift",
+      "Bent-over row"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is the primary function of ligaments?",
+    "options": [
+      "Connect muscles to bones",
+      "Produce blood cells",
+      "Join bones to other bones to strengthen joints",
+      "Make bones more flexible"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "How should one handle DOMS (delayed onset muscle soreness)?",
+    "options": [
+      "Ignore it and train harder",
+      "Consider it a sign of injury",
+      "Allow recovery time and continue training gradually",
+      "Take no days off until soreness disappears"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What can happen if you increase weight too rapidly?",
+    "options": [
+      "Perfect technique improvement",
+      "Increased risk of poor form and injury",
+      "Rapid fat loss",
+      "It has no effect"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which factor helps maintain proper form and core stability during strength training?",
+    "options": [
+      "Engaging the core muscles",
+      "Holding your breath",
+      "Arching the lower back excessively",
+      "Keeping muscles relaxed"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which statement about strength training is correct?",
+    "options": [
+      "It avoids planning entirely",
+      "It uses evidence‑based guidelines",
+      "It relies only on guesswork",
+      "It ignores safety"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a good starting frequency for strength training?",
+    "options": [
+      "Once per month",
+      "2 times per week",
+      "Every hour",
+      "Never"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What helps long‑term progress in strength training?",
+    "options": [
+      "Random changes daily",
+      "Progressive, trackable adjustments",
+      "No feedback",
+      "Skipping rest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which metric can you track in strength training?",
+    "options": [
+      "Unrelated habits only",
+      "Volume, intensity or quality",
+      "Nothing at all",
+      "Only weather"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A realistic improvement window for strength training is…",
+    "options": [
+      "Minutes for everyone",
+      "4–8 weeks",
+      "1 day max",
+      "Instantly"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In strength training, which is correct about frequency?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to frequency",
+      "Rely on random changes to frequency",
+      "Never measure frequency"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In strength training, which is correct about intensity?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to intensity",
+      "Rely on random changes to intensity",
+      "Never measure intensity"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In strength training, which is correct about volume?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to volume",
+      "Rely on random changes to volume",
+      "Never measure volume"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In strength training, which is correct about technique?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to technique",
+      "Rely on random changes to technique",
+      "Never measure technique"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In strength training, which is correct about safety?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to safety",
+      "Rely on random changes to safety",
+      "Never measure safety"
+    ],
+    "correctAnswer": 1
+  }
+]

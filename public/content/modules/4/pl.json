@@ -1,0 +1,55 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 4: Trening funkcjonalny i mobilność",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Trening funkcjonalny skupia się na ruchach odzwierciedlających codzienne czynności. Zamiast izolować pojedyncze mięśnie na maszynach, wykorzystuje ruchy złożone — przysiady, podnoszenia, wypychania — angażujące wiele grup mięśniowych. Ponieważ przypominają siadanie, podnoszenie zakupów czy wchodzenie po schodach, poprawiają wykonywanie zadań dnia codziennego i mobilność. W tym module wyjaśniamy, dlaczego trening funkcjonalny i praca nad mobilnością są ważne oraz jak wykonywać je bezpiecznie.</p>"
+    },
+    {
+      "id": "what-is-functional",
+      "title": "Czym jest trening funkcjonalny?",
+      "content": "<p>Trening siłowo‑funkcjonalny buduje siłę użyteczną w życiu codziennym — celem jest lepsze funkcjonowanie ciała, nie tylko większa masa mięśniowa.</p><ul><li><strong>Ruchy z życia.</strong> Ćwiczenia odwzorowują podnoszenie, wypychanie, przysiad; pracuje wiele stawów i mięśni.</li><li><strong>Praca wielostawowa.</strong> Przykładowo, przysiad angażuje czworogłowy, pośladki, dwugłowy uda i core.</li><li><strong>Stabilność i koordynacja.</strong> Ruch w przestrzeni wyzwala równowagę i propriocepcję, wzmacniając stabilizatory stawów.</li><li><strong>Masa własna i wolne ciężary.</strong> Często wystarczą własne ciało, hantle, kettlebells lub gumy.</li></ul>"
+    },
+    {
+      "id": "benefits",
+      "title": "Korzyści z treningu funkcjonalnego",
+      "content": "<ul><li><strong>Lepsza równowaga i koordynacja.</strong> Ruchy złożone angażują core i stabilizatory.</li><li><strong>Większa siła i elastyczność.</strong> Praca w pełnym zakresie poprawia mobilność i elastyczność stawów.</li><li><strong>Zwiększona mobilność.</strong> Pełen zakres ruchu ogranicza sztywność.</li><li><strong>Sprawniejsze codzienne czynności.</strong> Przysiady, zawiasy, wypychania i przyciągania ułatwiają noszenie, wchodzenie po schodach czy wstawanie.</li><li><strong>Profilaktyka urazów.</strong> Wzmocnione stabilizatory i wzorce ruchowe zmniejszają ryzyko przeciążeń i upadków.</li></ul>"
+    },
+    {
+      "id": "movement-patterns",
+      "title": "Kluczowe wzorce ruchowe",
+      "content": "<ol><li><strong>Przysiad.</strong> Np. z masą własną, goblet, do ławki — siadanie i wstawanie.</li><li><strong>Zawias biodrowy.</strong> Np. martwy ciąg, RDL — zgięcie w biodrach przy neutralnym kręgosłupie; praca dwugłowych i pośladków.</li><li><strong>Wypychanie.</strong> Np. pompka, wyciskanie nad głowę — oddalanie ciężaru z udziałem klatki, barków i tricepsa.</li><li><strong>Przyciąganie.</strong> Np. wiosłowanie, podciąganie, face pull — plecy i bicepsy.</li><li><strong>Wykrok.</strong> Np. w przód/tył, wejścia na podest — jednostronna siła i stabilność.</li><li><strong>Rotacja i antyrotacja.</strong> Np. woodchop, rosyjski twist, Pallof press — kontrola core w ruchach rotacyjnych i przeciwrotacyjnych.</li></ol><p>Uwzględnij co najmniej jedno ćwiczenie z każdego wzorca. Zacznij od masy własnej i stopniowo dodawaj opór.</p>"
+    },
+    {
+      "id": "mobility-flexibility",
+      "title": "Mobilność i elastyczność",
+      "content": "<p>Mobilność to zdolność stawu do ruchu w pełnym zakresie. Trening funkcjonalny poprawia ją przez ukierunkowanie na często używane mięśnie i stawy oraz duże zakresy ruchu. Elastyczność dotyczy długości mięśni/tkanek; pomaga w tym rozciąganie.</p><ul><li><strong>Statyczne.</strong> Utrzymanie pozycji wydłuża tkanki; może być wspomagane lub samodzielne.</li><li><strong>Dynamiczne.</strong> Płynne przechodzenie przez zakresy bez zatrzymania; rozgrzewa mięśnie i tkanki.</li><li><strong>PNF.</strong> Łączy rozciąganie statyczne ze skurczami mięśni.</li></ul>"
+    },
+    {
+      "id": "stretching-recommendations",
+      "title": "Zalecenia dotyczące rozciągania",
+      "content": "<p>By krótkotrwale zwiększyć zakres ruchu, wykonuj 2 serie po 5–30 s na mięsień. Każda technika (statyczna, dynamiczna, PNF) działa podobnie krótkoterminowo. Dla długoterminowej elastyczności stosuj statyczne lub PNF: 2–3 serie dziennie, każda 30–120 s na mięsień. Unikaj długich statycznych rozciągań (>60 s) przed maksymalnym wysiłkiem siłowym/eksplozywnym. Krótkie statyczne w rozgrzewce dynamicznej i rozciąganie dynamiczne nie pogarszają wydolności i zwiększają zakres ruchu.</p>"
+    },
+    {
+      "id": "core-balance",
+      "title": "Stabilizacja tułowia i równowaga",
+      "content": "<ul><li>Ćwicz antyrotację (Pallof press, plank), by core opierał się niepożądanemu ruchowi.</li><li>Dodaj dynamiczne ćwiczenia core (bird‑dog, dead bug, mountain climbers).</li><li>Wykorzystuj warianty jednostronne (na jednej nodze/ręce) dla wyzwania równowagi.</li></ul><p>Silny core poprawia postawę, zmniejsza ból pleców i wspiera ruchy funkcjonalne.</p>"
+    },
+    {
+      "id": "assessing-mobility",
+      "title": "Ocena mobilności i postępów",
+      "content": "<ul><li><strong>Przysiad z rękami nad głową.</strong> Zwróć uwagę na odrywanie pięt czy zapadanie kolan.</li><li><strong>Test zgięcia grzbietowego stawu skokowego.</strong> Ok. 5 cm od ściany — dotknij kolanem ściany bez odrywania pięty.</li><li><strong>Test sięgania rąk.</strong> Sięgaj jedną ręką znad barku, drugą zza pleców; ograniczenie sugeruje napięcia klatki/barków/tricepsa.</li></ul><p>Notuj wyniki i powtarzaj co 4–6 tygodni.</p>"
+    },
+    {
+      "id": "safety",
+      "title": "Bezpieczeństwo i zapobieganie kontuzjom",
+      "content": "<ol><li><strong>Dynamiczna rozgrzewka.</strong> 5–10 min lekkiego cardio + rozciąganie dynamiczne; unikaj długiego statycznego przed ciężkim dźwiganiem.</li><li><strong>Opanuj technikę.</strong> Zacznij od masy własnej; utrzymuj neutralny kręgosłup zanim dodasz obciążenie.</li><li><strong>Progresuj stopniowo.</strong> Zwiększaj ciężar/złożoność małymi krokami.</li><li><strong>Słuchaj ciała.</strong> Lekki dyskomfort jest ok; przerwij przy bólu/niestabilności stawu; odpoczywaj odpowiednio.</li><li><strong>Skorzystaj z pomocy.</strong> Trener/fizjoterapeuta pomoże dobrać ćwiczenia przy ograniczeniach mobilności.</li></ol>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Trening funkcjonalny wykorzystuje wzorce dnia codziennego, aby budować siłę, równowagę i mobilność, angażując wiele mięśni i stawów. Włączaj przysiady, zawiasy, wypychania, przyciągania, wykroki i ruchy rotacyjne; przed treningiem rozgrzewka dynamiczna, po — rozciąganie statyczne/PNF. Krótkie 5–30 s w rozgrzewce i dłuższe 30–120 s dla elastyczności. Stosując te zasady, udoskonalisz wzorce ruchu i zadbasz o zdrowe stawy.</p>"
+    }
+  ]
+}

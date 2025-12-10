@@ -1,0 +1,232 @@
+[
+  {
+    "question": "Functional strength training primarily focuses on exercises that mimic ____",
+    "options": [
+      "Real-life movements",
+      "Competitive sports",
+      "Isolated machine workouts",
+      "Yoga poses"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is **not** a stated benefit of functional training?",
+    "options": [
+      "Improved balance and coordination",
+      "Increased strength and flexibility",
+      "Enhanced mobility",
+      "Excessive muscle isolation"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "What movement pattern emphasises bending at the hips with a neutral spine and engages hamstrings and glutes?",
+    "options": [
+      "Squat",
+      "Hinge",
+      "Push",
+      "Lunge"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Prolonged (>60 s) static stretching should be avoided immediately before maximal strength efforts because it ____",
+    "options": [
+      "May decrease force production",
+      "Increases risk of cramps",
+      "Has no effect on muscles",
+      "Is too tiring"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which movement pattern mimics sitting down and standing up?",
+    "options": [
+      "Squat",
+      "Hinge",
+      "Push",
+      "Pull"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which exercise is an example of an anti‑rotation core exercise?",
+    "options": [
+      "Pallof press",
+      "Bench press",
+      "Bicep curl",
+      "Squat"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Dynamic stretching is best described as ____",
+    "options": [
+      "Holding a stretch without movement",
+      "A cyclic motion without a static phase",
+      "Contracting and relaxing muscles in place",
+      "Bouncing quickly to end range"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which pattern uses the muscles of the back and biceps to move weight toward the body?",
+    "options": [
+      "Push",
+      "Pull",
+      "Lunge",
+      "Rotate"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mobility refers to ____",
+    "options": [
+      "How long a muscle can hold a stretch",
+      "The ability of a joint to move through its full range of motion",
+      "The size of the muscle fibers",
+      "The degree of body fat"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Flexibility refers to ____",
+    "options": [
+      "The ability to lift heavy weights",
+      "The length of muscles and soft tissues",
+      "The speed of movement",
+      "Joint stability"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should be included when planning functional workouts?",
+    "options": [
+      "Only cardio exercises",
+      "At least one exercise from each movement pattern",
+      "Only isolated exercises",
+      "Only stretching"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which movement pattern involves pushing weight away from the body?",
+    "options": [
+      "Pull",
+      "Push",
+      "Hinge",
+      "Rotate"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which test is used to assess ankle mobility?",
+    "options": [
+      "Overhead squat test",
+      "Ankle dorsiflexion test",
+      "Shoulder reach test",
+      "Plank test"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following best describes the lunge pattern?",
+    "options": [
+      "Jumping on two legs",
+      "Bending at the waist",
+      "Stepping forward or backward to work one leg at a time",
+      "Holding a plank"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is recommended before a session of heavy lifting?",
+    "options": [
+      "Prolonged static stretching",
+      "Dynamic warm‑up with short static stretches",
+      "No warm‑up",
+      "Only foam rolling"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the main difference between static and dynamic stretching?",
+    "options": [
+      "Static uses bouncing; dynamic holds still",
+      "Static involves holding a position; dynamic involves continuous movement",
+      "Static is only for athletes; dynamic is only for beginners",
+      "There is no difference"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which is an example of a rotational or anti‑rotational exercise?",
+    "options": [
+      "Russian twist",
+      "Squat",
+      "Deadlift",
+      "Bicep curl"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why is functional training useful for daily activities?",
+    "options": [
+      "It isolates single muscles for size gains",
+      "It copies movements used in everyday life",
+      "It eliminates the need for stretching",
+      "It avoids any joint movement"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of these is **not** considered part of the core?",
+    "options": [
+      "Abdominal muscles",
+      "Lower back muscles",
+      "Neck muscles",
+      "Hip muscles"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A fundamental benefit of functional training is reduced risk of ____",
+    "options": [
+      "Injury due to better movement patterns",
+      "Cardiovascular disease",
+      "Muscle growth",
+      "Dehydration"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is the purpose of unilateral exercises like lunges or step‑ups?",
+    "options": [
+      "To burn more calories",
+      "To challenge balance and improve stability",
+      "To rest between sets",
+      "To stretch hamstrings"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following is an appropriate progression guideline?",
+    "options": [
+      "Increase load by 50% every session",
+      "Add large jumps in complexity",
+      "Gradually increase load or complexity as technique improves",
+      "Never increase load"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which statement about core training is true?",
+    "options": [
+      "Core training is only necessary for athletes",
+      "A strong core improves posture and reduces back pain",
+      "Core exercises should be avoided",
+      "Core work should replace all other training"
+    ],
+    "correctAnswer": 1
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Która z poniższych odpowiedzi **nie** jest wymienioną korzyścią treningu funkcjonalnego?",
+    "options": [
+      "Poprawa równowagi i koordynacji",
+      "Zwiększona siła i elastyczność",
+      "Zwiększona mobilność",
+      "Nadmierna izolacja mięśni"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Który wzorzec ruchowy podkreśla zgięcie w biodrach z neutralnym kręgosłupem i angażuje dwugłowe uda oraz pośladki?",
+    "options": [
+      "Przysiad",
+      "Zawias biodrowy",
+      "Wypychanie",
+      "Wykrok"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który wzorzec ruchowy naśladuje siadanie i wstawanie?",
+    "options": [
+      "Przysiad",
+      "Zawias biodrowy",
+      "Wypychanie",
+      "Przyciąganie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które ćwiczenie jest przykładem ćwiczenia anty‑rotacyjnego dla korpusu?",
+    "options": [
+      "Pallof press",
+      "Wyciskanie na ławce",
+      "Uginanie ramion z hantlami",
+      "Przysiad"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jak najlepiej opisać rozciąganie dynamiczne?",
+    "options": [
+      "Utrzymanie pozycji bez ruchu",
+      "Cykliczne ruchy bez fazy statycznej",
+      "Izometryczne napinanie i rozluźnianie mięśni",
+      "Szybkie odbijanie do końcowego zakresu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który wzorzec wykorzystuje mięśnie pleców i bicepsy do przyciągania ciężaru do ciała?",
+    "options": [
+      "Wypychanie",
+      "Przyciąganie",
+      "Wykrok",
+      "Rotacja"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mobilność odnosi się do ____",
+    "options": [
+      "Jak długo mięsień może utrzymać rozciągnięcie",
+      "Zdolności stawu do ruchu w pełnym zakresie",
+      "Grubości włókien mięśniowych",
+      "Procentowej zawartości tkanki tłuszczowej"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Elastyczność odnosi się do ____",
+    "options": [
+      "Zdolności do podnoszenia dużych ciężarów",
+      "Długości mięśni i tkanek miękkich",
+      "Szybkości ruchu",
+      "Stabilności stawów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co powinno znaleźć się w planie treningu funkcjonalnego?",
+    "options": [
+      "Jedynie ćwiczenia cardio",
+      "Przynajmniej jedno ćwiczenie z każdego wzorca ruchowego",
+      "Wyłącznie ćwiczenia izolowane",
+      "Tylko rozciąganie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który wzorzec ruchowy polega na wypychaniu ciężaru od ciała?",
+    "options": [
+      "Przyciąganie",
+      "Wypychanie",
+      "Zawias biodrowy",
+      "Rotacja"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który test służy do oceny mobilności stawu skokowego?",
+    "options": [
+      "Przysiad z rękami nad głową",
+      "Test zgięcia grzbietowego stawu skokowego",
+      "Test zasięgu ramion",
+      "Test deski"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co zaleca się przed sesją ciężkiego podnoszenia?",
+    "options": [
+      "Długie rozciąganie statyczne",
+      "Dynamiczna rozgrzewka z krótkim rozciąganiem statycznym",
+      "Brak rozgrzewki",
+      "Tylko rolowanie mięśni"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które ćwiczenie jest przykładem ruchu rotacyjnego lub anty‑rotacyjnego?",
+    "options": [
+      "Rosyjski twist",
+      "Przysiad",
+      "Martwy ciąg",
+      "Uginanie ramion"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Dlaczego trening funkcjonalny jest użyteczny w codziennych aktywnościach?",
+    "options": [
+      "Izoluje pojedyncze mięśnie w celu zwiększenia ich objętości",
+      "Odwzorowuje ruchy wykonywane w życiu codziennym",
+      "Eliminuje potrzebę rozciągania",
+      "Unika ruchów w stawach"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który z poniższych elementów **nie** wchodzi w skład korpusu?",
+    "options": [
+      "Mięśnie brzucha",
+      "Mięśnie dolnej części pleców",
+      "Mięśnie szyi",
+      "Mięśnie bioder"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podstawową korzyścią treningu funkcjonalnego jest zmniejszenie ryzyka ____",
+    "options": [
+      "Urazu dzięki poprawie wzorców ruchowych",
+      "Chorób serca",
+      "Wzrostu mięśni",
+      "Odwodnienia"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych zasad progresji jest właściwa?",
+    "options": [
+      "Zwiększaj obciążenie o 50% w każdej sesji",
+      "Dodawaj duże skoki w złożoności",
+      "Rozsądnie zwiększaj obciążenie lub złożoność wraz z poprawą techniki",
+      "Nigdy nie zwiększaj obciążenia"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Które stwierdzenie dotyczące treningu korpusu jest prawdziwe?",
+    "options": [
+      "Trening korpusu jest potrzebny tylko sportowcom",
+      "Silny kor poprawia postawę i zmniejsza ból pleców",
+      "Ćwiczenia na korp powinny być unikane",
+      "Trening korpusu powinien zastąpić wszystkie inne treningi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Podczas oceny postępów zaleca się powtarzać testy mobilności co ____",
+    "options": [
+      "1–2 dni",
+      "4–6 tygodni",
+      "Raz w roku",
+      "Tylko przed zawodami"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie o obszarze „trening funkcjonalny i mobilność” jest prawdziwe?",
+    "options": [
+      "Całkowicie unika planowania",
+      "Opiera się na zaleceniach naukowych",
+      "Bazuje tylko na zgadywaniu",
+      "Ignoruje bezpieczeństwo"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaka jest dobra częstotliwość początkowa dla „trening funkcjonalny i mobilność”?",
+    "options": [
+      "Raz w miesiącu",
+      "2 razy w tygodniu",
+      "Co godzinę",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co wspiera długoterminowe postępy w „trening funkcjonalny i mobilność”?",
+    "options": [
+      "Losowe zmiany codziennie",
+      "Stopniowe i mierzalne modyfikacje",
+      "Brak informacji zwrotnej",
+      "Pomijanie odpoczynku"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jakie metryki możesz śledzić w „trening funkcjonalny i mobilność”?",
+    "options": [
+      "Tylko niepowiązane nawyki",
+      "Objętość, intensywność lub jakość",
+      "Nic",
+      "Wyłącznie pogodę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Realistyczne okno poprawy w „trening funkcjonalny i mobilność” to…",
+    "options": [
+      "Minuty dla każdego",
+      "4–8 tygodni",
+      "1 dzień maks",
+      "Natychmiast"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „częstotliwość”?",
+    "options": [
+      "Należy całkowicie ignorować „częstotliwość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „częstotliwość”",
+      "Opieraj „częstotliwość” na losowych zmianach",
+      "Nigdy nie mierz „częstotliwość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „intensywność”?",
+    "options": [
+      "Należy całkowicie ignorować „intensywność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „intensywność”",
+      "Opieraj „intensywność” na losowych zmianach",
+      "Nigdy nie mierz „intensywność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „objętość”?",
+    "options": [
+      "Należy całkowicie ignorować „objętość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „objętość”",
+      "Opieraj „objętość” na losowych zmianach",
+      "Nigdy nie mierz „objętość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „technika”?",
+    "options": [
+      "Należy całkowicie ignorować „technika”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „technika”",
+      "Opieraj „technika” na losowych zmianach",
+      "Nigdy nie mierz „technika”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „bezpieczeństwo”?",
+    "options": [
+      "Należy całkowicie ignorować „bezpieczeństwo”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „bezpieczeństwo”",
+      "Opieraj „bezpieczeństwo” na losowych zmianach",
+      "Nigdy nie mierz „bezpieczeństwo”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening funkcjonalny i mobilność” co jest prawidłowe o „progresja”?",
+    "options": [
+      "Należy całkowicie ignorować „progresja”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „progresja”",
+      "Opieraj „progresja” na losowych zmianach",
+      "Nigdy nie mierz „progresja”"
+    ],
+    "correctAnswer": 1
+  }
+]

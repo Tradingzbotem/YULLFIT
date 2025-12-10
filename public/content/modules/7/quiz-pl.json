@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Połowa talerza wg Talerza Zdrowego Odżywiania to…",
+    "options": [
+      "Pełne ziarna",
+      "Warzywa i owoce",
+      "Zdrowe białko",
+      "Nabiał"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który produkt NIE wlicza się do tej połowy z powodu wpływu na glikemię?",
+    "options": [
+      "Zielenina",
+      "Jagody",
+      "Ziemniaki",
+      "Pomidory"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Poprawny podział talerza:",
+    "options": [
+      "1/2 warzywa/owoce, 1/4 pełne ziarna, 1/4 białko",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko zboża",
+      "Tylko białko"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Polecane oleje (umiarkowanie):",
+    "options": [
+      "Oliwa, rzepakowy, słonecznikowy",
+      "Utwardzone tłuszcze roślinne",
+      "Tylko kokosowy",
+      "Tylko tłuszcze zwierzęce"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Najlepszy napój do posiłku:",
+    "options": [
+      "Słodka cola",
+      "Woda lub niesłodzona herbata/kawa",
+      "Energetyk",
+      "Szejk mleczny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kalorie na etykiecie podaje się…",
+    "options": [
+      "Za całe opakowanie",
+      "Na porcję",
+      "Zawsze na 100 g",
+      "Jako %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Limity WHO: tłuszcz ogółem <30%, nasycone <10%, trans <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny stanowić… energii (najlepiej …)",
+    "options": [
+      "<20% (najlepiej <15%)",
+      "<15% (najlepiej <10%)",
+      "<10% (najlepiej <5%)",
+      "<5% (najlepiej <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne spożycie soli powinno być poniżej…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2 000 mg sodu)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV — prawda:",
+    "options": [
+      "5% DV lub mniej to dużo",
+      "20% DV lub więcej to dużo",
+      "%DV dotyczy 1 000 kcal",
+      "%DV nie służy do porównań"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Połowa talerza wg Talerza Zdrowego Odżywiania to…",
+    "options": [
+      "Pełne ziarna",
+      "Warzywa i owoce",
+      "Zdrowe białko",
+      "Nabiał"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który produkt NIE wlicza się do tej połowy z powodu wpływu na glikemię?",
+    "options": [
+      "Zielenina",
+      "Jagody",
+      "Ziemniaki",
+      "Pomidory"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Poprawny podział talerza:",
+    "options": [
+      "1/2 warzywa/owoce, 1/4 pełne ziarna, 1/4 białko",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko zboża",
+      "Tylko białko"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Polecane oleje (umiarkowanie):",
+    "options": [
+      "Oliwa, rzepakowy, słonecznikowy",
+      "Utwardzone tłuszcze roślinne",
+      "Tylko kokosowy",
+      "Tylko tłuszcze zwierzęce"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Najlepszy napój do posiłku:",
+    "options": [
+      "Słodka cola",
+      "Woda lub niesłodzona herbata/kawa",
+      "Energetyk",
+      "Szejk mleczny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kalorie na etykiecie podaje się…",
+    "options": [
+      "Za całe opakowanie",
+      "Na porcję",
+      "Zawsze na 100 g",
+      "Jako %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Limity WHO: tłuszcz ogółem <30%, nasycone <10%, trans <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny stanowić… energii (najlepiej …)",
+    "options": [
+      "<20% (najlepiej <15%)",
+      "<15% (najlepiej <10%)",
+      "<10% (najlepiej <5%)",
+      "<5% (najlepiej <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne spożycie soli powinno być poniżej…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2 000 mg sodu)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV — prawda:",
+    "options": [
+      "5% DV lub mniej to dużo",
+      "20% DV lub więcej to dużo",
+      "%DV dotyczy 1 000 kcal",
+      "%DV nie służy do porównań"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Połowa talerza wg Talerza Zdrowego Odżywiania to…",
+    "options": [
+      "Pełne ziarna",
+      "Warzywa i owoce",
+      "Zdrowe białko",
+      "Nabiał"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który produkt NIE wlicza się do tej połowy z powodu wpływu na glikemię?",
+    "options": [
+      "Zielenina",
+      "Jagody",
+      "Ziemniaki",
+      "Pomidory"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Poprawny podział talerza:",
+    "options": [
+      "1/2 warzywa/owoce, 1/4 pełne ziarna, 1/4 białko",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko zboża",
+      "Tylko białko"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Polecane oleje (umiarkowanie):",
+    "options": [
+      "Oliwa, rzepakowy, słonecznikowy",
+      "Utwardzone tłuszcze roślinne",
+      "Tylko kokosowy",
+      "Tylko tłuszcze zwierzęce"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Najlepszy napój do posiłku:",
+    "options": [
+      "Słodka cola",
+      "Woda lub niesłodzona herbata/kawa",
+      "Energetyk",
+      "Szejk mleczny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kalorie na etykiecie podaje się…",
+    "options": [
+      "Za całe opakowanie",
+      "Na porcję",
+      "Zawsze na 100 g",
+      "Jako %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Limity WHO: tłuszcz ogółem <30%, nasycone <10%, trans <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny stanowić… energii (najlepiej …)",
+    "options": [
+      "<20% (najlepiej <15%)",
+      "<15% (najlepiej <10%)",
+      "<10% (najlepiej <5%)",
+      "<5% (najlepiej <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dzienne spożycie soli powinno być poniżej…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2 000 mg sodu)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV — prawda:",
+    "options": [
+      "5% DV lub mniej to dużo",
+      "20% DV lub więcej to dużo",
+      "%DV dotyczy 1 000 kcal",
+      "%DV nie służy do porównań"
+    ],
+    "correctAnswer": 1
+  }
+]

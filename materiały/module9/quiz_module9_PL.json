@@ -1,0 +1,192 @@
+[
+  {
+    "question": "Jaki jest główny cel wykonywania ocen sprawności na początku programu treningowego?",
+    "options": [
+      "Aby określić dokładną liczbę spalonych kalorii",
+      "Aby uzyskać diagnozę lekarską",
+      "Aby ustalić punkt wyjścia i realistyczne cele",
+      "Aby zastąpić regularne treningi"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Która formuła służy do obliczania wskaźnika masy ciała (BMI)?",
+    "options": [
+      "Masa (kg) ÷ wzrost (m)",
+      "Masa (kg) ÷ wzrost (m)^2",
+      "Wzrost (m) ÷ masa (kg)",
+      "Masa (lb) × wzrost (in)"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zgodnie z wytycznymi zdrowotnymi zwiększone ryzyko dla mężczyzn występuje przy obwodzie talii powyżej ______.",
+    "options": [
+      "80 cm",
+      "94 cm",
+      "35 cali",
+      "89 cm"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki zakres tętna spoczynkowego uważa się za prawidłowy dla większości dorosłych?",
+    "options": [
+      "20–40 uderzeń na minutę",
+      "60–100 uderzeń na minutę",
+      "110–140 uderzeń na minutę",
+      "140–180 uderzeń na minutę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie poprawnie opisuje test pompek?",
+    "options": [
+      "Mierzy maksymalny jednorazowy ciężar przy użyciu sztangi",
+      "Mierzy siłę górnych partii ciała i wytrzymałość z użyciem masy własnej",
+      "Mierzy elastyczność barków",
+      "Mierzy wytrzymałość układu krążenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Według Mayo Clinic dobry wynik pompek dla 25‑letniego mężczyzny to:",
+    "options": [
+      "10 pompek",
+      "28 pompek",
+      "40 pompek",
+      "5 pompek"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki jest cel testu przysiadu z masą własną?",
+    "options": [
+      "Wykonać co najmniej 10 przysiadów w 30 sekund",
+      "Więcej niż 30 przysiadów w ciągu jednej minuty",
+      "Dokładnie 50 przysiadów w dwie minuty",
+      "Wykonywać przysiady aż do wyczerpania"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test deski ocenia:",
+    "options": [
+      "Siłę dolnych partii ciała",
+      "Siłę i wytrzymałość mięśni głębokich",
+      "Wytrzymałość sercowo‑naczyniową",
+      "Elastyczność barków"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak długo początkujący powinien dążyć do utrzymania pozycji deski?",
+    "options": [
+      "5 sekund",
+      "15 sekund",
+      "30 sekund",
+      "Około minuty"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Test stepowy polega na:",
+    "options": [
+      "Biegu pod górę przez trzy minuty",
+      "Wchodzeniu i schodzeniu z podestu o wysokości 30 cm w ustalonym tempie",
+      "Wykonywaniu jak największej liczby podskoków",
+      "Utrzymywaniu pozycji przysiadu na stopniu przez minutę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test skłonu w siadzie przede wszystkim mierzy:",
+    "options": [
+      "Wytrzymałość górnych partii ciała",
+      "Elastyczność mięśni tylnej części uda i dolnego odcinka pleców",
+      "Wytrzymałość sercowo‑naczyniową",
+      "Siłę barków"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co ocenia test zasięgu ramion?",
+    "options": [
+      "Siłę łydek",
+      "Mobilność bioder",
+      "Elastyczność i mobilność barków",
+      "Siłę chwytu"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas oceny przysiadu z kijkiem nad głową ograniczenia mobilności może sygnalizować:",
+    "options": [
+      "Kolana poruszające się w linii prostej nad palcami",
+      "Odrywanie pięt od podłoża lub schodzenie się kolan do środka",
+      "Utrzymanie neutralnego kręgosłupa przez cały ruch",
+      "Schodzenie poniżej równoległej pozycji"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak często należy powtarzać samoocenę wyników?",
+    "options": [
+      "Codziennie",
+      "Co sześć miesięcy",
+      "Co cztery tygodnie",
+      "Tylko raz w roku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dlaczego zdjęcia postępów są przydatne?",
+    "options": [
+      "Pozwalają edytować zdjęcia w mediach społecznościowych",
+      "Dostarczają wizualnych dowodów zmian sylwetki i postawy",
+      "Zastępują pomiary liczbowe",
+      "Są obowiązkowe w każdym programie fitness"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Na czym skupia się 4. tydzień 30‑dniowego planu?",
+    "options": [
+      "Tylko na testach elastyczności",
+      "Na powtórzeniu wszystkich pomiarów i wyznaczeniu nowych celów",
+      "Na zmniejszeniu spożycia wody",
+      "Na całkowitym pominięciu ćwiczeń"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wysoki obwód talii wiąże się ze zwiększonym ryzykiem:",
+    "options": [
+      "Wyłącznie zwykłych przeziębień i grypy",
+      "Chorób serca i cukrzycy typu 2",
+      "Poprawy wyników sportowych",
+      "Dłuższego snu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Test stepowy ocenia poziom sprawności poprzez pomiar:",
+    "options": [
+      "Prędkości marszu po schodach",
+      "Tętna podczas regeneracji po wysiłku",
+      "Spalonej liczby kalorii",
+      "Elastyczności bioder"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zapisując wyniki w aplikacji lub arkuszu kalkulacyjnym możesz:",
+    "options": [
+      "Ukryć swoje postępy przed sobą",
+      "Zobaczyć trend i monitorować wyniki w czasie",
+      "Zastąpić potrzebę ocen",
+      "Przybrać na wadze"
+    ],
+    "correctAnswer": 1
+  }
+]

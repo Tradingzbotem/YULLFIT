@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Która tkanka łączy mięsień z kością?",
+    "options": [
+      "Więzadła",
+      "Ścięgna",
+      "Chrząstka",
+      "Powięź"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który typ stawu zapewnia na kończynach najszerszy zakres ruchu?",
+    "options": [
+      "Włóknisty",
+      "Chrzęstny",
+      "Maziowy (synowialny)",
+      "Sztywny"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas zginania łokcia agonistą jest…",
+    "options": [
+      "Triceps",
+      "Biceps",
+      "Naramienny",
+      "Najszerszy grzbietu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zgięcie to…",
+    "options": [
+      "Zwiększenie kąta między kośćmi",
+      "Zmniejszenie kąta między kośćmi",
+      "Rotacja kości na zewnątrz",
+      "Przywodzenie kończyny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która grupa odpowiada głównie za ruchy pchające (np. wyciskanie)?",
+    "options": [
+      "Plecy (górna część)",
+      "Barki (naramienne)",
+      "Klatka piersiowa (piersiowe)",
+      "Dwugłowe uda"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który wzorzec jest zawiasem biodrowym (hip hinge)?",
+    "options": [
+      "Martwy ciąg",
+      "Wyciskanie nad głowę",
+      "Wykrok",
+      "Brzuszki"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progresywne przeciążenie oznacza…",
+    "options": [
+      "Stałe utrzymanie obciążenia",
+      "Losową zmianę ćwiczeń każdego dnia",
+      "Stopniowe zwiększanie oporu/powtórzeń/czasu",
+      "Trening do upadku w każdej serii"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowa rozgrzewka przede wszystkim…",
+    "options": [
+      "Zmniejsza przepływ krwi",
+      "Zwiększa przepływ krwi i mobilność",
+      "Męczy mięśnie przed treningiem",
+      "Służy tylko spalaniu kalorii"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięśnie core przede wszystkim…",
+    "options": [
+      "Poruszają łokciami",
+      "Stabilizują tułów i chronią kręgosłup",
+      "Rotują jedynie bark",
+      "Prostują kolano"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która para to mięśnie łydek?",
+    "options": [
+      "Czworogłowy i dwugłowy uda",
+      "Brzuchaty i płaszczkowaty (gastrocnemius, soleus)",
+      "Biceps i triceps",
+      "Pośladkowy wielki i średni"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która tkanka łączy mięsień z kością?",
+    "options": [
+      "Więzadła",
+      "Ścięgna",
+      "Chrząstka",
+      "Powięź"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który typ stawu zapewnia na kończynach najszerszy zakres ruchu?",
+    "options": [
+      "Włóknisty",
+      "Chrzęstny",
+      "Maziowy (synowialny)",
+      "Sztywny"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas zginania łokcia agonistą jest…",
+    "options": [
+      "Triceps",
+      "Biceps",
+      "Naramienny",
+      "Najszerszy grzbietu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zgięcie to…",
+    "options": [
+      "Zwiększenie kąta między kośćmi",
+      "Zmniejszenie kąta między kośćmi",
+      "Rotacja kości na zewnątrz",
+      "Przywodzenie kończyny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która grupa odpowiada głównie za ruchy pchające (np. wyciskanie)?",
+    "options": [
+      "Plecy (górna część)",
+      "Barki (naramienne)",
+      "Klatka piersiowa (piersiowe)",
+      "Dwugłowe uda"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który wzorzec jest zawiasem biodrowym (hip hinge)?",
+    "options": [
+      "Martwy ciąg",
+      "Wyciskanie nad głowę",
+      "Wykrok",
+      "Brzuszki"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progresywne przeciążenie oznacza…",
+    "options": [
+      "Stałe utrzymanie obciążenia",
+      "Losową zmianę ćwiczeń każdego dnia",
+      "Stopniowe zwiększanie oporu/powtórzeń/czasu",
+      "Trening do upadku w każdej serii"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowa rozgrzewka przede wszystkim…",
+    "options": [
+      "Zmniejsza przepływ krwi",
+      "Zwiększa przepływ krwi i mobilność",
+      "Męczy mięśnie przed treningiem",
+      "Służy tylko spalaniu kalorii"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięśnie core przede wszystkim…",
+    "options": [
+      "Poruszają łokciami",
+      "Stabilizują tułów i chronią kręgosłup",
+      "Rotują jedynie bark",
+      "Prostują kolano"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która para to mięśnie łydek?",
+    "options": [
+      "Czworogłowy i dwugłowy uda",
+      "Brzuchaty i płaszczkowaty (gastrocnemius, soleus)",
+      "Biceps i triceps",
+      "Pośladkowy wielki i średni"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która tkanka łączy mięsień z kością?",
+    "options": [
+      "Więzadła",
+      "Ścięgna",
+      "Chrząstka",
+      "Powięź"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który typ stawu zapewnia na kończynach najszerszy zakres ruchu?",
+    "options": [
+      "Włóknisty",
+      "Chrzęstny",
+      "Maziowy (synowialny)",
+      "Sztywny"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Podczas zginania łokcia agonistą jest…",
+    "options": [
+      "Triceps",
+      "Biceps",
+      "Naramienny",
+      "Najszerszy grzbietu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zgięcie to…",
+    "options": [
+      "Zwiększenie kąta między kośćmi",
+      "Zmniejszenie kąta między kośćmi",
+      "Rotacja kości na zewnątrz",
+      "Przywodzenie kończyny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która grupa odpowiada głównie za ruchy pchające (np. wyciskanie)?",
+    "options": [
+      "Plecy (górna część)",
+      "Barki (naramienne)",
+      "Klatka piersiowa (piersiowe)",
+      "Dwugłowe uda"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który wzorzec jest zawiasem biodrowym (hip hinge)?",
+    "options": [
+      "Martwy ciąg",
+      "Wyciskanie nad głowę",
+      "Wykrok",
+      "Brzuszki"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Progresywne przeciążenie oznacza…",
+    "options": [
+      "Stałe utrzymanie obciążenia",
+      "Losową zmianę ćwiczeń każdego dnia",
+      "Stopniowe zwiększanie oporu/powtórzeń/czasu",
+      "Trening do upadku w każdej serii"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowa rozgrzewka przede wszystkim…",
+    "options": [
+      "Zmniejsza przepływ krwi",
+      "Zwiększa przepływ krwi i mobilność",
+      "Męczy mięśnie przed treningiem",
+      "Służy tylko spalaniu kalorii"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mięśnie core przede wszystkim…",
+    "options": [
+      "Poruszają łokciami",
+      "Stabilizują tułów i chronią kręgosłup",
+      "Rotują jedynie bark",
+      "Prostują kolano"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która para to mięśnie łydek?",
+    "options": [
+      "Czworogłowy i dwugłowy uda",
+      "Brzuchaty i płaszczkowaty (gastrocnemius, soleus)",
+      "Biceps i triceps",
+      "Pośladkowy wielki i średni"
+    ],
+    "correctAnswer": 1
+  }
+]

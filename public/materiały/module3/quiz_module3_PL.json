@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Jaka jest główna korzyść z treningu siłowego?",
+    "options": [
+      "Buduje mięśnie i wzmacnia kości",
+      "Zmniejsza potrzebę aktywności aerobowej",
+      "Spala tylko tłuszcz bez wpływu na mięśnie",
+      "Powinien zastąpić wszystkie inne formy treningu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych nie jest sposobem na progresywne przeciążenie?",
+    "options": [
+      "Dodaj niewielką masę",
+      "Dodaj dodatkowe powtórzenia",
+      "Skróć przerwy",
+      "Pomiń rozgrzewkę"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Na czym powinno polegać główne skupienie podczas nauki nowego ćwiczenia?",
+    "options": [
+      "Dźwiganiu jak największego ciężaru",
+      "Wykonywaniu maksymalnej liczby powtórzeń szybko",
+      "Doskonaleniu techniki i formy",
+      "Unikaniu oddychania podczas wysiłku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile powtórzeń powinieneś móc wykonać przy wyborze początkowego obciążenia?",
+    "options": [
+      "3–5",
+      "12–15",
+      "25–30",
+      "50"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak należy oddychać podczas ćwiczeń siłowych?",
+    "options": [
+      "Wstrzymaj oddech do końca serii",
+      "Wydychaj przy wysiłku i wdychaj przy opuszczaniu",
+      "Wdychaj przy wysiłku i wydychaj przy opuszczaniu",
+      "Oddychanie nie ma znaczenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak długo należy odpoczywać między treningami tej samej grupy mięśniowej?",
+    "options": [
+      "co najmniej 24 godziny",
+      "co najmniej 48 godzin",
+      "odpoczynek nie jest potrzebny",
+      "jeden tydzień"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki jest cel rozgrzewki przed treningiem siłowym?",
+    "options": [
+      "Spalić dodatkowe kalorie",
+      "Zwiększyć przepływ krwi i przygotować stawy",
+      "Zmęczyć się",
+      "Nie jest potrzebna"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dlaczego ważne jest trenowanie przeciwstawnych grup mięśniowych?",
+    "options": [
+      "Aby zmniejszyć elastyczność",
+      "Aby poprawić równowagę i stabilizację stawów",
+      "Ponieważ są łatwiejsze",
+      "Aby unikać ćwiczeń cardio"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kiedy należy zwiększyć zakres ruchu w ćwiczeniu?",
+    "options": [
+      "Kiedy jest to niebezpieczne",
+      "Dopiero po opanowaniu prawidłowej techniki w mniejszym zakresie",
+      "Na samym początku",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co jest elementem dobrej regeneracji?",
+    "options": [
+      "Trenowanie tej samej grupy mięśni codziennie",
+      "Picie dużej ilości wody i odpowiednia ilość snu",
+      "Spożywanie tylko słodkich przekąsek",
+      "Unikanie każdego treningu aerobowego"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która grupa mięśni jest głównie trenowana przy wyciskaniu nad głową?",
+    "options": [
+      "Mięśnie czworogłowe uda",
+      "Tricepsy i barki",
+      "Dwugłowe uda",
+      "Klatka piersiowa"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Do czego pomaga poprawne schładzanie?",
+    "options": [
+      "Zwiększenie intensywności",
+      "Zapobiega gromadzeniu się krwi i wspiera regenerację",
+      "Spalanie dodatkowych kalorii",
+      "Żaden z powyższych"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które z poniższych NIE jest ćwiczeniem złożonym?",
+    "options": [
+      "Maszyna do wyprostu nóg",
+      "Przysiad",
+      "Martwy ciąg",
+      "Wiosłowanie w opadzie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Który czynnik pomaga utrzymać prawidłową postawę i stabilność rdzenia podczas treningu siłowego?",
+    "options": [
+      "Napinanie mięśni głębokich",
+      "Wstrzymywanie oddechu",
+      "Nadmierne wygięcie lędźwi",
+      "Utrzymywanie rozluźnionych mięśni"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które stwierdzenie o obszarze „trening siłowy” jest prawdziwe?",
+    "options": [
+      "Całkowicie unika planowania",
+      "Opiera się na zaleceniach naukowych",
+      "Bazuje tylko na zgadywaniu",
+      "Ignoruje bezpieczeństwo"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaka jest dobra częstotliwość początkowa dla „trening siłowy”?",
+    "options": [
+      "Raz w miesiącu",
+      "2 razy w tygodniu",
+      "Co godzinę",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co wspiera długoterminowe postępy w „trening siłowy”?",
+    "options": [
+      "Losowe zmiany codziennie",
+      "Stopniowe i mierzalne modyfikacje",
+      "Brak informacji zwrotnej",
+      "Pomijanie odpoczynku"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jakie metryki możesz śledzić w „trening siłowy”?",
+    "options": [
+      "Tylko niepowiązane nawyki",
+      "Objętość, intensywność lub jakość",
+      "Nic",
+      "Wyłącznie pogodę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Realistyczne okno poprawy w „trening siłowy” to…",
+    "options": [
+      "Minuty dla każdego",
+      "4–8 tygodni",
+      "1 dzień maks",
+      "Natychmiast"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „częstotliwość”?",
+    "options": [
+      "Należy całkowicie ignorować „częstotliwość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „częstotliwość”",
+      "Opieraj „częstotliwość” na losowych zmianach",
+      "Nigdy nie mierz „częstotliwość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „intensywność”?",
+    "options": [
+      "Należy całkowicie ignorować „intensywność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „intensywność”",
+      "Opieraj „intensywność” na losowych zmianach",
+      "Nigdy nie mierz „intensywność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „objętość”?",
+    "options": [
+      "Należy całkowicie ignorować „objętość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „objętość”",
+      "Opieraj „objętość” na losowych zmianach",
+      "Nigdy nie mierz „objętość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „technika”?",
+    "options": [
+      "Należy całkowicie ignorować „technika”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „technika”",
+      "Opieraj „technika” na losowych zmianach",
+      "Nigdy nie mierz „technika”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „bezpieczeństwo”?",
+    "options": [
+      "Należy całkowicie ignorować „bezpieczeństwo”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „bezpieczeństwo”",
+      "Opieraj „bezpieczeństwo” na losowych zmianach",
+      "Nigdy nie mierz „bezpieczeństwo”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „progresja”?",
+    "options": [
+      "Należy całkowicie ignorować „progresja”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „progresja”",
+      "Opieraj „progresja” na losowych zmianach",
+      "Nigdy nie mierz „progresja”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „mobilność”?",
+    "options": [
+      "Należy całkowicie ignorować „mobilność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „mobilność”",
+      "Opieraj „mobilność” na losowych zmianach",
+      "Nigdy nie mierz „mobilność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „stabilność”?",
+    "options": [
+      "Należy całkowicie ignorować „stabilność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „stabilność”",
+      "Opieraj „stabilność” na losowych zmianach",
+      "Nigdy nie mierz „stabilność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „zakres ruchu”?",
+    "options": [
+      "Należy całkowicie ignorować „zakres ruchu”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „zakres ruchu”",
+      "Opieraj „zakres ruchu” na losowych zmianach",
+      "Nigdy nie mierz „zakres ruchu”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „przerwy”?",
+    "options": [
+      "Należy całkowicie ignorować „przerwy”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „przerwy”",
+      "Opieraj „przerwy” na losowych zmianach",
+      "Nigdy nie mierz „przerwy”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „trening siłowy” co jest prawidłowe o „śledzenie”?",
+    "options": [
+      "Należy całkowicie ignorować „śledzenie”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „śledzenie”",
+      "Opieraj „śledzenie” na losowych zmianach",
+      "Nigdy nie mierz „śledzenie”"
+    ],
+    "correctAnswer": 1
+  }
+]

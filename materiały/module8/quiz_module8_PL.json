@@ -1,0 +1,192 @@
+[
+  {
+    "question": "Które z poniższych jest przykładem aktywnej regeneracji?",
+    "options": [
+      "20 minut szybkiego marszu",
+      "Podnoszenie ciężkich ciężarów",
+      "Cały dzień całkowitego odpoczynku",
+      "Pomijanie posiłków"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Ile godzin snu potrzebuje większość dorosłych każdej nocy zgodnie z amerykańskimi służbami zdrowia?",
+    "options": [
+      "3–5 godzin",
+      "5–6 godzin",
+      "7 lub więcej godzin",
+      "10–12 godzin"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który nawyk sprzyja dobrej higienie snu?",
+    "options": [
+      "Kładzenie się spać i wstawanie o tej samej porze codziennie",
+      "Picie napojów energetycznych przed snem",
+      "Trzymanie jasnych świateł przez całą noc",
+      "Oglądanie telewizji w łóżku"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych odpowiedzi jest oznaką przetrenowania?",
+    "options": [
+      "Uczucie odświeżenia i energii",
+      "Utrzymujące się zmęczenie i spadek formy",
+      "Krótka rozgrzewka przed ćwiczeniami",
+      "Poprawa jakości snu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki jest główny cel aktywnej regeneracji?",
+    "options": [
+      "Zwiększenie przepływu krwi i zmniejszenie bolesności mięśni",
+      "Znaczne zwiększenie tętna",
+      "Zastąpienie rozciągania treningiem siłowym",
+      "Pomijanie dni odpoczynku"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która praktyka pomaga radzić sobie ze stresem i wspiera regenerację?",
+    "options": [
+      "Medytacja lub uważność",
+      "Palenie papierosów",
+      "Kofeina po północy",
+      "Pomijanie posiłków"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przetrenowanie może prowadzić do:",
+    "options": [
+      "Długoterminowych zysków bez wad",
+      "Zwiększonego ryzyka urazów i zmian nastroju",
+      "Natychmiastowej utraty tkanki tłuszczowej",
+      "Poprawy elastyczności"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który składnik odżywczy jest szczególnie ważny dla naprawy mięśni?",
+    "options": [
+      "Białko",
+      "Cukier",
+      "Alkohol",
+      "Tłuszcze trans"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Co obejmuje pasywna regeneracja?",
+    "options": [
+      "Całkowity odpoczynek i odpowiednia ilość snu",
+      "Intensywne ćwiczenia z dużym obciążeniem",
+      "Długie posty",
+      "Pomijanie nawodnienia"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Które z poniższych należy ograniczyć przed snem?",
+    "options": [
+      "Obfite posiłki i napoje z kofeiną",
+      "Czytanie książki",
+      "Delikatne rozciąganie",
+      "Ćwiczenia oddechowe"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Który z poniższych jest przykładem regeneracji stylu życia?",
+    "options": [
+      "Picie wystarczającej ilości wody i spożywanie zbilansowanych posiłków",
+      "Pomijanie węglowodanów",
+      "Jedzenie tylko przetworzonych produktów",
+      "Zarywanie nocy grając w gry wideo"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która praktyka dotycząca snu może opóźniać zasypianie?",
+    "options": [
+      "Korzystanie z urządzeń elektronicznych tuż przed snem",
+      "Czytanie papierowej książki",
+      "Słuchanie uspokajającej muzyki",
+      "Pisanie w papierowym dzienniku"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jak często w typowym tygodniu treningowym powinieneś robić dni odpoczynku?",
+    "options": [
+      "Co najmniej jeden dzień odpoczynku",
+      "Odpoczynek wcale nie jest potrzebny",
+      "Tylko raz w miesiącu",
+      "Co dwa miesiące"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która praktyka może poprawić elastyczność i ułatwić regenerację?",
+    "options": [
+      "Delikatna joga lub rozciąganie",
+      "Pomijanie przerw",
+      "Wyłącznie intensywny trening siłowy",
+      "Picie słodkich napojów"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "W jaki sposób rolowanie (foam rolling) pomaga w regeneracji?",
+    "options": [
+      "Łagodzi napięcie tkanek i poprawia mobilność",
+      "Znacznie podnosi tętno",
+      "Zastępuje wszystkie formy rozciągania",
+      "Powoduje większe uszkodzenia mięśni"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych praktyk psychicznych wspiera regenerację?",
+    "options": [
+      "Medytacja lub prowadzenie dziennika",
+      "Późna nocna gra na konsoli",
+      "Tabletki z kofeiną",
+      "Unikanie kontaktów z ludźmi"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaki jest pierwszy krok w 30‑dniowym planie regeneracji?",
+    "options": [
+      "Monitorować sen i zaplanować dni odpoczynku",
+      "Przebiec maraton w pierwszym dniu",
+      "Całkowicie wyeliminować węglowodany",
+      "Robić tylko treningi o wysokiej intensywności"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "W trakcie tygodnia 2 w planie powinieneś:",
+    "options": [
+      "Wprowadzić rutynę przed snem i dodać sesję mobilności",
+      "Zrezygnować z wody",
+      "Zaprzestać rozciągania",
+      "Zwiększyć spożycie kofeiny"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "W tygodniu 3 wprowadzenie uważności pomaga:",
+    "options": [
+      "Zmniejszyć stres i poprawić jakość snu",
+      "Zwiększyć objętość treningową",
+      "Utrzymać wysoki poziom adrenaliny",
+      "Zmniejszyć nawodnienie"
+    ],
+    "correctAnswer": 0
+  }
+]

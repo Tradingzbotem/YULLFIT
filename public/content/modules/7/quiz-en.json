@@ -1,0 +1,302 @@
+[
+  {
+    "question": "According to the Healthy Eating Plate, half of your plate should be…",
+    "options": [
+      "Whole grains",
+      "Vegetables and fruits",
+      "Healthy proteins",
+      "Dairy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which item does NOT count toward the vegetable/fruit half due to blood sugar impact?",
+    "options": [
+      "Leafy greens",
+      "Berries",
+      "Potatoes",
+      "Tomatoes"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A correct plate split is…",
+    "options": [
+      "1/2 veg & fruit, 1/4 whole grains, 1/4 healthy protein",
+      "1/2 protein, 1/4 veg, 1/4 grains",
+      "All grains",
+      "All protein"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which oils are recommended in moderation?",
+    "options": [
+      "Olive, canola, sunflower",
+      "Partially hydrogenated oils",
+      "Coconut only",
+      "Animal fats only"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Best beverage choice with meals:",
+    "options": [
+      "Sugary soda",
+      "Water or unsweetened tea/coffee",
+      "Energy drink",
+      "Milkshakes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "On a label, calories are listed…",
+    "options": [
+      "For the entire package",
+      "Per serving",
+      "Per 100 g always",
+      "Per %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "WHO limits: total fat <30% energy, saturated fat <10%, trans fat <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Free sugars should be… of total energy (ideally …)",
+    "options": [
+      "<20% (ideally <15%)",
+      "<15% (ideally <10%)",
+      "<10% (ideally <5%)",
+      "<5% (ideally <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily salt target is under…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2,000 mg sodium)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV guidance — which is true?",
+    "options": [
+      "5% DV or less is high",
+      "20% DV or more is high",
+      "%DV is per 1,000 kcal",
+      "Ignore %DV when comparing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "According to the Healthy Eating Plate, half of your plate should be…",
+    "options": [
+      "Whole grains",
+      "Vegetables and fruits",
+      "Healthy proteins",
+      "Dairy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which item does NOT count toward the vegetable/fruit half due to blood sugar impact?",
+    "options": [
+      "Leafy greens",
+      "Berries",
+      "Potatoes",
+      "Tomatoes"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A correct plate split is…",
+    "options": [
+      "1/2 veg & fruit, 1/4 whole grains, 1/4 healthy protein",
+      "1/2 protein, 1/4 veg, 1/4 grains",
+      "All grains",
+      "All protein"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which oils are recommended in moderation?",
+    "options": [
+      "Olive, canola, sunflower",
+      "Partially hydrogenated oils",
+      "Coconut only",
+      "Animal fats only"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Best beverage choice with meals:",
+    "options": [
+      "Sugary soda",
+      "Water or unsweetened tea/coffee",
+      "Energy drink",
+      "Milkshakes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "On a label, calories are listed…",
+    "options": [
+      "For the entire package",
+      "Per serving",
+      "Per 100 g always",
+      "Per %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "WHO limits: total fat <30% energy, saturated fat <10%, trans fat <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Free sugars should be… of total energy (ideally …)",
+    "options": [
+      "<20% (ideally <15%)",
+      "<15% (ideally <10%)",
+      "<10% (ideally <5%)",
+      "<5% (ideally <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily salt target is under…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2,000 mg sodium)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV guidance — which is true?",
+    "options": [
+      "5% DV or less is high",
+      "20% DV or more is high",
+      "%DV is per 1,000 kcal",
+      "Ignore %DV when comparing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "According to the Healthy Eating Plate, half of your plate should be…",
+    "options": [
+      "Whole grains",
+      "Vegetables and fruits",
+      "Healthy proteins",
+      "Dairy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which item does NOT count toward the vegetable/fruit half due to blood sugar impact?",
+    "options": [
+      "Leafy greens",
+      "Berries",
+      "Potatoes",
+      "Tomatoes"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "A correct plate split is…",
+    "options": [
+      "1/2 veg & fruit, 1/4 whole grains, 1/4 healthy protein",
+      "1/2 protein, 1/4 veg, 1/4 grains",
+      "All grains",
+      "All protein"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which oils are recommended in moderation?",
+    "options": [
+      "Olive, canola, sunflower",
+      "Partially hydrogenated oils",
+      "Coconut only",
+      "Animal fats only"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Best beverage choice with meals:",
+    "options": [
+      "Sugary soda",
+      "Water or unsweetened tea/coffee",
+      "Energy drink",
+      "Milkshakes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "On a label, calories are listed…",
+    "options": [
+      "For the entire package",
+      "Per serving",
+      "Per 100 g always",
+      "Per %DV"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "WHO limits: total fat <30% energy, saturated fat <10%, trans fat <…",
+    "options": [
+      "5%",
+      "2%",
+      "1%",
+      "0%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Free sugars should be… of total energy (ideally …)",
+    "options": [
+      "<20% (ideally <15%)",
+      "<15% (ideally <10%)",
+      "<10% (ideally <5%)",
+      "<5% (ideally <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Daily salt target is under…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~2,000 mg sodium)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "%DV guidance — which is true?",
+    "options": [
+      "5% DV or less is high",
+      "20% DV or more is high",
+      "%DV is per 1,000 kcal",
+      "Ignore %DV when comparing"
+    ],
+    "correctAnswer": 1
+  }
+]

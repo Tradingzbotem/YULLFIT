@@ -1,0 +1,227 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  name         String?
+  surname      String?
+  phone        String?
+  country      String?
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@map("users")
+}
+
+model playing_with_neon {
+  id    Int    @id @default(autoincrement())
+  name  String
+  value Float? @db.Real
+
+  @@map("playing_with_neon")
+  @@ignore
+}
+
+model profile {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+
+  @@map("profile")
+  @@ignore
+}
+
+model chat {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model days {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model foods {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model goals {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model measures {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model notes {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model relations {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model sleep {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model trainings {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model water {
+  id         String   @id
+  user_id    String
+  payload    Json
+  date       DateTime @db.Date
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+}
+
+model UserQuizResult {
+  id        String   @id @default(cuid())
+  userId    String
+  moduleId  String
+  lang      String
+  score     Int
+  answers   Json
+  attempts  Int      @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, moduleId, lang])
+  @@index([userId, moduleId, lang])
+}
+
+model Certificate {
+  id         String   @id @default(cuid())
+  userId     String
+  moduleId   String
+  lang       String
+  score      Int
+  certNumber String   @unique
+  issuedAt   DateTime @default(now())
+  pdfUrl     String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([userId, moduleId, lang])
+}
+
+model ModuleProgress {
+  id              String    @id @default(cuid())
+  userId          String
+  moduleId        String
+  scrolledToEndAt DateTime?
+  confirmedReadAt DateTime?
+  viaModal        Boolean   @default(false)
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@unique([userId, moduleId])
+  @@index([userId, moduleId])
+}
+
+model QuizAttempt {
+  id          String    @id @default(cuid())
+  userId      String
+  moduleId    String
+  lang        String
+  startedAt   DateTime  @default(now())
+  completedAt DateTime?
+  score       Int?
+  total       Int?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([userId, moduleId, lang])
+}
+
+/// Dziennik jedzenia — prosta, stabilna struktura bez ingerencji w istniejące modele.
+model FoodEntry {
+  id       String   @id @default(cuid())
+  userId   String
+  date     DateTime @db.Timestamp(6) // zapisuj jako początek dnia (UTC) po stronie serwera
+  name     String
+  calories Int      @default(0)
+  // opcjonalnie rozwijasz w przyszłości:
+  // protein Int? @default(0)
+  // carbs   Int? @default(0)
+  // fat     Int? @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relacja do User — NIE zmieniamy modelu User
+  @@index([userId, date])
+}
+
+/// Log wody — wiele wpisów dziennie, sumujesz w zapytaniu.
+model WaterLog {
+  id     String   @id @default(cuid())
+  userId String
+  date   DateTime @db.Timestamp(6) // początek dnia (UTC)
+  ml     Int      @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, date])
+}
+
+model QuizAttemptQuestion {
+  id                String    @id @default(cuid())
+  attemptId         String
+  questionIndex     Int
+  questionStartedAt DateTime
+  answeredAt        DateTime?
+  selectedOption    Int?
+  status            String
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@unique([attemptId, questionIndex])
+  @@index([attemptId, questionIndex])
+}

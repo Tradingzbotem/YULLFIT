@@ -1,0 +1,45 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 9: Ocena i diagnostyka",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Aby zaplanować skuteczny trening, potrzebujesz punktu wyjścia. Ocena stanu zdrowia, składu ciała, siły, wytrzymałości i mobilności pomaga wyznaczać cele i monitorować postępy. Ten moduł zawiera proste samooceny w domu, zasady kluczowych pomiarów oraz wskazówki śledzenia wyników.</p>"
+    },
+    {
+      "id": "body-comp",
+      "title": "Skład ciała i parametry biomedyczne",
+      "content": "<h4>Masa ciała i BMI</h4><p>BMI = masa (kg) / wzrost (m)<sup>2</sup>. Kategorie: niedowaga &lt;18,5; prawidłowa 18,5–24,9; nadwaga 25,0–29,9; otyłość ≥30. BMI jest wskaźnikiem orientacyjnym, lecz pomaga sygnalizować ryzyko.</p><h4>Obwód talii</h4><p>Wyższe ryzyko chorób serca i cukrzycy typu 2, gdy talia &gt;94 cm (mężczyźni) lub &gt;80 cm (kobiety). Inne wytyczne ostrzegają przy ≥102 cm (mężczyźni) i ≥89 cm (kobiety). Mierzymy tuż nad kośćmi biodrowymi, po wydechu; taśma ma przylegać, ale nie uciskać.</p><h4>Spoczynkowe tętno (RHR)</h4><p>Palce na szyi lub nadgarstku; licz 15 s i ×4. Typowe RHR dorosłych: ~60–100 uderzeń/min; niższe często oznacza lepszą kondycję aerobową.</p>"
+    },
+    {
+      "id": "strength-endurance",
+      "title": "Testy siły i wytrzymałości",
+      "content": "<ul><li><strong>Pompki:</strong> prosta linia ciała, pełny zakres; tyle powtórzeń, ile możliwe bez utraty techniki. Orientacyjnie: ~20 powtórzeń (kobiety ~25 lat) i ~28 (mężczyźni) oznacza dobry poziom; wartości spadają z wiekiem.</li><li><strong>Przysiad z masą ciała:</strong> stopy na szerokość barków; biodra w tył i w dół do równoległości; licz przysiady w 1 minucie. Cel &gt;30 (przy problemach z kolanami — zakres częściowy).</li><li><strong>Deska (plank):</strong> przedramiona i palce stóp; ciało w linii; oddychaj. Cel 60 s na start, docelowo 120 s.</li></ul>"
+    },
+    {
+      "id": "cardio-tests",
+      "title": "Testy wydolności sercowo‑naczyniowej",
+      "content": "<ul><li><strong>Bieg/marsz 2,4 km (1,5 mili):</strong> im krótszy czas, tym lepiej. Przykładowo ~13,5 min (kobieta 35 lat) i ~11,5 min (mężczyzna) to dobre wyniki. Alternatywnie 10‑minutowy szybki marsz i pomiar tętna tuż po zakończeniu — niższe = lepsza wydolność.</li><li><strong>Test stepowy 3‑min:</strong> podest ~30 cm; ~24 kroki/min przez 3 minuty; potem puls 30 s ×2. Niższe tętno po teście = lepsza wytrzymałość.</li></ul>"
+    },
+    {
+      "id": "flexibility",
+      "title": "Elastyczność i mobilność",
+      "content": "<ul><li><strong>Skłon w siadzie:</strong> nogi proste, skłon do palców; zanotuj odległość poza palce (lub brakujący dystans).</li><li><strong>Zasięg ramion:</strong> jedna ręka zza głowy, druga od dołu wzdłuż kręgosłupa; zapisz dystans/nałożenie palców.</li><li><strong>Przysiad nad głową:</strong> kij nad głową; obserwuj odrywanie pięt/kolana schodzące do środka — wskazuje ograniczenia w skokowych, biodrach, barkach.</li></ul>"
+    },
+    {
+      "id": "tracking",
+      "title": "Śledzenie i samoocena",
+      "content": "<ol><li><strong>Zapisz wartości początkowe.</strong> Masa, BMI, talia, RHR oraz wyniki testów (pompki, przysiad, deska, bieg/marsz, elastyczność); zrób zdjęcia sylwetki.</li><li><strong>Powtarzaj co 4 tygodnie.</strong> Szukaj poprawy w liczbie powtórzeń, czasach i mobilności.</li><li><strong>Technologia.</strong> Aplikacje/arkusze do zapisu i wykresów; wearables do kroków, tętna i snu.</li><li><strong>Słuchaj ciała.</strong> Testy to narzędzie, nie ocena. Ból/zawroty — przerwij i skonsultuj się.</li></ol>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑dniowy plan oceny i diagnostyki",
+      "content": "<h4>Tydzień 1</h4><p>Masa, wzrost, BMI, talia; RHR; testy pompek/przysiadów/deski; czas 2,4 km; zdjęcia postawy (przód/bok).</p><h4>Tydzień 2</h4><p>Dodaj skłon w siadzie, zasięg ramion i test stepowy; loguj kroki/minuty aktywności; dostosuj plan (np. core przy krótkiej desce).</p><h4>Tydzień 3</h4><p>Ponownie RHR i porównanie do tyg. 1; przysiady nad głową w celu identyfikacji ograniczeń; dodaj rolowanie/rozciąganie celowane.</p><h4>Tydzień 4</h4><p>Powtórz wszystkie pomiary; porównaj z tyg. 1; zanotuj postępy i wyznacz cele na kolejny miesiąc.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Regularna ocena daje obraz kondycji i kierunek zmian. BMI i talia sygnalizują ryzyko (≈94 cm mężczyźni, ≈80 cm kobiety; progi wyższego ryzyka: 102/89 cm). Testy jak pompki, deska, bieg/marsz monitorują siłę i wydolność, a testy elastyczności ujawniają ograniczenia. Mierz co 4 tygodnie, słuchaj ciała i dostosowuj plan, aby osiągać cele.</p>"
+    }
+  ]
+}

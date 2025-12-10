@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Co obejmuje zdrowa dieta?",
+    "options": [
+      "Owoce, warzywa, rośliny strączkowe, orzechy i pełne ziarna",
+      "Tylko mięso i produkty mleczne",
+      "Przekąski wysokocukrowe i napoje",
+      "Smażone fast foody"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Ile porcji owoców i warzyw powinni spożywać dorośli dziennie?",
+    "options": [
+      "1 porcja",
+      "3 porcje",
+      "Co najmniej 5 porcji (około 400 g)",
+      "10 porcji"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Jaki jest zalecany dzienny limit spożycia soli?",
+    "options": [
+      "1 g",
+      "5 g",
+      "10 g",
+      "Brak limitu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wolne cukry powinny stanowić mniej niż jaki procent całkowitej energii?",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Całkowite spożycie tłuszczu należy utrzymać poniżej jakiego procentu energii?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Jaki rodzaj tłuszczu należy preferować w zdrowej diecie?",
+    "options": [
+      "Tłuszcze nasycone",
+      "Tłuszcze trans",
+      "Tłuszcze nienasycone",
+      "Brak tłuszczów"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Jaką korzyść zdrowotną przynosi rzucenie palenia?",
+    "options": [
+      "Żadną",
+      "Tylko krótkoterminowe korzyści",
+      "Natychmiastowe i długoterminowe korzyści",
+      "Powoduje przyrost masy"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile minut umiarkowanej aktywności fizycznej powinni dorośli wykonywać tygodniowo?",
+    "options": [
+      "50 minut",
+      "90 minut",
+      "150 minut",
+      "300 minut"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Jak nazywane jest nadciśnienie, ponieważ może pozostać niezauważone?",
+    "options": [
+      "Przyjacielski pomocnik",
+      "Cichy zabójca",
+      "Łatwy problem",
+      "Serce pomocnik"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które z poniższych pomaga zapobiegać urazom podczas jazdy?",
+    "options": [
+      "Ignorowanie przepisów drogowych",
+      "Jazda podczas pisania SMS-ów",
+      "Zapinanie pasów i noszenie kasków",
+      "Picie alkoholu przed jazdą"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Kiedy należy przyjmować antybiotyki?",
+    "options": [
+      "Kiedykolwiek poczujesz się chory",
+      "Tylko gdy przepisze je lekarz",
+      "Po posiłkach",
+      "Przy każdej infekcji"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co oznacza odpowiednia higiena rąk?",
+    "options": [
+      "Mycie rąk tylko gdy wyglądają na brudne",
+      "Używanie oleju do czyszczenia rąk",
+      "Mycie mydłem lub użycie środka na bazie alkoholu",
+      "Nigdy nie mycie rąk"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dlaczego regularne badania lekarskie są ważne?",
+    "options": [
+      "Powodują chorobę",
+      "Pomagają wykryć problemy zdrowotne wcześnie",
+      "Są zbędne",
+      "Opóźniają leczenie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co robisz w etapie rozważania zmiany?",
+    "options": [
+      "Aktywnie wprowadzasz zmiany",
+      "Myślisz o zmianie, ale nie jesteś gotowy, by zacząć",
+      "Utrzymujesz nowy nawyk",
+      "Wyznaczasz cele"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W którym etapie wyznaczasz konkretne cele i przygotowujesz się do działania?",
+    "options": [
+      "Rozważanie",
+      "Przygotowanie",
+      "Działanie",
+      "Utrzymanie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co jest ważne w fazie działania?",
+    "options": [
+      "Zapomnij o planie",
+      "Śledź postępy i pokonuj przeszkody",
+      "Nigdy nie dostosowuj planu",
+      "Ignoruj niepowodzenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co opisuje etap utrzymania?",
+    "options": [
+      "Nowe nawyki są rutyną od ponad sześciu miesięcy",
+      "Myślenie o zmianie",
+      "Dopiero zaczynasz zmianę",
+      "Poddajesz się"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Co oznacza literka 'S' w SMART?",
+    "options": [
+      "Śmieszny",
+      "Sprecyzowane",
+      "Miękki",
+      "Sekretny"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który z poniższych jest przykładem celu SMART?",
+    "options": [
+      "Spaceruj 15 minut po kolacji trzy razy w tygodniu",
+      "Jedz tyle, ile chcesz kiedykolwiek",
+      "Nigdy nie ćwicz",
+      "Nie określaj terminu dla celów"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Dlaczego warto zaczynać od małych kroków?",
+    "options": [
+      "Łatwiej zrezygnować",
+      "Zwiększa ryzyko kontuzji",
+      "Pomaga to stopniowo budować nawyki",
+      "Nie ma żadnej korzyści"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dobry sposób na dodanie warzyw do diety to…",
+    "options": [
+      "Unikaj warzyw",
+      "Dodawaj jedną dodatkową porcję warzyw każdego dnia",
+      "Jedz tylko mięso",
+      "Pij słodkie soki"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co powinieneś zrobić, tworząc plan?",
+    "options": [
+      "Zrób listę zdrowych produktów, które lubisz, i sposobów na większą aktywność",
+      "Ignoruj swoje preferencje",
+      "Nic nie planuj",
+      "Jedz tylko jeden rodzaj jedzenia"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykładem małego pierwszego kroku jest…",
+    "options": [
+      "Chodzenie 10 minut trzy razy w tygodniu",
+      "Natychmiast przebiegnięcie maratonu",
+      "Codzienne podnoszenie ciężarów",
+      "Brak aktywności fizycznej"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Dlaczego warto śledzić postępy?",
+    "options": [
+      "Aby zidentyfikować mocne strony i przeszkody",
+      "Aby nic nie zmieniać",
+      "Aby się zniechęcić",
+      "To niepotrzebne"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jak możesz zaplanować naprzód na przeszkody, takie jak zła pogoda?",
+    "options": [
+      "Całkowicie pominąć ćwiczenia",
+      "Narzekać na to",
+      "Znajdź alternatywy, jak marsz w domu lub przygotowanie posiłków",
+      "Ignorować planowanie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Jaka jest odpowiednia nagroda za osiągnięcie kamienia milowego?",
+    "options": [
+      "Jedzenie fast food",
+      "Nagroda niezwiązana z jedzeniem",
+      "Przerwanie całego postępu",
+      "Pominięcie ćwiczeń na tydzień"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co obejmuje Tydzień 1 w 30-dniowym planie?",
+    "options": [
+      "Ustawienie celu SMART i śledzenie jedzenia i aktywności",
+      "Codzienne bieganie 10 mil",
+      "Przerwanie wszelkiej aktywności",
+      "Pominięcie posiłków"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Co należy dodać w Tygodniu 2 planu?",
+    "options": [
+      "10-minutowe szybkie spacery trzy razy w tygodniu i zastąpienie słodzonych napojów",
+      "Brak aktywności",
+      "Jedzenie większej ilości słonych przekąsek",
+      "Pominięcie śniadania"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaka zmiana jest sugerowana w Tygodniu 3?",
+    "options": [
+      "Zwiększenie aktywności do 15 minut cztery razy w tygodniu i gotowanie posiłków z warzywami",
+      "Przerwanie ćwiczeń",
+      "Jedzenie tylko fast food",
+      "Picie żadnej wody"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Co sugeruje Tydzień 4?",
+    "options": [
+      "Dodanie ćwiczeń wzmacniających mięśnie i ograniczenie soli",
+      "Nic nie robić",
+      "Zwiększenie spożycia soli",
+      "Unikanie badań lekarskich"
+    ],
+    "correctAnswer": 0
+  }
+]

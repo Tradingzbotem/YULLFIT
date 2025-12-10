@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Level 1 – Module 1: Health and Lifestyle Basics (English)",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction: Why a healthy lifestyle?",
+      "content": "<p>Many noncommunicable diseases — such as heart disease, stroke, diabetes and cancer — are linked to unhealthy diet, physical inactivity, tobacco use and other risk factors. The World Health Organization (WHO) emphasizes that adopting healthy habits — a balanced diet, limiting salt and sugar, regular physical activity, avoiding tobacco, and preventive check‑ups — helps reduce malnutrition and prevent disease. A healthy lifestyle improves energy, mood and longevity.</p>"
+    },
+    {
+      "id": "who10",
+      "title": "10 key health tips (WHO recommendations for 2025)",
+      "content": "<ol><li><strong>Eat healthy.</strong> Include fruits, vegetables, legumes, nuts and whole grains. Adults should consume at least 400 g (five portions) of fruits and vegetables daily.</li><li><strong>Reduce salt and sugar.</strong> Limit salt to about 5 g per day and reduce free sugars to below 10% of total energy intake (preferably below 5%).</li><li><strong>Limit harmful fats.</strong> Keep total fat intake below 30% of energy. Reduce saturated fat to less than 10% and trans fat to less than 1%; prefer unsaturated fats from fish, avocado, nuts and healthy oils.</li><li><strong>Do not smoke.</strong> Smoking causes lung and heart disease and stroke. Quitting provides immediate and long‑term benefits.</li><li><strong>Be active.</strong> Aim for at least 150 minutes of moderate physical activity per week (e.g., brisk walking); up to 300 minutes brings additional benefits.</li><li><strong>Check blood pressure regularly.</strong> Hypertension is a “silent killer” that can lead to heart, brain and kidney disease. Measure your BP and consult a doctor if it is high.</li><li><strong>Follow road safety rules.</strong> Wearing seat belts, using helmets and avoiding distracted driving reduce injuries and deaths.</li><li><strong>Use antibiotics only as prescribed.</strong> Misuse drives bacterial resistance. Take antibiotics only when prescribed and complete the full course.</li><li><strong>Clean your hands properly.</strong> When visibly dirty, wash with soap and water; otherwise use an alcohol‑based hand rub.</li><li><strong>Get regular check‑ups.</strong> Early detection of health issues improves treatment outcomes.</li></ol>"
+    },
+    {
+      "id": "change",
+      "title": "Changing habits: stages and strategies",
+      "content": "<ul><li><strong>Contemplation</strong> — you are thinking about change but not ready to start. Consider why the change will improve your health and energy.</li><li><strong>Preparation</strong> — you decide to change, set specific goals and get ready to act. Identify potential barriers (time, cost, lack of support) and solutions.</li><li><strong>Action</strong> — in recent months you have started making changes. Review your plan regularly, track progress and overcome obstacles. Reward milestones with non‑food rewards.</li><li><strong>Maintenance</strong> — new habits have been routine for more than six months. Add variety, plan for slips and set new challenges.</li></ul>"
+    },
+    {
+      "id": "smart",
+      "title": "Setting SMART goals",
+      "content": "<p>A structured approach increases your chance of success. The American Heart Association recommends SMART goals:</p><ul><li><strong>Specific</strong> — clearly define what you will do.</li><li><strong>Measurable</strong> — include a way to track progress.</li><li><strong>Attainable</strong> — realistic for your abilities and schedule.</li><li><strong>Relevant</strong> — aligned with your health needs.</li><li><strong>Time‑bound</strong> — with a defined time frame.</li></ul><p>Instead of “exercise more,” decide to walk 15 minutes after dinner three times per week, increasing to five times by mid‑year. Start small — one or two minutes a day — and increase gradually. Similarly, add one extra serving of vegetables daily until it becomes routine.</p>"
+    },
+    {
+      "id": "plan-track",
+      "title": "Planning and tracking",
+      "content": "<ul><li><strong>Make a plan.</strong> List healthy foods you enjoy, foods to limit, and ways to be more active.</li><li><strong>Start small.</strong> Choose one approachable action, e.g., 10‑minute walks three times per week.</li><li><strong>Monitor progress.</strong> Record what you did and how you felt; this helps spot strengths and barriers.</li><li><strong>Solve problems.</strong> Plan ahead for obstacles (bad weather, lack of time) and find solutions like indoor walking or meal prep.</li><li><strong>Reward yourself.</strong> Celebrate achievements with non‑food rewards to reinforce positive behaviors.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "Sample 30‑day action plan",
+      "content": "<ul><li><strong>Week 1</strong> — Set a SMART goal (e.g., eat one fruit with breakfast each day); for three days track your food and activity; read about the benefits of physical activity and healthy eating.</li><li><strong>Week 2</strong> — Add a 10‑minute brisk walk three times per week; replace sweetened drinks with water or unsweetened tea; identify barriers and write possible solutions.</li><li><strong>Week 3</strong> — Increase activity to 15 minutes four times per week; cook two meals rich in vegetables; practice a stress‑reduction technique such as a five‑minute meditation.</li><li><strong>Week 4</strong> — Add muscle‑strengthening exercises twice per week (e.g., body‑weight exercises); cut salt by avoiding salty snacks and not salting at the table; schedule a preventive health check or measure your blood pressure.</li></ul><p>After 30 days, review your progress, adjust the plan and set a new SMART goal for the next month.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>A healthy lifestyle is built on daily actions: eating a balanced diet rich in fruits, vegetables, whole grains and healthy fats; limiting salt, sugar and harmful fats; staying physically active; avoiding tobacco; and getting regular check‑ups. Changing habits takes time and involves contemplation, preparation, action and maintenance. By setting SMART goals, planning small steps, tracking progress and rewarding yourself, you can build lasting healthy habits and steadily improve your health.</p>"
+    }
+  ]
+}

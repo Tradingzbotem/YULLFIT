@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Który makroskładnik jest głównym źródłem energii dla organizmu?",
+    "options": [
+      "Węglowodany",
+      "Białko",
+      "Tłuszcz",
+      "Witaminy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaki procent całkowitej energii powinno zwykle pochodzić z węglowodanów według norm żywieniowych?",
+    "options": [
+      "10–20 %",
+      "30–40 %",
+      "45–65 %",
+      "70–80 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Złożone węglowodany znajdują się w ____",
+    "options": [
+      "Produktach pełnoziarnistych",
+      "Słodyczach",
+      "Napojach gazowanych",
+      "Maśle"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Proste cukry trawią się szybko i mogą powodować ____",
+    "options": [
+      "Stały poziom cukru we krwi",
+      "Skoki poziomu cukru we krwi",
+      "Odwodnienie",
+      "Utratę wagi"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Białko powinno stanowić około jaki procent dziennej energii?",
+    "options": [
+      "5–10 %",
+      "10–35 %",
+      "40–50 %",
+      "60–70 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które z poniższych jest roślinnym źródłem białka?",
+    "options": [
+      "Pierś z kurczaka",
+      "Brązowy ryż",
+      "Soczewica",
+      "Masło"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Zdrowe tłuszcze obejmują tłuszcze nienasycone występujące w ____",
+    "options": [
+      "Maśle i smalcu",
+      "Oliwie z oliwek i orzechach",
+      "Skórce smażonego kurczaka",
+      "Utwardzonej margarynie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Tłuszcze nasycone powinny być ograniczone do mniej niż __ całkowitej energii.",
+    "options": [
+      "5 %",
+      "10 %",
+      "20 %",
+      "30 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Tłuszcze trans znajdują się zwykle w ____",
+    "options": [
+      "Świeżych owocach",
+      "Częściowo uwodornionych olejach",
+      "Gotowanych na parze warzywach",
+      "Naturalnym jogurcie"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mikroskładniki obejmują ____",
+    "options": [
+      "Węglowodany",
+      "Białka",
+      "Witaminy i minerały",
+      "Tłuszcze"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Dorośli powinni jeść co najmniej ile porcji owoców i warzyw dziennie?",
+    "options": [
+      "Dwie porcje (≈150 g)",
+      "Trzy porcje (≈200 g)",
+      "Pięć porcji (≈400 g)",
+      "Osiem porcji (≈700 g)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny stanowić mniej niż jaki odsetek całkowitej energii według WHO?",
+    "options": [
+      "5 %",
+      "10 %",
+      "20 %",
+      "30 %"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który napój najlepiej nawadnia bez dodawania wolnych cukrów?",
+    "options": [
+      "Napoje gazowane",
+      "100 % sok owocowy",
+      "Napar ziołowy",
+      "Słodzona kawa"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "W metodzie zbilansowanego talerza połowę talerza należy wypełnić ____",
+    "options": [
+      "Białkiem",
+      "Owocami i warzywami",
+      "Pełnymi ziarnami",
+      "Smażonym jedzeniem"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która z poniższych przekąsek jest zdrowa i bogata w błonnik i tłuszcze nienasycone?",
+    "options": [
+      "Seler z masłem orzechowym",
+      "Plastry bekonu",
+      "Baton czekoladowy",
+      "Smażone chipsy ziemniaczane"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Nadmierne spożycie sodu wiąże się z ____",
+    "options": [
+      "Wysokim ciśnieniem krwi",
+      "Zwiększeniem masy mięśniowej",
+      "Lepszym nawodnieniem",
+      "Poprawą wzroku"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Czytanie etykiet żywności pomaga monitorować ____",
+    "options": [
+      "Cukry dodane i tłuszcze nasycone",
+      "Tylko kalorie",
+      "Kolorowe opakowanie",
+      "Czas gotowania"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych porad pomaga zwiększyć spożycie błonnika?",
+    "options": [
+      "Wybieraj produkty rafinowane",
+      "Pij słodkie napoje",
+      "Jedz więcej warzyw i roślin strączkowych",
+      "Pomijaj śniadanie"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Która witamina pomaga wchłaniać wapń i często jest spożywana w niewystarczającej ilości?",
+    "options": [
+      "Witamina C",
+      "Witamina D",
+      "Witamina A",
+      "Witamina B12"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak można zmniejszyć spożycie wolnych cukrów?",
+    "options": [
+      "Pij wodę zamiast słodzonych napojów",
+      "Dodawaj dodatkowy cukier do kawy",
+      "Jedz cukierki jako przekąski",
+      "Pomijaj śniadanie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaki jest powszechny objaw odwodnienia?",
+    "options": [
+      "Jasny mocz",
+      "Uczucie energii",
+      "Pragnienie i ciemny mocz",
+      "Poprawiona koncentracja"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Który z tych produktów jest bogaty w tłuszcze nasycone i należy go jeść z umiarem?",
+    "options": [
+      "Awokado",
+      "Oliwa z oliwek",
+      "Masło",
+      "Migdały"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Produkty pełnoziarniste dostarczają więcej __ niż produkty rafinowane.",
+    "options": [
+      "Cukrów",
+      "Błonnika i składników odżywczych",
+      "Tłuszczów trans",
+      "Sodu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie dotyczące białka jest prawdziwe?",
+    "options": [
+      "Występuje tylko w produktach zwierzęcych",
+      "Pomaga budować i naprawiać tkanki",
+      "Nie jest potrzebne dla odporności",
+      "Powinno stanowić ponad połowę kalorii"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co rekomenduje 30‑dniowy plan w pierwszych dwóch tygodniach?",
+    "options": [
+      "Rozpoczęcie restrykcyjnej diety niskowęglowodanowej",
+      "Prowadzenie dziennika żywieniowego i zwiększenie ilości wody",
+      "Pomijanie posiłków w celu redukcji kalorii",
+      "Jedzenie tylko owoców"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co należy zrobić po zakończeniu 30‑dniowego planu?",
+    "options": [
+      "Natychmiast powrócić do starych nawyków",
+      "Analizować dziennik i wyznaczyć nowe cele",
+      "Całkowicie przestać monitorować dietę",
+      "Próbować co miesiąc nowej diety cud"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Który makroskładnik jest głównym źródłem energii dla organizmu?",
+    "options": [
+      "Węglowodany",
+      "Białko",
+      "Tłuszcz",
+      "Witaminy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Jaki procent całkowitej energii powinno zwykle pochodzić z węglowodanów według norm żywieniowych?",
+    "options": [
+      "10–20 %",
+      "30–40 %",
+      "45–65 %",
+      "70–80 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Złożone węglowodany znajdują się w ____",
+    "options": [
+      "Produktach pełnoziarnistych",
+      "Słodyczach",
+      "Napojach gazowanych",
+      "Maśle"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Proste cukry trawią się szybko i mogą powodować ____",
+    "options": [
+      "Stały poziom cukru we krwi",
+      "Skoki poziomu cukru we krwi",
+      "Odwodnienie",
+      "Utratę wagi"
+    ],
+    "correctAnswer": 1
+  }
+]

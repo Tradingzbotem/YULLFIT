@@ -1,0 +1,60 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 6: Podstawy żywienia",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Odżywianie dostarcza organizmowi paliwa i budulca do ruchu, regeneracji tkanek i utrzymania zdrowia. Zrównoważona dieta zapewnia odpowiednią energię (kilokalorie) oraz niezbędne składniki: węglowodany, białka, tłuszcze, witaminy, minerały i wodę. Równowaga wspiera stały poziom energii i dobre samopoczucie. Dieta oparta na silnie przetworzonej żywności lub skrajnie ograniczająca grupy produktów może prowadzić do zaburzeń i niedoborów.</p>"
+    },
+    {
+      "id": "macronutrients",
+      "title": "Makroskładniki",
+      "content": "<p>Makroskładniki dostarczają większość energii w diecie. Węglowodany, białka i tłuszcze pełnią różne role i mają zalecane udziały w zdrowym żywieniu.</p>"
+    },
+    {
+      "id": "carbohydrates",
+      "title": "Węglowodany",
+      "content": "<p>Podstawowe źródło energii. Występują w zbożach, owocach, warzywach, roślinach strączkowych i nabiale. <em>Węglowodany złożone</em> (skrobia, błonnik) dają wolniejsze uwalnianie energii i sytość; <em>cukry proste</em> (cukier, słodycze, słodkie napoje) szybko się trawią i mogą podnosić glukozę we krwi. Zalecenia sugerują <strong>45–65%</strong> energii z węglowodanów. Pełne ziarna, płatki owsiane, brązowy ryż, fasola, soczewica i owoce dostarczają błonnika i witamin.</p>"
+    },
+    {
+      "id": "proteins",
+      "title": "Białka",
+      "content": "<p>Budują i naprawiają tkanki, tworzą enzymy i hormony, wspierają odporność. Źródła: mięso, drób, ryby, jaja, nabiał, rośliny strączkowe, orzechy i nasiona. Zaleca się <strong>10–35%</strong> energii z białka. Ogólna reguła: co najmniej <strong>0,8 g/kg</strong> masy ciała dla osób mało aktywnych (więcej u sportowców i seniorów). Wybieraj chude mięso, ryby, strączki i nabiał o niskiej zawartości tłuszczu.</p>"
+    },
+    {
+      "id": "fats",
+      "title": "Tłuszcze",
+      "content": "<p>Dostarczają energii, pomagają wchłaniać witaminy A, D, E, K i są niezbędne dla błon komórkowych oraz hormonów. Łącznie powinny stanowić ok. <strong>20–35%</strong> energii. Liczy się jakość:</p><ul><li><strong>Nienasycone</strong> (oliwa, awokado, orzechy, nasiona, tłuste ryby) wspierają serce.</li><li><strong>Nasycone</strong> (tłuste mięso, masło, olej palmowy) &lt;<strong>10%</strong> energii; WHO: tłuszcz ogółem &lt;30%, nasycone &lt;10%, trans &lt;1% energii.</li><li><strong>Trans</strong> (częściowo utwardzone oleje, część przekąsek) najlepiej eliminować.</li></ul>"
+    },
+    {
+      "id": "micronutrients",
+      "title": "Mikroskładniki",
+      "content": "<p>Witaminy i minerały są potrzebne w małych ilościach, ale kluczowe dla metabolizmu, odporności i kości. Zróżnicowana dieta z warzywami i owocami, pełnymi ziarnami, orzechami, nasionami i chudym białkiem zwykle pokrywa zapotrzebowanie. Dorośli: min. <strong>5 porcji (~400 g)</strong> warzyw i owoców dziennie. Często niedoborowe: żelazo, wapń, wit. D — pomagają zielone liście, strączki, nabiał lub napoje roślinne wzbogacane oraz tłuste ryby.</p>"
+    },
+    {
+      "id": "hydration",
+      "title": "Nawodnienie",
+      "content": "<p>Woda jest niezbędna dla trawienia, krążenia i termoregulacji. Regularne picie wspiera koncentrację i wydolność. Dobre wybory: woda, napary ziołowe, niesłodzone napoje. Słodkie napoje zwiększają podaż wolnych cukrów; WHO zaleca &lt;<strong>10%</strong> energii (docelowo &lt;<strong>5%</strong>). Wybieranie wody pomaga kontrolować masę ciała i chroni zęby.</p>"
+    },
+    {
+      "id": "meal-planning",
+      "title": "Planowanie posiłków",
+      "content": "<ol><li><strong>Połowa talerza</strong> warzywa i owoce — błonnik, witaminy, minerały; dbaj o różne kolory.</li><li><strong>Ćwierć talerza</strong> białko: ryby, drób, fasola, soczewica, tofu, chudy nabiał; łącz białka roślinne i zwierzęce.</li><li><strong>Ćwierć talerza</strong> węglowodany złożone: brązowy ryż, quinoa, owsianka, pieczywo pełnoziarniste.</li><li><strong>Zdrowe tłuszcze</strong> w małych ilościach: oliwa, orzechy, nasiona, awokado.</li></ol>"
+    },
+    {
+      "id": "plan-track",
+      "title": "Inne wskazówki",
+      "content": "<ul><li>Ogranicz sól do <strong>&lt;5 g</strong> (~1 łyżeczka) dziennie — nadmiar sodu wiąże się z nadciśnieniem.</li><li>Czytaj etykiety (cukry dodane, tłuszcze nasycone i trans).</li><li>Gotuj częściej w domu (skład i porcje pod kontrolą).</li><li>Ogranicz silnie przetworzone produkty (fast food, słodycze, przetworzone mięsa, pakowane desery).</li><li>Słodycze traktuj z umiarem zamiast restrykcyjnych diet.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑dniowy plan działania",
+      "content": "<ul><li><strong>Tydzień 1–2</strong> — Prowadź dziennik; zwiększ wodę (noś butelkę, wybieraj wodę zamiast słodkich napojów); dodawaj 1 porcję warzyw/owoców dziennie.</li><li><strong>Tydzień 3–4</strong> — Zamień rafinowane zboża na pełnoziarniste; komponuj posiłki wg zasady talerza; ograniczaj sól i słodkie przekąski, doprawiaj ziołami, przyprawami i cytrusami.</li></ul><p>Po 30 dniach przeanalizuj dziennik, oceń postępy i wyznacz nowe cele. Trwałe zmiany wynikają z stopniowych modyfikacji, nie z drastycznych restrykcji.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Odżywianie to fundament zdrowia, energii i wydolności. Zrównoważona dieta stawia na węglowodany złożone, chude białka, zdrowe tłuszcze, dużo warzyw i owoców, właściwe nawodnienie oraz umiarkowanie w soli, cukrze i tłuszczach nasyconych i trans. Planowanie posiłków i stopniowe zmiany pomagają zbudować trwałe nawyki wspierające Twoją formę.</p>"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Na czym głównie skupia się trening funkcjonalny?",
+    "options": [
+      "Izolowaniu jednego mięśnia",
+      "Odwzorowaniu wzorców z życia codziennego",
+      "Tylko na rozciąganiu",
+      "Wyłącznie na maksymalnej sile"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które ćwiczenie to wzorzec zawiasu biodrowego?",
+    "options": [
+      "Goblet squat",
+      "RDL (rumuński martwy ciąg)",
+      "Pompka",
+      "Face pull"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowa korzyść treningu funkcjonalnego to…",
+    "options": [
+      "Gorsza koordynacja",
+      "Lepsza równowaga i kontrola core",
+      "Mniejsza mobilność",
+      "Mniejsza rola stabilizatorów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Rozciąganie dynamiczne najlepiej stosować…",
+    "options": [
+      "W rozgrzewce",
+      "Tylko po treningu",
+      "Przed snem",
+      "Nigdy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Aby krótkotrwale zwiększyć ROM zaleca się…",
+    "options": [
+      "2× 5–30 s na mięsień",
+      "1× 90–180 s",
+      "10× 3 s",
+      "Min. 5 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Długie statyczne rozciąganie (>60 s/mięsień) należy unikać…",
+    "options": [
+      "Przed maksymalnym wysiłkiem siłowym/eksplozywnym",
+      "Po treningu",
+      "W dni mobilności",
+      "Zawsze"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykład antyrotacyjnego ćwiczenia core:",
+    "options": [
+      "Brzuszki",
+      "Rosyjski twist",
+      "Pallof press",
+      "Burpee"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Warianty jednostronne przede wszystkim rozwijają…",
+    "options": [
+      "Tylko moc",
+      "Równowagę i propriocepcję",
+      "Tylko cardio",
+      "Biceps"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mobilność stawu skokowego ocenisz testem…",
+    "options": [
+      "Tylko OHS",
+      "Zgięcia do ściany (wall dorsiflexion)",
+      "Siad prosty (sit‑and‑reach)",
+      "Test VO2 max"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przed ciężkim dźwiganiem należy…",
+    "options": [
+      "Wykonywać długie statyczne rozciąganie",
+      "Pominąć rozgrzewkę",
+      "Zrobić rozgrzewkę dynamiczną",
+      "Schłodzić stawy lodem"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Na czym głównie skupia się trening funkcjonalny?",
+    "options": [
+      "Izolowaniu jednego mięśnia",
+      "Odwzorowaniu wzorców z życia codziennego",
+      "Tylko na rozciąganiu",
+      "Wyłącznie na maksymalnej sile"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które ćwiczenie to wzorzec zawiasu biodrowego?",
+    "options": [
+      "Goblet squat",
+      "RDL (rumuński martwy ciąg)",
+      "Pompka",
+      "Face pull"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowa korzyść treningu funkcjonalnego to…",
+    "options": [
+      "Gorsza koordynacja",
+      "Lepsza równowaga i kontrola core",
+      "Mniejsza mobilność",
+      "Mniejsza rola stabilizatorów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Rozciąganie dynamiczne najlepiej stosować…",
+    "options": [
+      "W rozgrzewce",
+      "Tylko po treningu",
+      "Przed snem",
+      "Nigdy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Aby krótkotrwale zwiększyć ROM zaleca się…",
+    "options": [
+      "2× 5–30 s na mięsień",
+      "1× 90–180 s",
+      "10× 3 s",
+      "Min. 5 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Długie statyczne rozciąganie (>60 s/mięsień) należy unikać…",
+    "options": [
+      "Przed maksymalnym wysiłkiem siłowym/eksplozywnym",
+      "Po treningu",
+      "W dni mobilności",
+      "Zawsze"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykład antyrotacyjnego ćwiczenia core:",
+    "options": [
+      "Brzuszki",
+      "Rosyjski twist",
+      "Pallof press",
+      "Burpee"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Warianty jednostronne przede wszystkim rozwijają…",
+    "options": [
+      "Tylko moc",
+      "Równowagę i propriocepcję",
+      "Tylko cardio",
+      "Biceps"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mobilność stawu skokowego ocenisz testem…",
+    "options": [
+      "Tylko OHS",
+      "Zgięcia do ściany (wall dorsiflexion)",
+      "Siad prosty (sit‑and‑reach)",
+      "Test VO2 max"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przed ciężkim dźwiganiem należy…",
+    "options": [
+      "Wykonywać długie statyczne rozciąganie",
+      "Pominąć rozgrzewkę",
+      "Zrobić rozgrzewkę dynamiczną",
+      "Schłodzić stawy lodem"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Na czym głównie skupia się trening funkcjonalny?",
+    "options": [
+      "Izolowaniu jednego mięśnia",
+      "Odwzorowaniu wzorców z życia codziennego",
+      "Tylko na rozciąganiu",
+      "Wyłącznie na maksymalnej sile"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które ćwiczenie to wzorzec zawiasu biodrowego?",
+    "options": [
+      "Goblet squat",
+      "RDL (rumuński martwy ciąg)",
+      "Pompka",
+      "Face pull"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kluczowa korzyść treningu funkcjonalnego to…",
+    "options": [
+      "Gorsza koordynacja",
+      "Lepsza równowaga i kontrola core",
+      "Mniejsza mobilność",
+      "Mniejsza rola stabilizatorów"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Rozciąganie dynamiczne najlepiej stosować…",
+    "options": [
+      "W rozgrzewce",
+      "Tylko po treningu",
+      "Przed snem",
+      "Nigdy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Aby krótkotrwale zwiększyć ROM zaleca się…",
+    "options": [
+      "2× 5–30 s na mięsień",
+      "1× 90–180 s",
+      "10× 3 s",
+      "Min. 5 minut"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Długie statyczne rozciąganie (>60 s/mięsień) należy unikać…",
+    "options": [
+      "Przed maksymalnym wysiłkiem siłowym/eksplozywnym",
+      "Po treningu",
+      "W dni mobilności",
+      "Zawsze"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykład antyrotacyjnego ćwiczenia core:",
+    "options": [
+      "Brzuszki",
+      "Rosyjski twist",
+      "Pallof press",
+      "Burpee"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Warianty jednostronne przede wszystkim rozwijają…",
+    "options": [
+      "Tylko moc",
+      "Równowagę i propriocepcję",
+      "Tylko cardio",
+      "Biceps"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Mobilność stawu skokowego ocenisz testem…",
+    "options": [
+      "Tylko OHS",
+      "Zgięcia do ściany (wall dorsiflexion)",
+      "Siad prosty (sit‑and‑reach)",
+      "Test VO2 max"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Przed ciężkim dźwiganiem należy…",
+    "options": [
+      "Wykonywać długie statyczne rozciąganie",
+      "Pominąć rozgrzewkę",
+      "Zrobić rozgrzewkę dynamiczną",
+      "Schłodzić stawy lodem"
+    ],
+    "correctAnswer": 2
+  }
+]

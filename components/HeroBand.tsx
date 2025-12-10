@@ -1,72 +1,49 @@
 // components/HeroBand.tsx
+"use client";
 import Image from 'next/image';
+import { useI18n } from '@/lib/i18n';
 
 
 export default function HeroBand() {
+  const { t } = useI18n();
   return (
-    <section className="section relative">
-      <div className="relative mx-auto max-w-6xl px-4 h-[70vh] min-h-[520px] hero-fallback-bg">
-        {/* Centered vertical band */}
-        <div className="absolute inset-0 flex items-stretch justify-center">
-          <div className="relative w-[22%] min-w-[240px] max-w-[360px] my-8 rounded-3xl overflow-hidden shadow-xl">
-            {/* Background image inside the band */}
-            <div className="absolute inset-0">
+    <section className="relative overflow-hidden section">
+      <div className="relative mx-auto max-w-6xl px-4 pt-14 pb-10 md:pt-24 md:pb-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+          <div>
+            <p className="signature text-xl text-neutral-700">YullFit</p>
+            <h1 className="mt-2 text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight animate-fade-up">
+              {t('hero.title')}
+            </h1>
+            <p className="mt-4 text-neutral-700 text-lg animate-fade-up" style={{ animationDelay: '70ms' }}>
+              {t('hero.subtitle')}
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: '120ms' }}>
+              <button onClick={() => window.dispatchEvent(new CustomEvent('open-trial-modal'))} className="btn btn-primary hover:shadow">
+                {t('hero.btn.primary')}
+              </button>
+              <a href="#courses" className="btn btn-outline">
+                {t('hero.btn.secondary')}
+              </a>
+            </div>
+            <div className="mt-8 flex items-center gap-4 text-neutral-800">
+              <div className="text-3xl md:text-4xl font-extrabold">{t('home.stats.count')}</div>
+              <div className="text-sm md:text-base text-neutral-600 max-w-[22ch]">{t('home.stats.label')}</div>
+            </div>
+          </div>
+          <div className="relative">
+            <div className="relative w-full aspect-[4/3] rounded-[28px] overflow-hidden border border-white/10 bg-white/5 shadow-sm hover:shadow-md transition hover-lift photo-unify photo-overlay-warm photo-grain">
               <Image
-                src="/hero.jpg"
-                alt="Siłownia, ciężary — tło YULLFIT"
+                src="/photos/zdjęcie na stronę główną.png"
+                alt="YullFit — hero"
                 fill
-                className="object-cover"
                 priority
+                className="object-cover object-center"
               />
-              <div className="absolute inset-0 bg-neutral-200/55 backdrop-blur-[1.5px]" />
-            </div>
-            {/* Branding text on half of the band */}
-            <div className="relative h-full flex">
-              <div className="w-1/2 flex items-center justify-center">
-                <span className="text-4xl md:text-5xl font-black tracking-tight">YULLFIT</span>
+              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+              <div className="absolute bottom-0 inset-x-0 p-5 text-white text-center">
+                <p className="animate-fade-up" style={{ animationDelay: '150ms' }}>{t('hero.cardText')}</p>
               </div>
-              <div className="w-1/2" />
-            </div>
-          </div>
-        </div>
-
-
-        {/* Hero copy (left & right of band) */}
-        <div className="relative z-10 h-full grid grid-cols-1 md:grid-cols-[1fr_22%_1fr] gap-0">
-          {/* Left copy */}
-          <div className="hidden md:flex items-center pr-8">
-            <div className="max-w-md">
-              <h1 className="text-3xl md:text-4xl font-extrabold leading-tight">
-                Trening. Dieta. Styl życia.
-              </h1>
-              <p className="mt-3 text-neutral-600">
-                Marka własna: blog, współprace i konsultacje online. E‑booki i plany stworzone, by
-                realnie dowozić efekty — bez zbędnego szumu.
-              </p>
-              <div className="mt-6 flex gap-3">
-                <a
-                  href="/(site)/treningi-dieta"
-                  className="inline-flex items-center rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold hover:opacity-90"
-                >
-                  Treningi i dieta
-                </a>
-                <a
-                  href="/(site)/kontakt"
-                  className="inline-flex items-center rounded-xl border border-neutral-300 px-4 py-2 text-sm font-medium hover:bg-neutral-50"
-                >
-                  Skontaktuj się
-                </a>
-              </div>
-            </div>
-          </div>
-          {/* Middle spacer for band alignment */}
-          <div className="hidden md:block" />
-          {/* Right copy */}
-          <div className="hidden md:flex items-center pl-8 justify-end">
-            <div className="max-w-md text-right">
-              <p className="text-neutral-600">
-                E‑booki i konsultacje — wkrótce start zapisów.
-              </p>
             </div>
           </div>
         </div>

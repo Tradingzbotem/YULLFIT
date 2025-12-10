@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Why is recovery important in a training programme?",
+    "options": [
+      "It allows the body to adapt and prevents injuries",
+      "It replaces the need for exercise",
+      "It makes workouts harder",
+      "It reduces hydration"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is an example of **active recovery**?",
+    "options": [
+      "20 minutes of brisk walking",
+      "Lifting heavy weights",
+      "A full day of complete rest",
+      "Skipping meals"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How many hours of sleep do most adults need each night according to U.S. health authorities?",
+    "options": [
+      "3–5 hours",
+      "5–6 hours",
+      "7 or more hours",
+      "10–12 hours"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which habit supports good **sleep hygiene**?",
+    "options": [
+      "Going to bed and waking up at the same time daily",
+      "Drinking energy drinks before bed",
+      "Keeping bright lights on all night",
+      "Watching television in bed"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a sign of **overtraining**?",
+    "options": [
+      "Feeling refreshed and energised",
+      "Persistent fatigue and declining performance",
+      "Short warm‑up before exercise",
+      "Improved sleep quality"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the primary purpose of **active recovery**?",
+    "options": [
+      "Increase blood flow and reduce muscle soreness",
+      "Significantly increase heart rate",
+      "Replace stretching with weight training",
+      "Skip rest days"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which practice helps manage stress and supports recovery?",
+    "options": [
+      "Mindfulness or meditation",
+      "Smoking cigarettes",
+      "Caffeine after midnight",
+      "Skipping meals"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Overtraining can lead to:",
+    "options": [
+      "Greater long‑term gains without drawbacks",
+      "Increased risk of injury and mood changes",
+      "Immediate fat loss",
+      "Improved flexibility"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which nutrient is particularly important for muscle repair?",
+    "options": [
+      "Protein",
+      "Sugar",
+      "Alcohol",
+      "Trans fats"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What does **passive recovery** involve?",
+    "options": [
+      "Complete rest and sufficient sleep",
+      "Vigorous exercise with heavy weights",
+      "Fasting for long periods",
+      "Skipping hydration"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following should be limited before bedtime?",
+    "options": [
+      "Large meals and caffeinated drinks",
+      "Reading a book",
+      "Gentle stretching",
+      "Breathing exercises"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "During a rest day you should:",
+    "options": [
+      "Focus on recovery activities like walking or mobility",
+      "Perform maximum effort workouts",
+      "Eliminate all food intake",
+      "Stay awake all night"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Mindful breathing is useful because it:",
+    "options": [
+      "Reduces stress and helps calm the mind",
+      "Makes muscles grow faster",
+      "Replaces strength training",
+      "Is a form of high‑intensity exercise"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of these is an example of **lifestyle recovery**?",
+    "options": [
+      "Drinking enough water and eating balanced meals",
+      "Skipping all carbs",
+      "Eating only processed foods",
+      "Staying up late playing video games"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which sleep practice can suppress melatonin and delay sleep onset?",
+    "options": [
+      "Using electronic screens right before bed",
+      "Reading an actual book",
+      "Listening to calming music",
+      "Writing in a paper journal"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How often should you include rest days in a typical training week?",
+    "options": [
+      "At least one rest day",
+      "No rest days are necessary",
+      "Only once a month",
+      "Every other month"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following practices can improve flexibility and aid recovery?",
+    "options": [
+      "Gentle yoga or stretching",
+      "Skimming rest periods",
+      "Heavy weightlifting only",
+      "Drinking sugary soda"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is a recommended water intake for most active people during the 30‑day plan?",
+    "options": [
+      "About 2 litres per day",
+      "Only half a litre per day",
+      "Drinking only when thirsty is enough",
+      "No water is needed"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How can foam rolling help during recovery?",
+    "options": [
+      "It can relieve tight tissues and improve mobility",
+      "It increases heart rate dramatically",
+      "It replaces all forms of stretching",
+      "It causes more muscle damage"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of the following is a mental practice that supports recovery?",
+    "options": [
+      "Meditation or journaling",
+      "Late night gaming",
+      "Caffeine pills",
+      "Skipping social interactions"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "What is the first step in the 30‑day recovery plan?",
+    "options": [
+      "Track your sleep and schedule rest days",
+      "Run a marathon on day 1",
+      "Eliminate all carbohydrates",
+      "Do only high‑intensity workouts"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which of these statements about rest is true?",
+    "options": [
+      "Recovery is essential for progress",
+      "Rest slows down all gains and should be avoided",
+      "Only professional athletes need rest",
+      "Rest is useless if you eat well"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Why is listening to your body important?",
+    "options": [
+      "It helps adjust training before fatigue leads to injury",
+      "It decreases your awareness",
+      "It prevents you from resting",
+      "It automatically increases muscle mass"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "A sign that your recovery habits are working is:",
+    "options": [
+      "You feel more energetic and your mood improves",
+      "You constantly feel sore and fatigued",
+      "You have insomnia",
+      "You are irritable and depressed"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Which statement about recovery & sleep is correct?",
+    "options": [
+      "It avoids planning entirely",
+      "It uses evidence‑based guidelines",
+      "It relies only on guesswork",
+      "It ignores safety"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a good starting frequency for recovery & sleep?",
+    "options": [
+      "Once per month",
+      "2 times per week",
+      "Every hour",
+      "Never"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What helps long‑term progress in recovery & sleep?",
+    "options": [
+      "Random changes daily",
+      "Progressive, trackable adjustments",
+      "No feedback",
+      "Skipping rest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which metric can you track in recovery & sleep?",
+    "options": [
+      "Unrelated habits only",
+      "Volume, intensity or quality",
+      "Nothing at all",
+      "Only weather"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A realistic improvement window for recovery & sleep is…",
+    "options": [
+      "Minutes for everyone",
+      "4–8 weeks",
+      "1 day max",
+      "Instantly"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In recovery & sleep, which is correct about frequency?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to frequency",
+      "Rely on random changes to frequency",
+      "Never measure frequency"
+    ],
+    "correctAnswer": 1
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 2: Podstawy anatomii i biomechaniki",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Zrozumienie układu mięśniowo‑szkieletowego jest niezbędne dla bezpiecznego i skutecznego treningu. Kości, mięśnie, stawy oraz tkanki łączące, takie jak więzadła i ścięgna, współpracują, aby podtrzymywać ciało i umożliwiać ruch. Ponad 600 mięśni szkieletowych łączy się z kośćmi za pomocą ścięgien i działa na stawy, aby wytwarzać ruch i utrzymywać prawidłową postawę. W tym module poznasz główne grupy mięśni, ich funkcje, rodzaje tkanki mięśniowej i budowę stawów, podstawowe wzorce ruchowe oraz sposoby zapobiegania urazom.</p>"
+    },
+    {
+      "id": "system-overview",
+      "title": "Składniki układu mięśniowo‑szkieletowego i rodzaje mięśni",
+      "content": "<ul><li><strong>Kości i stawy.</strong> Kości nadają ciału kształt, chronią narządy i magazynują minerały (np. wapń). Stawy łączą kości. <em>Stawy maziowe</em> (w kończynach) zawierają chrząstkę i płyn stawowy i pozwalają na szeroki zakres ruchu; <em>stawy chrzęstne</em> (np. w kręgosłupie) zapewniają elastyczność; <em>stawy włókniste</em> (np. w czaszce) są nieruchome.</li><li><strong>Mięśnie szkieletowe.</strong> Mięśnie zależne od woli; przyczepiają się do kości ścięgnami i poruszają ciałem podczas skurczu. Często pracują w parach: gdy agonista się kurczy, antagonista się rozluźnia (np. przy zginaniu ręki kurczy się biceps, a rozluźnia triceps). Mięśnie szkieletowe wspierają również termoregulację i gospodarkę glukozą.</li><li><strong>Mięśnie gładkie.</strong> Występują w naczyniach krwionośnych i narządach; działają automatycznie, przesuwając pokarm oraz regulując ciśnienie krwi.</li><li><strong>Mięsień sercowy.</strong> Specjalny mięsień występujący tylko w sercu; kurczy się bez udziału woli i utrzymuje krążenie krwi.</li></ul>"
+    },
+    {
+      "id": "major-muscles",
+      "title": "Główne grupy mięśni",
+      "content": "<ol><li><strong>Klatka piersiowa (piersiowe).</strong> Odpowiada za ruchy pchające (pompki, wyciskanie).</li><li><strong>Plecy.</strong> Obejmują szerokie grzbietu (latissimus dorsi) oraz mięśnie górnej części pleców (równoległoboczne, czworoboczne); wykonują ruchy przyciągające, prostują i stabilizują kręgosłup oraz wspierają postawę.</li><li><strong>Ramiona (naramienne).</strong> Kontrolują odwodzenie, zginanie i rotację barku; kluczowe dla ruchów nad głową i stabilizacji stawu barkowego.</li><li><strong>Ręce.</strong> Bicepsy zginają łokieć, tricepsy go prostują; mięśnie przedramienia kontrolują ruchy nadgarstka i palców.</li><li><strong>Tułów (core).</strong> Prosty brzucha, skośne, poprzeczny brzucha i mięśnie dolnej części pleców stabilizują tułów, wspomagają oddychanie i chronią kręgosłup.</li><li><strong>Biodra i pośladki.</strong> Pośladkowy wielki, średni i mały prostują i rotują biodro oraz stabilizują miednicę; zginacze biodra (iliopsoas) unoszą udo.</li><li><strong>Nogi.</strong> Czworogłowy uda prostuje kolano; dwugłowy uda zgina kolano i prostuje biodro; łydki (gastrocnemius, soleus) zginają staw skokowy.</li></ol><p>Zrozumienie roli każdej grupy pomaga zaplanować zrównoważone treningi i utrzymać prawidłową postawę.</p>"
+    },
+    {
+      "id": "joints-terms",
+      "title": "Stawy i terminologia ruchu",
+      "content": "<ul><li><strong>Zgięcie i wyprost.</strong> Zgięcie zmniejsza kąt między kośćmi (łokieć, kolano); wyprost ten kąt zwiększa.</li><li><strong>Odwodzenie i przywodzenie.</strong> Odwodzenie odsuwa kończynę od osi ciała; przywodzenie zbliża ją do osi.</li><li><strong>Rotacja.</strong> Obrót kości wokół własnej osi: rotacja zewnętrzna na zewnątrz, wewnętrzna do środka.</li><li><strong>Pronacja i supinacja.</strong> Rotacja przedramienia lub stopy tak, aby dłoń/podeszwa była skierowana w dół (pronacja) lub w górę (supinacja).</li></ul><p>Większość ruchów angażuje kilka stawów jednocześnie, wspieranych przez skoordynowane skurcze mięśni.</p>"
+    },
+    {
+      "id": "muscle-actions",
+      "title": "Działanie mięśni i wzorce ruchowe",
+      "content": "<p>Mięśnie szkieletowe często pracują w parach agonistyczno‑antagonistycznych (np. przy uginaniu biceps jako agonista zgina łokieć, a triceps jako antagonista kontroluje ruch). W przysiadzie czworogłowy prostuje kolano, a mięśnie tylnej taśmy stabilizują ruch. Wzorce ruchowe: pchnięcia (poziome i pionowe), przyciągnięcia, zawias biodrowy, przysiady, wykroki, rotacja i stabilizacja tułowia. Trenowanie wszystkich wzorców rozwija zrównoważoną siłę i ogranicza ryzyko urazów.</p>"
+    },
+    {
+      "id": "injury-prevention",
+      "title": "Zapobieganie urazom i bezpieczny trening",
+      "content": "<ul><li><strong>Rozgrzewka i schładzanie.</strong> Zacznij od lekkiej aktywności aerobowej i mobilizacji; zakończ schłodzeniem, aby wesprzeć regenerację.</li><li><strong>Postępuj stopniowo.</strong> Stosuj progresję obciążenia (opór, powtórzenia, czas), unikaj gwałtownych skoków objętości.</li><li><strong>Poprawna technika.</strong> Utrzymuj dobrą postawę, kontroluj pełny zakres ruchu i unikaj gwałtownych, niekontrolowanych ruchów.</li><li><strong>Równowaga rozwoju mięśni.</strong> Trenuj a‑a pary (agonista/antagonista), np. czworogłowy i dwugłowy uda.</li><li><strong>Odpoczynek i regeneracja.</strong> Zapewnij odpowiednie przerwy i słuchaj ciała; utrzymujący się ból jest sygnałem do przerwania i konsultacji.</li><li><strong>Elastyczność i mobilność.</strong> Włączaj ćwiczenia rozciągające i mobilizacyjne dla zdrowia stawów.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Podsumowanie",
+      "content": "<p>Układ mięśniowo‑szkieletowy umożliwia ruch, podtrzymuje ciało i pozwala wykonywać codzienne czynności. Zrozumienie ról kości, stawów i tkanek mięśniowych, różnic między mięśniami szkieletowymi, gładkimi i sercowym oraz tego, jak główne grupy współpracują, pozwala trenować bezpiecznie i skutecznie. Poznając podstawową terminologię ruchu i stosując zasady rozsądnego treningu, możesz budować zrównoważoną siłę, zmniejszać ryzyko kontuzji i przygotować się do bardziej zaawansowanych ćwiczeń.</p>"
+    }
+  ]
+}

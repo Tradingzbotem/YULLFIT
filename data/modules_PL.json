@@ -1,0 +1,82 @@
+[
+  {
+    "id": "module1",
+    "title": "Wprowadzenie do zdrowego stylu życia",
+    "language": "PL",
+    "slug": "wprowadzenie",
+    "quizId": "quiz_module1_PL",
+    "order": 1
+  },
+  {
+    "id": "module2",
+    "title": "Układ mięśniowo‑szkieletowy i biomechanika",
+    "language": "PL",
+    "slug": "uklad-miesniowo-szkieletowy-biomechanika",
+    "quizId": "quiz_module2_PL",
+    "order": 2
+  },
+  {
+    "id": "module3",
+    "title": "Trening siłowy",
+    "language": "PL",
+    "slug": "trening-silowy",
+    "quizId": "quiz_module3_PL",
+    "order": 3
+  },
+  {
+    "id": "module4",
+    "title": "Trening funkcjonalny i mobilność",
+    "language": "PL",
+    "slug": "trening-funkcjonalny-mobilnosc",
+    "quizId": "quiz_module4_PL",
+    "order": 4
+  },
+  {
+    "id": "module5",
+    "title": "Trening cardio i metaboliczny",
+    "language": "PL",
+    "slug": "trening-cardio-metaboliczny",
+    "quizId": "quiz_module5_PL",
+    "order": 5
+  },
+  {
+    "id": "module6",
+    "title": "Podstawy dietetyki",
+    "language": "PL",
+    "slug": "podstawy-dietetyki",
+    "quizId": "quiz_module6_PL",
+    "order": 6
+  },
+  {
+    "id": "module7",
+    "title": "Planowanie posiłków i czytanie etykiet",
+    "language": "PL",
+    "slug": "planowanie-posilkow-etykiety",
+    "quizId": "quiz_module7_PL",
+    "order": 7
+  },
+  {
+    "id": "module8",
+    "title": "Regeneracja i sen",
+    "language": "PL",
+    "slug": "regeneracja-sen",
+    "quizId": "quiz_module8_PL",
+    "order": 8
+  },
+  {
+    "id": "module9",
+    "title": "Ocena i diagnostyka postępów",
+    "language": "PL",
+    "slug": "ocena-diagnostyka-postepow",
+    "quizId": "quiz_module9_PL",
+    "order": 9
+  },
+  {
+    "id": "module10",
+    "title": "Podsumowanie i plan osobisty",
+    "language": "PL",
+    "slug": "podsumowanie-plan-osobisty",
+    "quizId": "quiz_module10_PL",
+    "order": 10
+  }
+]

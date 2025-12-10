@@ -1,0 +1,302 @@
+[
+  {
+    "question": "The musculoskeletal system is made up of bones, muscles, joints, cartilage, ligaments and ________.",
+    "options": [
+      "nerves",
+      "organs",
+      "tendons",
+      "blood vessels"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Approximately how many skeletal muscles are in the human body?",
+    "options": [
+      "60",
+      "600",
+      "120",
+      "2000"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Skeletal muscle attaches to bone via ______.",
+    "options": [
+      "ligaments",
+      "tendons",
+      "cartilage",
+      "nerves"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which type of muscle is under voluntary control?",
+    "options": [
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Skeletal muscle",
+      "Endocrine muscle"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Smooth muscles are found in which of the following?",
+    "options": [
+      "Heart",
+      "Digestive tract and blood vessels",
+      "Biceps",
+      "Quadriceps"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The heart muscle is a type of:",
+    "options": [
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Cardiac muscle",
+      "Synovial muscle"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "When performing a biceps curl, the biceps act as the _______, while the triceps act as the _______.",
+    "options": [
+      "antagonist / agonist",
+      "agonist / antagonist",
+      "stabilizer / agonist",
+      "synergist / agonist"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement about muscle pairs is true?",
+    "options": [
+      "Muscles often work alone",
+      "Agonist and antagonist muscles contract simultaneously",
+      "When one muscle contracts, its antagonist relaxes",
+      "Antagonist muscles never activate"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which of these is NOT a major muscle group?",
+    "options": [
+      "Chest",
+      "Back",
+      "Neck",
+      "Legs"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "The main pushing muscles of the upper body are the:",
+    "options": [
+      "Biceps",
+      "Triceps",
+      "Pectorals",
+      "Hamstrings"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which muscle group is responsible for pulling movements and supporting posture?",
+    "options": [
+      "Pectorals",
+      "Latissimus dorsi and upper-back muscles",
+      "Biceps",
+      "Triceps"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Deltoid muscles are primarily located in the:",
+    "options": [
+      "Chest",
+      "Shoulders",
+      "Arms",
+      "Legs"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which muscle extends the elbow joint?",
+    "options": [
+      "Biceps brachii",
+      "Triceps brachii",
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The core includes all of the following except:",
+    "options": [
+      "Rectus abdominis",
+      "Obliques",
+      "Transverse abdominis",
+      "Gastrocnemius"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "The largest gluteal muscle that extends the hip is the:",
+    "options": [
+      "Gluteus minimus",
+      "Gluteus medius",
+      "Gluteus maximus",
+      "Iliopsoas"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "The quadriceps are located on the ______ of the thigh.",
+    "options": [
+      "Front",
+      "Back",
+      "Inner",
+      "Outer"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Hamstrings function to:",
+    "options": [
+      "Extend the knee",
+      "Flex the knee and extend the hip",
+      "Rotate the shoulder",
+      "Stabilize the ankle"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The calf muscles (gastrocnemius and soleus) primarily:",
+    "options": [
+      "Extend the knee",
+      "Flex the ankle",
+      "Flex the hip",
+      "Extend the elbow"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Synovial joints are typically found in:",
+    "options": [
+      "Skull",
+      "Spine and ribs",
+      "Arms and legs",
+      "Teeth"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What type of joint allows very little or no movement?",
+    "options": [
+      "Synovial",
+      "Cartilaginous",
+      "Fibrous",
+      "Elastic"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Flexion describes ______.",
+    "options": [
+      "Increasing the angle between two bones",
+      "Decreasing the angle between two bones",
+      "Moving a limb away from the mid‑line",
+      "Rotating a limb outward"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Abduction refers to:",
+    "options": [
+      "Movement toward the body’s mid‑line",
+      "Movement away from the body’s mid‑line",
+      "Rotation around its axis",
+      "None of the above"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Turning the palm from facing down to facing up is called:",
+    "options": [
+      "Pronation",
+      "Supination",
+      "Abduction",
+      "Adduction"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The movement pattern that involves bending at the hips while keeping a neutral spine is called a:",
+    "options": [
+      "Squat",
+      "Hip hinge",
+      "Lunge",
+      "Push‑up"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "To reduce injury risk, training load should be:",
+    "options": [
+      "Increased dramatically in short periods",
+      "Increased gradually over time",
+      "Kept constant forever",
+      "Irrelevant to injury risk"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to train both agonist and antagonist muscles?",
+    "options": [
+      "To increase muscle size only",
+      "To prevent muscular imbalances and improve joint stability",
+      "To avoid warming up",
+      "There is no reason"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which of the following is an example of a movement pattern group that should be trained?",
+    "options": [
+      "Only chest exercises",
+      "Pulls, pushes, squats, hinges, lunges, rotations and core stability",
+      "Only running",
+      "Only stretching"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A proper warm‑up should include:",
+    "options": [
+      "High‑intensity maximal effort sprints",
+      "Light aerobic activity and mobility exercises",
+      "Holding your breath and tensing muscles",
+      "Only static stretching for 30 minutes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which guideline helps maintain flexibility and joint health?",
+    "options": [
+      "Training the same muscle every day",
+      "Including regular stretching and mobility exercises",
+      "Eliminating rest days",
+      "Focusing only on heavy lifting"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "The iliopsoas group primarily:",
+    "options": [
+      "Extends the knee",
+      "Flexes the hip",
+      "Rotates the shoulder",
+      "Extends the elbow"
+    ],
+    "correctAnswer": 1
+  }
+]

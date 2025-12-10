@@ -1,0 +1,45 @@
+{
+  "title": "YullFit Level 1 – Module 5: Cardio and Metabolic Training",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Cardiovascular (aerobic) training improves the body’s ability to use oxygen and sustain activity for extended periods. It strengthens the heart and lungs, increases endurance and energy, and reduces the risk of chronic disease. Metabolic training, often called high‑intensity interval training (HIIT), alternates short bursts of intense effort with recovery to improve both aerobic and anaerobic conditioning. This module explains why cardio and metabolic exercise matter, how to perform them safely, and how to design a plan that fits your goals.</p>"
+    },
+    {
+      "id": "guidelines",
+      "title": "Guidelines for adults",
+      "content": "<ul><li><strong>150–300 minutes</strong> of moderate‑intensity aerobic activity per week, or</li><li><strong>75–150 minutes</strong> of vigorous‑intensity aerobic activity per week, or</li><li>An equivalent combination of moderate and vigorous activity, <em>spread across the week</em>.</li><li>Muscle‑strengthening activities for all major muscle groups on <strong>≥ 2 days/week</strong>.</li><li>Additional health benefits by exceeding <strong>300 minutes</strong> of moderate activity; any activity is better than none.</li></ul>"
+    },
+    {
+      "id": "intensity",
+      "title": "Understanding intensity",
+      "content": "<p><strong>Moderate intensity</strong> raises heart rate/breathing yet allows conversation (e.g., brisk walking, casual cycling, water aerobics, doubles tennis, dancing). <strong>Vigorous intensity</strong> causes rapid breathing and makes talking in full sentences difficult (e.g., running, fast cycling, lap swimming, singles tennis, uphill hiking). Rule of thumb: <strong>1 minute vigorous ≈ 2 minutes moderate</strong>.</p><ul><li><strong>Heart‑rate zones:</strong> Moderate ≈ 50–70% HRmax (≈ 220 − age); Vigorous ≈ 70–85%.</li><li><strong>RPE:</strong> On a 1–10 scale, Moderate ≈ 5–6, Vigorous ≈ 7–8.</li></ul>"
+    },
+    {
+      "id": "types",
+      "title": "Types of cardio training",
+      "content": "<ul><li><strong>Steady‑state cardio:</strong> Maintain a consistent moderate intensity for 30–60 minutes (e.g., brisk walk, cycling, swimming).</li><li><strong>Interval training:</strong> Alternate moderate and vigorous segments (e.g., 2 min fast run + 1 min walk).</li><li><strong>HIIT:</strong> 20–40 s near‑max effort followed by equal or longer recovery; improves aerobic and anaerobic fitness and can save time.</li><li><strong>Low‑impact options:</strong> Elliptical, rowing, water aerobics for joint‑friendly training.</li><li><strong>Cross‑training:</strong> Mix modalities (e.g., cycle one day; swim or hike another) to reduce monotony and overuse.</li></ul>"
+    },
+    {
+      "id": "hiit",
+      "title": "Metabolic (HIIT) training",
+      "content": "<p>HIIT alternates high‑intensity work (≥ 80% HRmax) with recovery (e.g., 30 s sprint + 1 min walk × 6–10). Benefits include increased VO₂max, improved insulin sensitivity and metabolic rate, and time efficiency. Beginners should use short work intervals with longer rest and emphasise form. People with cardiovascular conditions should consult a healthcare professional before HIIT.</p>"
+    },
+    {
+      "id": "plan",
+      "title": "Designing a cardio plan (FITT)",
+      "content": "<ul><li><strong>Frequency:</strong> Aim for 3–5 days/week; beginners may start with 2–3 and build up.</li><li><strong>Intensity:</strong> Use HR or RPE to stay in moderate/vigorous zones.</li><li><strong>Time:</strong> Accumulate <strong>150–300 min moderate</strong> or <strong>75–150 min vigorous</strong> weekly; for HIIT, total work time may be 10–20 minutes.</li><li><strong>Type:</strong> Choose enjoyable activities and vary them to target different muscle groups.</li></ul>"
+    },
+    {
+      "id": "safety",
+      "title": "Safety and preparation",
+      "content": "<ul><li>Warm up 5–10 minutes with light aerobic movement and dynamic stretches.</li><li>Start gradually and increase duration and intensity over weeks; if you’re not yet at 150 minutes/week, build up slowly.</li><li>Stay hydrated; avoid extreme heat/cold.</li><li>Use proper footwear/equipment to reduce injury risk.</li><li>Listen to your body: stop with chest pain, dizziness or unusual shortness of breath.</li><li>Cool down with slow movement and gentle stretching to aid recovery.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Cardio and metabolic training are core elements of a balanced fitness program. Guidelines recommend <strong>150–300 minutes moderate</strong> or <strong>75–150 minutes vigorous</strong> aerobic activity weekly plus muscle‑strengthening work. Moderate activities include brisk walking, cycling and dancing; vigorous activities include running or fast swimming. HIIT offers time‑efficient benefits but requires care. By following FITT and prioritising safety, you can improve heart health, endurance and metabolic function.</p>"
+    }
+  ]
+}

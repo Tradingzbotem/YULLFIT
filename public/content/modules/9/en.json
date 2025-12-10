@@ -1,0 +1,45 @@
+{
+  "title": "YullFit Level 1 – Module 9: Assessment & Diagnostics",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>To design an effective plan you need a clear starting point. Assessing your current health, body composition, strength, endurance and mobility helps you set realistic goals and monitor progress. This module offers simple self‑assessments you can do at home, guidelines for key measurements and tips for tracking improvements.</p>"
+    },
+    {
+      "id": "body-comp",
+      "title": "Body composition and biometrics",
+      "content": "<h4>Weight and BMI</h4><p>Weight is easy to track but does not tell the whole story. Body Mass Index (BMI) = weight (kg) / height (m)<sup>2</sup>. Categories: underweight &lt;18.5, normal 18.5–24.9, overweight 25.0–29.9, obesity ≥30. BMI is a rough indicator because it cannot distinguish fat from muscle, but it can flag potential risk.</p><h4>Waist circumference</h4><p>Excess fat around the abdomen raises risk of heart disease and type 2 diabetes. Risk is higher when waist &gt;94 cm for men and &gt;80 cm for women. Other guidance warns at ≥102 cm (40 in) for men and ≥89 cm (35 in) for women. Measure just above the hip bones; exhale normally; wrap the tape snug, not tight.</p><h4>Resting heart rate (RHR)</h4><p>Place two fingers on the side of the neck or at the wrist; count for 15 s and ×4 to get beats per minute. Typical adult RHR is ~60–100 bpm; lower values often indicate better aerobic fitness.</p>"
+    },
+    {
+      "id": "strength-endurance",
+      "title": "Strength and endurance tests",
+      "content": "<ul><li><strong>Push‑up test:</strong> Maintain a straight line from head to heels; full range. Do as many as possible without losing form. As a rough yardstick, ~20 reps for women (age ~25) and ~28 for men indicate good strength; targets decline slightly with age.</li><li><strong>Body‑weight squat test:</strong> Feet shoulder‑width; hips back and down to thigh‑parallel; stand up. Count controlled squats in 1 minute. Aim &gt;30 for good lower‑body endurance (use partial range if knees are sensitive).</li><li><strong>Plank test:</strong> Forearms and toes; straight line head‑to‑heels; breathe normally. Aim for 60 s as a baseline, building toward 120 s.</li></ul>"
+    },
+    {
+      "id": "cardio-tests",
+      "title": "Cardiovascular fitness tests",
+      "content": "<ul><li><strong>1.5‑mile (2.4‑km) run/walk:</strong> Time the distance. Shorter times = better fitness. As examples, ~13.5 min for a 35‑year‑old woman and ~11.5 min for a man are good benchmarks. If running is not possible, do a 10‑minute brisk walk and measure immediate post‑exercise HR — lower is better.</li><li><strong>3‑minute step test:</strong> Step on a 30‑cm platform at ~24 steps/min for 3 minutes, then sit and take pulse for 30 s; ×2 = bpm. Lower recovery HR generally indicates better endurance.</li></ul>"
+    },
+    {
+      "id": "flexibility",
+      "title": "Flexibility and mobility",
+      "content": "<ul><li><strong>Sit‑and‑reach:</strong> Legs extended, knees straight, reach toward toes. Record cm past the toes (or distance short of the toes). Assesses hamstring and lower‑back flexibility.</li><li><strong>Shoulder reach:</strong> One hand behind head down the back; the other up from the waist. Record gap/overlap between fingertips.</li><li><strong>Overhead squat assessment:</strong> Hold a light dowel overhead and squat; note heels lifting or knees caving. Reveals ankle/hip/shoulder restrictions.</li></ul>"
+    },
+    {
+      "id": "tracking",
+      "title": "Tracking and self‑assessment",
+      "content": "<ol><li><strong>Record your baseline.</strong> Write down weight, BMI, waist, RHR and results from push‑up, squat, plank, run/walk and flexibility tests; take progress photos.</li><li><strong>Retest regularly.</strong> Repeat assessments every 4 weeks and look for improvements in reps, times and mobility.</li><li><strong>Use technology wisely.</strong> Apps/spreadsheets can store numbers and graphs; wearables can track steps, HR and sleep.</li><li><strong>Listen to your body.</strong> Tests are tools, not judgments. If you feel pain or dizziness, stop and consult a professional.</li></ol>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑day assessment & diagnostics plan",
+      "content": "<h4>Week 1</h4><p>Measure weight, height, BMI and waist; record RHR; complete push‑up, squat and plank tests; time your 1.5‑mile/2.4‑km run/walk; take posture photos (front and side).</p><h4>Week 2</h4><p>Add flexibility (sit‑and‑reach, shoulder reach) and the step test; begin logging daily steps or activity minutes; adjust training based on strengths/weaknesses (e.g., add core if plank is low).</p><h4>Week 3</h4><p>Recheck RHR and compare to week 1; practice overhead squats to identify mobility restrictions; add foam rolling or targeted stretching.</p><h4>Week 4</h4><p>Retest all measurements (weight, waist, BMI, HR, strength, flexibility, run/walk time); compare with week 1; celebrate wins and set next‑month goals.</p>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Assessments provide a snapshot of fitness and a way to track progress. Simple measures like BMI and waist circumference highlight risk when waists exceed ~94 cm (men) or ~80 cm (women), with higher‑risk thresholds at ~102 cm and ~89 cm, respectively. Self‑tests such as push‑ups, planks and run/walks monitor strength and endurance, while flexibility screens reveal mobility limits. Track metrics every 4 weeks, listen to your body and adjust your plan to reach your goals.</p>"
+    }
+  ]
+}

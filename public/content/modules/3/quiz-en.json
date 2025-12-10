@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What is the main idea of progressive overload?",
+    "options": [
+      "Do the same workout each week",
+      "Gradually increase training demand over time",
+      "Change exercises randomly",
+      "Always train to failure"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Suggested weekly increase for load/volume is…",
+    "options": [
+      "10–15%",
+      "8–12%",
+      "2–5%",
+      "0.5–1%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which change is NOT an example of progressive overload?",
+    "options": [
+      "Shorter rest between sets",
+      "Adding reps or sets",
+      "Worse exercise form",
+      "Slightly more weight"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Exhale during which phase?",
+    "options": [
+      "Lowering (eccentric)",
+      "Exertion/lifting (concentric)",
+      "Holding is best",
+      "Breathing pattern does not matter"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimum rest between sessions for the same muscle group?",
+    "options": [
+      "12 h",
+      "24 h",
+      "36 h",
+      "~48 h"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Which exercise is a compound movement?",
+    "options": [
+      "Biceps curl",
+      "Leg extension",
+      "Bench press",
+      "Calf raise"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Primary muscles in a deadlift include…",
+    "options": [
+      "Quadriceps and calves",
+      "Gluteus maximus and hamstrings",
+      "Deltoids and triceps",
+      "Biceps and forearms"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Training opposing muscle groups helps…",
+    "options": [
+      "Only hypertrophy",
+      "Only endurance",
+      "Balanced strength and joint stability",
+      "Faster DOMS"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "DOMS after a new/intense workout should…",
+    "options": [
+      "Worsen for weeks",
+      "Disappear in a few days",
+      "Last a month",
+      "Be avoided by never progressing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A good first step for beginners is to…",
+    "options": [
+      "Max out weekly",
+      "Start light and master form",
+      "Skip warm‑ups",
+      "Hold breath to lift more"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the main idea of progressive overload?",
+    "options": [
+      "Do the same workout each week",
+      "Gradually increase training demand over time",
+      "Change exercises randomly",
+      "Always train to failure"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Suggested weekly increase for load/volume is…",
+    "options": [
+      "10–15%",
+      "8–12%",
+      "2–5%",
+      "0.5–1%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which change is NOT an example of progressive overload?",
+    "options": [
+      "Shorter rest between sets",
+      "Adding reps or sets",
+      "Worse exercise form",
+      "Slightly more weight"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Exhale during which phase?",
+    "options": [
+      "Lowering (eccentric)",
+      "Exertion/lifting (concentric)",
+      "Holding is best",
+      "Breathing pattern does not matter"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimum rest between sessions for the same muscle group?",
+    "options": [
+      "12 h",
+      "24 h",
+      "36 h",
+      "~48 h"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Which exercise is a compound movement?",
+    "options": [
+      "Biceps curl",
+      "Leg extension",
+      "Bench press",
+      "Calf raise"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Primary muscles in a deadlift include…",
+    "options": [
+      "Quadriceps and calves",
+      "Gluteus maximus and hamstrings",
+      "Deltoids and triceps",
+      "Biceps and forearms"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Training opposing muscle groups helps…",
+    "options": [
+      "Only hypertrophy",
+      "Only endurance",
+      "Balanced strength and joint stability",
+      "Faster DOMS"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "DOMS after a new/intense workout should…",
+    "options": [
+      "Worsen for weeks",
+      "Disappear in a few days",
+      "Last a month",
+      "Be avoided by never progressing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A good first step for beginners is to…",
+    "options": [
+      "Max out weekly",
+      "Start light and master form",
+      "Skip warm‑ups",
+      "Hold breath to lift more"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is the main idea of progressive overload?",
+    "options": [
+      "Do the same workout each week",
+      "Gradually increase training demand over time",
+      "Change exercises randomly",
+      "Always train to failure"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Suggested weekly increase for load/volume is…",
+    "options": [
+      "10–15%",
+      "8–12%",
+      "2–5%",
+      "0.5–1%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which change is NOT an example of progressive overload?",
+    "options": [
+      "Shorter rest between sets",
+      "Adding reps or sets",
+      "Worse exercise form",
+      "Slightly more weight"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Exhale during which phase?",
+    "options": [
+      "Lowering (eccentric)",
+      "Exertion/lifting (concentric)",
+      "Holding is best",
+      "Breathing pattern does not matter"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimum rest between sessions for the same muscle group?",
+    "options": [
+      "12 h",
+      "24 h",
+      "36 h",
+      "~48 h"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Which exercise is a compound movement?",
+    "options": [
+      "Biceps curl",
+      "Leg extension",
+      "Bench press",
+      "Calf raise"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Primary muscles in a deadlift include…",
+    "options": [
+      "Quadriceps and calves",
+      "Gluteus maximus and hamstrings",
+      "Deltoids and triceps",
+      "Biceps and forearms"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Training opposing muscle groups helps…",
+    "options": [
+      "Only hypertrophy",
+      "Only endurance",
+      "Balanced strength and joint stability",
+      "Faster DOMS"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "DOMS after a new/intense workout should…",
+    "options": [
+      "Worsen for weeks",
+      "Disappear in a few days",
+      "Last a month",
+      "Be avoided by never progressing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A good first step for beginners is to…",
+    "options": [
+      "Max out weekly",
+      "Start light and master form",
+      "Skip warm‑ups",
+      "Hold breath to lift more"
+    ],
+    "correctAnswer": 1
+  }
+]

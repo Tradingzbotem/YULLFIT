@@ -1,0 +1,142 @@
+[
+  {
+    "question": "Jaka jest główna korzyść z treningu siłowego?",
+    "options": [
+      "Buduje mięśnie i wzmacnia kości",
+      "Zmniejsza potrzebę aktywności aerobowej",
+      "Spala tylko tłuszcz bez wpływu na mięśnie",
+      "Powinien zastąpić wszystkie inne formy treningu"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych nie jest sposobem na progresywne przeciążenie?",
+    "options": [
+      "Dodaj niewielką masę",
+      "Dodaj dodatkowe powtórzenia",
+      "Skróć przerwy",
+      "Pomiń rozgrzewkę"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "question": "Na czym powinno polegać główne skupienie podczas nauki nowego ćwiczenia?",
+    "options": [
+      "Dźwiganiu jak największego ciężaru",
+      "Wykonywaniu maksymalnej liczby powtórzeń szybko",
+      "Doskonaleniu techniki i formy",
+      "Unikaniu oddychania podczas wysiłku"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile powtórzeń powinieneś móc wykonać przy wyborze początkowego obciążenia?",
+    "options": [
+      "3–5",
+      "12–15",
+      "25–30",
+      "50"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak należy oddychać podczas ćwiczeń siłowych?",
+    "options": [
+      "Wstrzymaj oddech do końca serii",
+      "Wydychaj przy wysiłku i wdychaj przy opuszczaniu",
+      "Wdychaj przy wysiłku i wydychaj przy opuszczaniu",
+      "Oddychanie nie ma znaczenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jak długo należy odpoczywać między treningami tej samej grupy mięśniowej?",
+    "options": [
+      "co najmniej 24 godziny",
+      "co najmniej 48 godzin",
+      "odpoczynek nie jest potrzebny",
+      "jeden tydzień"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaki jest cel rozgrzewki przed treningiem siłowym?",
+    "options": [
+      "Spalić dodatkowe kalorie",
+      "Zwiększyć przepływ krwi i przygotować stawy",
+      "Zmęczyć się",
+      "Nie jest potrzebna"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dlaczego ważne jest trenowanie przeciwstawnych grup mięśniowych?",
+    "options": [
+      "Aby zmniejszyć elastyczność",
+      "Aby poprawić równowagę i stabilizację stawów",
+      "Ponieważ są łatwiejsze",
+      "Aby unikać ćwiczeń cardio"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Kiedy należy zwiększyć zakres ruchu w ćwiczeniu?",
+    "options": [
+      "Kiedy jest to niebezpieczne",
+      "Dopiero po opanowaniu prawidłowej techniki w mniejszym zakresie",
+      "Na samym początku",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co jest elementem dobrej regeneracji?",
+    "options": [
+      "Trenowanie tej samej grupy mięśni codziennie",
+      "Picie dużej ilości wody i odpowiednia ilość snu",
+      "Spożywanie tylko słodkich przekąsek",
+      "Unikanie każdego treningu aerobowego"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Która grupa mięśni jest głównie trenowana przy wyciskaniu nad głową?",
+    "options": [
+      "Mięśnie czworogłowe uda",
+      "Tricepsy i barki",
+      "Dwugłowe uda",
+      "Klatka piersiowa"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Do czego pomaga poprawne schładzanie?",
+    "options": [
+      "Zwiększenie intensywności",
+      "Zapobiega gromadzeniu się krwi i wspiera regenerację",
+      "Spalanie dodatkowych kalorii",
+      "Żaden z powyższych"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które z poniższych NIE jest ćwiczeniem złożonym?",
+    "options": [
+      "Maszyna do wyprostu nóg",
+      "Przysiad",
+      "Martwy ciąg",
+      "Wiosłowanie w opadzie"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Który czynnik pomaga utrzymać prawidłową postawę i stabilność rdzenia podczas treningu siłowego?",
+    "options": [
+      "Napinanie mięśni głębokich",
+      "Wstrzymywanie oddechu",
+      "Nadmierne wygięcie lędźwi",
+      "Utrzymywanie rozluźnionych mięśni"
+    ],
+    "correctAnswer": 0
+  }
+]

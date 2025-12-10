@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Zalecany udział węglowodanów w energii to…",
+    "options": [
+      "25–40%",
+      "45–65%",
+      "10–20%",
+      "65–80%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Białko powinno stanowić około… energii",
+    "options": [
+      "5–10%",
+      "10–35%",
+      "35–50%",
+      "50–65%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimalna podaż białka dla osób mało aktywnych to…",
+    "options": [
+      "0,4 g/kg",
+      "0,8 g/kg",
+      "1,6 g/kg",
+      "2,2 g/kg"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Całkowity tłuszcz powinien wynosić…",
+    "options": [
+      "5–10%",
+      "10–20%",
+      "20–35%",
+      "40–55%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "WHO: tłuszcze nasycone poniżej… a trans poniżej…",
+    "options": [
+      "20% i 5%",
+      "15% i 2%",
+      "10% i 1%",
+      "5% i 0,5%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile warzyw i owoców dziennie?",
+    "options": [
+      "≈200 g (2 porcje)",
+      "≈300 g (3 porcje)",
+      "≈400 g (5 porcji)",
+      "≈600 g (7 porcji)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny dostarczać mniej niż… energii (docelowo …)",
+    "options": [
+      "<20% (doc. <15%)",
+      "<15% (doc. <10%)",
+      "<10% (doc. <5%)",
+      "<5% (doc. <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowy podział talerza to…",
+    "options": [
+      "1/2 warzywa i owoce, 1/4 białko, 1/4 pełne ziarna",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko białko",
+      "Tylko węglowodany"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady węglowodanów złożonych:",
+    "options": [
+      "Cukier i napoje",
+      "Brązowy ryż, owsianka, soczewica",
+      "Słodycze i ciastka",
+      "Sok owocowy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sól dziennie powinna być mniejsza niż…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~1 łyżeczka)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Zalecany udział węglowodanów w energii to…",
+    "options": [
+      "25–40%",
+      "45–65%",
+      "10–20%",
+      "65–80%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Białko powinno stanowić około… energii",
+    "options": [
+      "5–10%",
+      "10–35%",
+      "35–50%",
+      "50–65%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimalna podaż białka dla osób mało aktywnych to…",
+    "options": [
+      "0,4 g/kg",
+      "0,8 g/kg",
+      "1,6 g/kg",
+      "2,2 g/kg"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Całkowity tłuszcz powinien wynosić…",
+    "options": [
+      "5–10%",
+      "10–20%",
+      "20–35%",
+      "40–55%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "WHO: tłuszcze nasycone poniżej… a trans poniżej…",
+    "options": [
+      "20% i 5%",
+      "15% i 2%",
+      "10% i 1%",
+      "5% i 0,5%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile warzyw i owoców dziennie?",
+    "options": [
+      "≈200 g (2 porcje)",
+      "≈300 g (3 porcje)",
+      "≈400 g (5 porcji)",
+      "≈600 g (7 porcji)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny dostarczać mniej niż… energii (docelowo …)",
+    "options": [
+      "<20% (doc. <15%)",
+      "<15% (doc. <10%)",
+      "<10% (doc. <5%)",
+      "<5% (doc. <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowy podział talerza to…",
+    "options": [
+      "1/2 warzywa i owoce, 1/4 białko, 1/4 pełne ziarna",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko białko",
+      "Tylko węglowodany"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady węglowodanów złożonych:",
+    "options": [
+      "Cukier i napoje",
+      "Brązowy ryż, owsianka, soczewica",
+      "Słodycze i ciastka",
+      "Sok owocowy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sól dziennie powinna być mniejsza niż…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~1 łyżeczka)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Zalecany udział węglowodanów w energii to…",
+    "options": [
+      "25–40%",
+      "45–65%",
+      "10–20%",
+      "65–80%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Białko powinno stanowić około… energii",
+    "options": [
+      "5–10%",
+      "10–35%",
+      "35–50%",
+      "50–65%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Minimalna podaż białka dla osób mało aktywnych to…",
+    "options": [
+      "0,4 g/kg",
+      "0,8 g/kg",
+      "1,6 g/kg",
+      "2,2 g/kg"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Całkowity tłuszcz powinien wynosić…",
+    "options": [
+      "5–10%",
+      "10–20%",
+      "20–35%",
+      "40–55%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "WHO: tłuszcze nasycone poniżej… a trans poniżej…",
+    "options": [
+      "20% i 5%",
+      "15% i 2%",
+      "10% i 1%",
+      "5% i 0,5%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Ile warzyw i owoców dziennie?",
+    "options": [
+      "≈200 g (2 porcje)",
+      "≈300 g (3 porcje)",
+      "≈400 g (5 porcji)",
+      "≈600 g (7 porcji)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Wolne cukry powinny dostarczać mniej niż… energii (docelowo …)",
+    "options": [
+      "<20% (doc. <15%)",
+      "<15% (doc. <10%)",
+      "<10% (doc. <5%)",
+      "<5% (doc. <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Prawidłowy podział talerza to…",
+    "options": [
+      "1/2 warzywa i owoce, 1/4 białko, 1/4 pełne ziarna",
+      "1/2 białko, 1/4 warzywa, 1/4 zboża",
+      "Tylko białko",
+      "Tylko węglowodany"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Przykłady węglowodanów złożonych:",
+    "options": [
+      "Cukier i napoje",
+      "Brązowy ryż, owsianka, soczewica",
+      "Słodycze i ciastka",
+      "Sok owocowy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Sól dziennie powinna być mniejsza niż…",
+    "options": [
+      "10 g",
+      "7 g",
+      "5 g (~1 łyżeczka)",
+      "2 g"
+    ],
+    "correctAnswer": 2
+  }
+]

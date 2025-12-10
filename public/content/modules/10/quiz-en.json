@@ -1,0 +1,402 @@
+[
+  {
+    "question": "Weekly aerobic guideline (moderate or vigorous) is…",
+    "options": [
+      "60–90 or 30–45 min",
+      "100–140 or 50–70 min",
+      "150–300 or 75–150 min",
+      "300–450 or 150–300 min"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Recommended progressive overload for strength is…",
+    "options": [
+      "0.5–1% weekly",
+      "2–5% weekly",
+      "10–15% weekly",
+      "20–30% weekly"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Healthy Eating Plate split is…",
+    "options": [
+      "1/2 veg & fruit, 1/4 whole grains, 1/4 healthy protein",
+      "1/2 protein, 1/4 veg, 1/4 grains",
+      "All grains",
+      "All protein"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Free sugars should be… of energy (ideally …)",
+    "options": [
+      "<20% (ideally <15%)",
+      "<15% (ideally <10%)",
+      "<10% (ideally <5%)",
+      "<5% (ideally <2%)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Total fat should be under… with saturated fat under… and trans fat under…",
+    "options": [
+      "40%; 20%; 5%",
+      "30%; 10%; 1%",
+      "20%; 5%; 1%",
+      "15%; 5%; 0.5%"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Most adults need at least… hours of sleep nightly",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "SMART stands for…",
+    "options": [
+      "Simple, Modern, Active, Repeated, Timed",
+      "Specific, Measurable, Achievable, Relevant, Time‑bound",
+      "Strong, Measured, Athletic, Realistic, Tested",
+      "Short, Minimal, Accurate, Regular, Timed"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "How often should you retest core metrics?",
+    "options": [
+      "Weekly",
+      "Every 2 weeks",
+      "Every 4 weeks",
+      "Every 6 months"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "If waist circumference remains above ~94 cm (men) / ~80 cm (women), prioritise…",
+    "options": [
+      "Only strength",
+      "Nutrition and aerobic exercise",
+      "Only stretching",
+      "Only HIIT"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A balanced weekly schedule should include…",
+    "options": [
+      "Strength, cardio (both intensities), mobility, rest and meal prep",
+      "Strength only",
+      "Cardio only",
+      "Stretching only"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "How many minutes of moderate‑intensity aerobic activity per week are recommended for adults?",
+    "options": [
+      "60 minutes",
+      "150 minutes",
+      "30 minutes",
+      "300 minutes"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What proportion of your plate should be filled with vegetables and fruits according to the Healthy Eating Plate?",
+    "options": [
+      "One quarter",
+      "One half",
+      "Two thirds",
+      "Three quarters"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Most adults need at least how many hours of sleep each night?",
+    "options": [
+      "5 hours",
+      "6 hours",
+      "7 hours or more",
+      "10 hours"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which of the following is within the recommended limit for free sugars as a percentage of total energy intake?",
+    "options": [
+      "5–10%",
+      "15–20%",
+      "25–30%",
+      "Over 30%"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Health guidelines advise keeping total fat intake below what percentage of total energy?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which test assesses upper‑body strength and endurance?",
+    "options": [
+      "Step test",
+      "Sit‑and‑reach test",
+      "Push‑up test",
+      "Run/walk test"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which statement about rest and recovery is true?",
+    "options": [
+      "Adults can thrive on 4 hours of sleep per night",
+      "Rest days help the body adapt and prevent injury",
+      "Only cardio training requires rest",
+      "You should avoid any movement on rest days"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is one benefit of meal prepping?",
+    "options": [
+      "It encourages reliance on fast food",
+      "It simplifies eating well by having healthy options ready",
+      "It removes the need to read nutrition labels",
+      "It guarantees weight loss with no effort"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to retest fitness metrics every four weeks?",
+    "options": [
+      "To copy other people's progress",
+      "To determine whether to quit training",
+      "To track improvements and adjust the plan",
+      "Retesting is unnecessary"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which guideline helps prevent overtraining?",
+    "options": [
+      "Training the same muscle group every day",
+      "Ignoring tiredness and pushing harder",
+      "Scheduling rest days and listening to your body",
+      "Drastically increasing training intensity every session"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Choosing foods with less than ____% Daily Value of saturated fat and sodium per serving helps support a healthy diet.",
+    "options": [
+      "5%",
+      "15%",
+      "50%",
+      "75%"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "An example of an active recovery activity is:",
+    "options": [
+      "High‑intensity interval training",
+      "Watching TV on the couch",
+      "Light walking or gentle yoga",
+      "Skipping sleep"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the purpose of taking progress photos?",
+    "options": [
+      "To promote unrealistic body standards",
+      "To visually document changes in posture and body composition",
+      "To judge others",
+      "To replace all other measurements"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement is true about hydration?",
+    "options": [
+      "Drinking water is only necessary on workout days",
+      "Staying hydrated is important for overall health and performance",
+      "You should avoid water during meals",
+      "Hydration has nothing to do with fitness"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What does the term “active recovery” mean?",
+    "options": [
+      "Complete rest with no movement",
+      "Low‑intensity movement that aids recovery",
+      "Binge eating after workouts",
+      "Doing extra training sessions"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which test measures hamstring and lower‑back flexibility?",
+    "options": [
+      "Push‑up test",
+      "Step test",
+      "Sit‑and‑reach test",
+      "Plank test"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "What is the primary benefit of setting SMART goals?",
+    "options": [
+      "They make goals sound fancy",
+      "They provide clarity and structure",
+      "They guarantee immediate success",
+      "They are complicated and hard to remember"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Why is it important to read nutrition labels?",
+    "options": [
+      "Labels are designed to confuse consumers",
+      "To compare nutrients and choose healthier options",
+      "To save time shopping",
+      "There is no benefit to reading labels"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a sign that you may need to adjust your training plan?",
+    "options": [
+      "Progress photos show improvement",
+      "BMI is within the normal range",
+      "Waist circumference remains above risk thresholds after several weeks",
+      "You enjoy your workouts consistently"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which component is NOT part of a balanced weekly schedule?",
+    "options": [
+      "Strength training",
+      "Cardio and mobility work",
+      "Complete avoidance of rest days",
+      "Rest and recovery"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "Which statement best describes the relationship between stress management and recovery?",
+    "options": [
+      "They are unrelated concepts",
+      "Managing stress through techniques like meditation can improve recovery",
+      "Recovery only refers to muscle repair",
+      "Stress management replaces the need for exercise"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What should you do after completing the YullFit Level 1 programme?",
+    "options": [
+      "Stop exercising altogether",
+      "Use the knowledge to create a personalised plan and continue your journey",
+      "Repeat only Module 1 indefinitely",
+      "Ignore the guidelines and start a new random programme"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which statement about summary & personal plan is correct?",
+    "options": [
+      "It avoids planning entirely",
+      "It uses evidence‑based guidelines",
+      "It relies only on guesswork",
+      "It ignores safety"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What is a good starting frequency for summary & personal plan?",
+    "options": [
+      "Once per month",
+      "2 times per week",
+      "Every hour",
+      "Never"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "What helps long‑term progress in summary & personal plan?",
+    "options": [
+      "Random changes daily",
+      "Progressive, trackable adjustments",
+      "No feedback",
+      "Skipping rest"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Which metric can you track in summary & personal plan?",
+    "options": [
+      "Unrelated habits only",
+      "Volume, intensity or quality",
+      "Nothing at all",
+      "Only weather"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "A realistic improvement window for summary & personal plan is…",
+    "options": [
+      "Minutes for everyone",
+      "4–8 weeks",
+      "1 day max",
+      "Instantly"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In summary & personal plan, which is correct about frequency?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to frequency",
+      "Rely on random changes to frequency",
+      "Never measure frequency"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In summary & personal plan, which is correct about intensity?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to intensity",
+      "Rely on random changes to intensity",
+      "Never measure intensity"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "In summary & personal plan, which is correct about volume?",
+    "options": [
+      "It should be ignored entirely",
+      "Use evidence‑based, progressive approach to volume",
+      "Rely on random changes to volume",
+      "Never measure volume"
+    ],
+    "correctAnswer": 1
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "title": "YullFit Poziom 1 – Moduł 10: Podsumowanie i osobisty plan działania",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Wprowadzenie",
+      "content": "<p>Gratulacje z ukończenia YullFit Poziom 1! Poznałeś(aś) podstawy zdrowego stylu życia, anatomii i ruchu, treningu siłowego i funkcjonalnego, cardio i treningu metabolicznego, żywienia i planowania posiłków, regeneracji oraz samooceny. Ten moduł spina wszystko klamrą i prowadzi do stworzenia osobistego planu, który pomoże utrzymać postępy i dalej się rozwijać.</p>"
+    },
+    {
+      "id": "principles",
+      "title": "Podsumowanie kluczowych zasad",
+      "content": "<ul><li><strong>Ruszaj się regularnie i z celem.</strong> Dorośli: <strong>150–300 min</strong> umiarkowanej lub <strong>75–150 min</strong> intensywnej aktywności tygodniowo + trening siłowy ≥2 dni. Stosuj progresywne przeciążenie (ok. <strong>2–5%</strong> tygodniowo), ruchy funkcjonalne i cardio o zróżnicowanej intensywności.</li><li><strong>Jedz dla zdrowia i energii.</strong> <em>Zdrowy Talerz</em>: połowa warzywa/owoce, 1/4 pełne ziarna, 1/4 zdrowe białko; oleje roślinne z umiarem. Ogranicz wolne cukry do <strong>&lt;10%</strong> energii (docelowo <strong>&lt;5%</strong>), tłuszcz ogółem <strong>&lt;30%</strong>, nasycone <strong>&lt;10%</strong>, trans <strong>&lt;1%</strong>. Nawadniaj się i planuj posiłki.</li><li><strong>Odpoczywaj i regeneruj.</strong> Większość dorosłych potrzebuje <strong>7+ godzin</strong> snu każdej nocy. Planuj dni wolne, stosuj aktywną regenerację i techniki redukcji stresu; słuchaj ciała.</li><li><strong>Oceniaj i adaptuj.</strong> Co 4 tygodnie śledź masę/BMI/talię, siłę, wydolność, mobilność i elastyczność. Wykorzystuj zdjęcia, dziennik lub aplikacje i koryguj plan.</li></ul>"
+    },
+    {
+      "id": "personal-plan",
+      "title": "Budowanie osobistego planu",
+      "content": "<ol><li><strong>Ustal cele SMART.</strong> Konkretnie, Mierzalnie, Osiągalnie, Istotnie, w Czasie (np. „Szybki marsz 30 min 5×/tydz.” zamiast „więcej ćwiczyć”).</li><li><strong>Ułóż tygodniowy harmonogram.</strong> Siła (≥2 sesje obejmujące główne grupy), cardio (umiarkowane i intensywne), mobilność/elastyczność i odpoczynek. Uwzględnij meal‑prep, rozciąganie/rolowanie i praktyki antystresowe.</li><li><strong>Zasady żywieniowe.</strong> Stosuj Zdrowy Talerz przy każdym posiłku. Lista zakupów wokół pełnowartościowych produktów; różnorodność kolorów i smaków; mniej ultraprzetworzonych produktów. Kontroluj porcje i wybieraj etykiety z <strong>&lt;10% DV</strong> tłuszczów nasyconych i sodu na porcję.</li><li><strong>Zaplanuj regenerację.</strong> 1–2 dni odpoczynku/tydz., aktywna regeneracja (spacer, lekka jazda, joga), stała higiena snu, nawodnienie i redukcja stresu (oddech/dziennik).</li><li><strong>Monitoruj i dostosuj.</strong> Miesięczne retesty. Jeśli talia &gt;94 cm (M) / &gt;80 cm (K), akcent na żywienie i aeroby. Gdy pompki/bieg stoją w miejscu — dopasuj siłę lub cardio. Postęp wymaga bodźca i regeneracji.</li></ol>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑dniowy osobisty plan działania",
+      "content": "<table><thead><tr><th>Tydzień</th><th>Skupienie</th><th>Sugerowane działania</th></tr></thead><tbody><tr><td>1</td><td>Ustalanie celów i baza</td><td>Spisz cele SMART dot. kondycji, żywienia i dobrostanu. Zanotuj bazę (masa, BMI, talia, pompki, deska, 2,4 km lub marsz 10‑min, testy elastyczności). Zaplanuj tygodniowy harmonogram: treningi, meal‑prep i sen.</td></tr><tr><td>2</td><td>Budowa rutyn</td><td>Realizuj harmonogram. Stosuj Zdrowy Talerz przy każdym posiłku, gotuj na zapas, pij wodę. Stałe pory snu. Notuj energię i nastrój.</td></tr><tr><td>3</td><td>Refleksja i korekta</td><td>Oceń realizację. Dostosuj intensywność (dodaj ciężar/powtórzenia). Nowe zdrowe przepisy i relaks. Sprawdź RHR; opisz wpływ regeneracji na stres i sen.</td></tr><tr><td>4</td><td>Ponowna ocena i plan na dalej</td><td>Ponów pomiary i porównaj z tyg. 1. Zauważ zmiany w talii, sile, wydolności i mobilności. Zaktualizuj cele na kolejny miesiąc. Nagródź konsekwencję (bez jedzenia).</td></tr></tbody></table>"
+    },
+    {
+      "id": "summary",
+      "title": "Zakończenie",
+      "content": "<p>Masz fundament pod całe życie w zdrowiu. Ruszaj się regularnie, jedz odżywczo, stawiaj na odpoczynek i monitoruj postępy. Jasne cele, zbalansowany harmonogram i drobne korekty oparte na regularnej samoocenie pozwolą stale poprawiać formę i samopoczucie. Świętuj kamienie milowe i bądź ciekaw(a) — zawsze jest czego się uczyć.</p>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "YullFit Level 1 – Module 7: Meal Planning and Label Reading",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "<p>Planning meals ahead and understanding nutrition labels makes it easier to follow a balanced diet and support your training. In this module you will learn how to build meals using the Healthy Eating Plate and how to read labels so you can manage portions, calories and key nutrients.</p>"
+    },
+    {
+      "id": "plate-portion",
+      "title": "Balanced plate & portion control",
+      "content": "<p>The Healthy Eating Plate from Harvard T.H. Chan School of Public Health is a simple visual guide that emphasises diet quality and relative proportions.</p><ul><li><strong>Half the plate — vegetables and fruit.</strong> Make about 1/2 of your plate vegetables and fruit. Aim for variety of colours and types. Potatoes do not count because they have a high impact on blood sugar.</li><li><strong>Quarter plate — whole grains.</strong> Fill ~1/4 of the plate with whole grains (whole‑wheat bread, barley, quinoa, oats, brown rice). Whole grains raise blood sugar and insulin less than refined grains.</li><li><strong>Quarter plate — healthy protein.</strong> Use ~1/4 of the plate for healthy proteins such as fish, poultry, beans and nuts. Limit red meat; avoid processed meats (bacon, sausage).</li><li><strong>Healthy oils.</strong> Cook with plant oils (olive, canola, soy, corn, sunflower, peanut) in moderation. Avoid partially hydrogenated oils (trans fats).</li><li><strong>Drink water or unsweetened beverages.</strong> Choose water, tea or coffee (little/no sugar). Skip sugary drinks; limit milk/dairy to 1–2 servings/day and juice to a small glass. Stay active for weight control.</li></ul><p>These sections are approximate; the plate is a guide, not a strict rule.</p>"
+    },
+    {
+      "id": "portion-sizes",
+      "title": "Portion sizes and servings",
+      "content": "<ul><li><strong>Check serving sizes.</strong> Label values are per listed serving; packages may contain several. Adjust if you eat more than one serving.</li><li><strong>Use smaller dishes.</strong> Smaller plates/bowls can help reduce portions.</li><li><strong>Split restaurant portions.</strong> Share large meals or ask for a half portion.</li></ul>"
+    },
+    {
+      "id": "labels",
+      "title": "Reading nutrition labels",
+      "content": "<ul><li><strong>Serving size and calories.</strong> Start by checking the serving size and servings per package. Calories are per serving — multiply by servings eaten.</li><li><strong>Total fat, saturated and trans fat.</strong> Choose foods low in saturated and trans fats. WHO recommends total fat <30% of energy, saturated fat <10% and trans fat <1%.</li><li><strong>Carbohydrates, fibre and sugars.</strong> Note total carbs and dietary fibre. Limit added/free sugars; WHO suggests free sugars <10% of energy (ideally <5%).</li><li><strong>Protein.</strong> Choose lean proteins including fish, poultry and plant sources (beans, nuts).</li><li><strong>Sodium (salt).</strong> High sodium can raise blood pressure. WHO advises <5 g salt/day (~2,000 mg sodium). Check sodium per serving and choose lower‑salt options.</li><li><strong>% Daily Value (%DV).</strong> %DV shows how much a serving contributes to a 2,000‑calorie diet. ≤5% DV is low; ≥20% DV is high — use to compare products.</li><li><strong>Ingredient list.</strong> Listed in descending weight. Avoid products where sugar, refined grains or saturated fats are near the top.</li></ul>"
+    },
+    {
+      "id": "meal-prep",
+      "title": "Meal‑prepping tips",
+      "content": "<ul><li><strong>Plan your weekly menu.</strong> Use the Healthy Eating Plate as the template.</li><li><strong>Make a shopping list.</strong> Spend most time in the produce section; stock seasonal fruit/veg, whole grains and lean proteins.</li><li><strong>Prep ahead.</strong> Wash/chop vegetables; pre‑cook whole grains/legumes; portion proteins.</li><li><strong>Pack balanced lunches.</strong> Use compartments: half veg/fruit, 1/4 whole grains, 1/4 protein; add a healthy fat (nuts, seeds).</li><li><strong>Rotate recipes.</strong> Try new recipes weekly and include different cuisines and seasonal produce.</li></ul>"
+    },
+    {
+      "id": "plan-30d",
+      "title": "30‑day meal planning action plan",
+      "content": "<ul><li><strong>Week 1:</strong> Keep a 3‑day food diary. Apply the Healthy Eating Plate to at least one meal/day and note portions. Check labels for sugar, salt and saturated fat.</li><li><strong>Week 2:</strong> Plan your meals and make a list. Prepare ≥2 balanced recipes; pack healthy snacks (nuts, fruit, chopped veg). Read labels regularly and select products lower in added sugar, salt and with healthy fats.</li><li><strong>Week 3:</strong> Try two new healthy recipes (e.g., plant‑based or fish). Keep following the plate at meals; watch portions and label info. Prep snacks ahead.</li><li><strong>Week 4:</strong> Batch‑cook and portion meals for the week. Review your diary and set new goals. Share your plan with a friend/family/online community for accountability.</li></ul>"
+    },
+    {
+      "id": "summary",
+      "title": "Summary",
+      "content": "<p>Balanced meal planning and label literacy empower healthier choices. A Healthy Eating Plate emphasises half vegetables/fruit, one quarter whole grains and one quarter healthy proteins with a small amount of healthy plant oils. Labels help you monitor sugar, salt and fats and stay within WHO recommendations for free sugars, sodium and saturated/trans fats. By preparing meals ahead and following the 30‑day plan, you can build sustainable habits that support your health and training.</p>"
+    }
+  ]
+}

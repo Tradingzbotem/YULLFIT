@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Jaka część talerza powinna być wypełniona warzywami i owocami zgodnie z Talerzem Zdrowego Odżywiania?",
+    "options": [
+      "1/4 talerza",
+      "1/2 talerza",
+      "3/4 talerza",
+      "Cały talerz"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które z poniższych to produkty pełnoziarniste?",
+    "options": [
+      "Brązowy ryż i quinoa",
+      "Białe pieczywo",
+      "Chipsy ziemniaczane",
+      "Rafinowany makaron"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Talerz Zdrowego Odżywiania zaleca ograniczenie którego rodzaju białka?",
+    "options": [
+      "Ryby i drób",
+      "Czerwone mięso i przetworzone wędliny",
+      "Fasola i orzechy",
+      "Jajka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jakich napojów Talerz Zdrowego Odżywiania zaleca unikać lub ograniczać?",
+    "options": [
+      "Wody i niesłodzonej herbaty",
+      "Słodzonych napojów",
+      "Niesłodzonej kawy",
+      "Herbaty ziołowej"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Podczas czytania etykiet wielkość porcji oznacza ____",
+    "options": [
+      "Całe opakowanie",
+      "Ilość jedzenia zazwyczaj spożywaną na raz",
+      "Liczbę kalorii w całym opakowaniu",
+      "Ilość wybraną przez konsumenta"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Według zaleceń WHO tłuszcz ogółem powinien dostarczać mniej niż __ całkowitej energii.",
+    "options": [
+      "10 %",
+      "20 %",
+      "30 %",
+      "40 %"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "% Dziennej Wartości (%DV) pomaga określić ____",
+    "options": [
+      "Jak drogi jest produkt",
+      "Ile porcja produktu wnosi danego składnika do diety 2 000 kcal",
+      "Ile porcji jest w opakowaniu",
+      "Markę produktu"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Składniki na etykietach są wymienione ____",
+    "options": [
+      "W porządku alfabetycznym",
+      "W losowej kolejności",
+      "Według wagi od największej do najmniejszej",
+      "Według wartości odżywczej"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "question": "WHO zaleca spożywać mniej niż 5 g soli dziennie. Jest to około __ sodu.",
+    "options": [
+      "500 mg",
+      "2 000 mg",
+      "5 000 mg",
+      "10 000 mg"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zbilansowany posiłek powinien zawierać jaką część pełnych ziaren?",
+    "options": [
+      "1/4 talerza",
+      "1/2 talerza",
+      "Brak pełnych ziaren",
+      "3/4 talerza"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "question": "Która z poniższych przekąsek jest zdrowa i pasuje do zasad planowania posiłków?",
+    "options": [
+      "Chipsy ziemniaczane",
+      "Owoc z orzechami",
+      "Baton czekoladowy",
+      "Słodzony napój gazowany"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Dlaczego warto rotować przepisy i używać sezonowych produktów?",
+    "options": [
+      "Aby posiłki były monotonne",
+      "Aby zapewnić różnorodność i zapobiegać znudzeniu",
+      "Aby zmniejszyć wartość odżywczą",
+      "Aby unikać pełnych ziaren"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W 2. tygodniu należy ____",
+    "options": [
+      "Zrezygnować z planowania posiłków",
+      "Planować posiłki i przygotować co najmniej dwa zbilansowane przepisy",
+      "Przestać czytać etykiety",
+      "Pić słodzone napoje"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jednym z celów 3. tygodnia jest ____",
+    "options": [
+      "Jeść przetworzone mięso",
+      "Spróbować dwóch nowych zdrowych przepisów",
+      "Unikać wszystkich białek",
+      "Jeść tylko biały ryż"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co powinieneś zrobić w 4. tygodniu?",
+    "options": [
+      "Natychmiast powrócić do starych nawyków",
+      "Gotować posiłki na cały tydzień i ocenić postępy",
+      "Przestać planować posiłki",
+      "Wyeliminować warzywa"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Wybieranie produktów bogatych w błonnik i ubogich w cukry dodane pomaga ____",
+    "options": [
+      "Zwiększyć skoki poziomu cukru we krwi",
+      "Wspierać zdrowie układu pokarmowego i zmniejszać ryzyko chorób",
+      "Zwiększyć spożycie tłuszczów trans",
+      "Zmniejszyć spożycie białka"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Zbilansowany talerz obejmuje zdrowe oleje roślinne ____",
+    "options": [
+      "W nieograniczonych ilościach",
+      "W umiarkowanych ilościach",
+      "Nigdy",
+      "Tylko do smażenia"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Które stwierdzenie o obszarze „planowanie posiłków i czytanie etykiet” jest prawdziwe?",
+    "options": [
+      "Całkowicie unika planowania",
+      "Opiera się na zaleceniach naukowych",
+      "Bazuje tylko na zgadywaniu",
+      "Ignoruje bezpieczeństwo"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jaka jest dobra częstotliwość początkowa dla „planowanie posiłków i czytanie etykiet”?",
+    "options": [
+      "Raz w miesiącu",
+      "2 razy w tygodniu",
+      "Co godzinę",
+      "Nigdy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Co wspiera długoterminowe postępy w „planowanie posiłków i czytanie etykiet”?",
+    "options": [
+      "Losowe zmiany codziennie",
+      "Stopniowe i mierzalne modyfikacje",
+      "Brak informacji zwrotnej",
+      "Pomijanie odpoczynku"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Jakie metryki możesz śledzić w „planowanie posiłków i czytanie etykiet”?",
+    "options": [
+      "Tylko niepowiązane nawyki",
+      "Objętość, intensywność lub jakość",
+      "Nic",
+      "Wyłącznie pogodę"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "Realistyczne okno poprawy w „planowanie posiłków i czytanie etykiet” to…",
+    "options": [
+      "Minuty dla każdego",
+      "4–8 tygodni",
+      "1 dzień maks",
+      "Natychmiast"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „częstotliwość”?",
+    "options": [
+      "Należy całkowicie ignorować „częstotliwość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „częstotliwość”",
+      "Opieraj „częstotliwość” na losowych zmianach",
+      "Nigdy nie mierz „częstotliwość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „intensywność”?",
+    "options": [
+      "Należy całkowicie ignorować „intensywność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „intensywność”",
+      "Opieraj „intensywność” na losowych zmianach",
+      "Nigdy nie mierz „intensywność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „objętość”?",
+    "options": [
+      "Należy całkowicie ignorować „objętość”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „objętość”",
+      "Opieraj „objętość” na losowych zmianach",
+      "Nigdy nie mierz „objętość”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „technika”?",
+    "options": [
+      "Należy całkowicie ignorować „technika”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „technika”",
+      "Opieraj „technika” na losowych zmianach",
+      "Nigdy nie mierz „technika”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „bezpieczeństwo”?",
+    "options": [
+      "Należy całkowicie ignorować „bezpieczeństwo”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „bezpieczeństwo”",
+      "Opieraj „bezpieczeństwo” na losowych zmianach",
+      "Nigdy nie mierz „bezpieczeństwo”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „progresja”?",
+    "options": [
+      "Należy całkowicie ignorować „progresja”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „progresja”",
+      "Opieraj „progresja” na losowych zmianach",
+      "Nigdy nie mierz „progresja”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „mobilność”?",
+    "options": [
+      "Należy całkowicie ignorować „mobilność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „mobilność”",
+      "Opieraj „mobilność” na losowych zmianach",
+      "Nigdy nie mierz „mobilność”"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "question": "W obszarze „planowanie posiłków i czytanie etykiet” co jest prawidłowe o „stabilność”?",
+    "options": [
+      "Należy całkowicie ignorować „stabilność”",
+      "Stosuj podejście oparte na dowodach i stopniową progresję „stabilność”",
+      "Opieraj „stabilność” na losowych zmianach",
+      "Nigdy nie mierz „stabilność”"
+    ],
+    "correctAnswer": 1
+  }
+]
