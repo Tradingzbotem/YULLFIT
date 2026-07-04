@@ -24,12 +24,13 @@
 
 html,
 body {
-  height: 100%;
+  margin: 0;
+  min-height: 100%;
+  background: #111;
 }
 
 /* Base typography */
 body {
-  background: transparent;
   color: var(--text);
   font-family: var(--font-body);
 }
@@ -296,4 +297,963 @@ select option,
 select optgroup {
   color: #111;
   background-color: #ffffff;
+}
+
+/* -------------------------------------------------------------------------- */
+/* YullFit — strona główna (scoped .landing-page, bez nowych zależności)      */
+/* -------------------------------------------------------------------------- */
+
+/* Tekst jako część layoutu — miara, mostek sekcji */
+.landing-section-intro {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 40rem;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+  text-align: center;
+}
+
+.landing-section-intro__rule {
+  margin-top: 1.25rem;
+  margin-left: auto;
+  margin-right: auto;
+  height: 1px;
+  width: min(12rem, 55vw);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+}
+
+.landing-prose-measure {
+  max-width: 38rem;
+}
+
+.landing-page {
+  --landing-brand: #6f736d;
+  --landing-brand-soft: #9a9d97;
+  --landing-border: rgba(84, 116, 63, 0.055);
+  --landing-border-hover: rgba(84, 116, 63, 0.1);
+  --landing-shadow-sm: 0 1px 2px rgba(84, 116, 63, 0.04), 0 6px 24px -8px rgba(84, 116, 63, 0.07);
+  --landing-shadow-hover: 0 2px 4px rgba(84, 116, 63, 0.05), 0 12px 36px -10px rgba(84, 116, 63, 0.1);
+  --landing-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --landing-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --landing-glass-border: rgba(255, 255, 255, 0.4);
+  --landing-section-bg: rgba(255, 255, 255, 0.1);
+  --landing-section-border: rgba(255, 255, 255, 0.14);
+  --landing-card-bg: rgba(72, 74, 70, 0.72);
+  --landing-card-border: rgba(255, 255, 255, 0.18);
+  --landing-card-text: rgba(255, 255, 255, 0.96);
+  --landing-card-muted: rgba(255, 255, 255, 0.78);
+  --landing-card-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #b5b3b1;
+  background-image:
+    linear-gradient(rgba(10, 12, 9, 0.28), rgba(10, 12, 9, 0.38)),
+    url("/photos/yullfit-background.jpg");
+  background-size: auto 100vh;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+html:has(.landing-page) body {
+  background: #b5b3b1 !important;
+}
+
+html:has(.landing-page) body > div[aria-hidden="true"] {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .landing-page {
+    background-size: cover;
+    background-position: center top;
+    background-attachment: scroll;
+  }
+}
+
+/* Transparent page shell */
+.landing-glass-shell {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+/* Large sections — transparent wrappers */
+.landing-page .landing-section-surface {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Shared informational card glass */
+.landing-info-card {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-info-card h3,
+.landing-info-card .landing-info-card-title {
+  color: var(--landing-card-text);
+}
+
+.landing-info-card p,
+.landing-info-card .landing-info-card-desc {
+  color: var(--landing-card-muted);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .landing-info-card,
+  .landing-for-who-card,
+  .landing-help-card,
+  .landing-help-card-sm,
+  .landing-help-cta-panel,
+  .landing-about-text-panel,
+  .landing-step-card,
+  .landing-package-card,
+  .landing-package-note,
+  .landing-faq-details,
+  .landing-contact-intro,
+  .landing-glass-form {
+    background: rgba(58, 60, 56, 0.92);
+  }
+
+  .landing-form-column,
+  .landing-contact-column {
+    background: rgba(214, 214, 210, 0.95);
+  }
+}
+
+/* Section headings on photo background */
+.landing-section-intro__label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.landing-section-intro__title {
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.landing-section-intro__subtitle {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Focus — kontrast, spójna zieleń (nadpisuje globalny fiolet tylko w landing) */
+.landing-page a:focus-visible,
+.landing-page button:focus-visible,
+.landing-page input:focus-visible,
+.landing-page textarea:focus-visible,
+.landing-page summary:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #fdfcfa,
+    0 0 0 4px rgba(80, 83, 78, 0.38);
+}
+
+@keyframes landing-hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.landing-hero-line {
+  animation: landing-hero-fade-up 0.78s var(--landing-ease-out) both;
+}
+
+.landing-hero-line:nth-child(1) {
+  animation-delay: 0.04s;
+}
+
+.landing-hero-line:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.landing-hero-line:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.landing-hero-line:nth-child(4) {
+  animation-delay: 0.28s;
+}
+
+.landing-hero-line:nth-child(5) {
+  animation-delay: 0.36s;
+}
+
+.landing-hero-line:nth-child(6) {
+  animation-delay: 0.44s;
+}
+
+/* Hero — tekst bezpośrednio na zdjęciu */
+.landing-hero-frame {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-bottom: clamp(60px, 10vh, 120px);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.landing-hero-frame::before {
+  display: none;
+}
+
+.landing-hero-content {
+  width: 100%;
+}
+
+.landing-hero-copy {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.landing-hero-copy h1 {
+  color: #fff;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.landing-hero-copy .landing-hero-muted {
+  color: rgba(255, 255, 255, 0.82);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.landing-hero-copy .landing-hero-badge {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 22, 18, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.landing-hero-copy .landing-hero-badge svg {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.landing-hero-copy .landing-hero-divider {
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.landing-hero-copy .landing-hero-tile {
+  background: rgba(20, 22, 18, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.landing-hero-copy .landing-hero-tile-title {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.landing-hero-copy .landing-hero-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+}
+
+.landing-hero-copy .landing-hero-ghost:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+/* Sekcja „Dla kogo” — przezroczysty wrapper, półprzezroczyste karty */
+.landing-page .landing-section-for-who {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.landing-for-who-card {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-for-who-card h3 {
+  color: var(--landing-card-text);
+}
+
+.landing-for-who-card .landing-for-who-desc {
+  color: var(--landing-card-muted);
+}
+
+.landing-for-who-card .landing-for-who-icon {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: rgba(235, 235, 230, 0.92);
+}
+
+.landing-for-who-card .landing-for-who-icon svg {
+  color: rgba(235, 235, 230, 0.92);
+  opacity: 1;
+}
+
+/* Sekcja „Jak mogę Ci pomóc?” */
+.landing-help-card {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-help-card h3 {
+  color: var(--landing-card-text);
+}
+
+.landing-help-card p {
+  color: var(--landing-card-muted);
+}
+
+.landing-help-card .landing-help-icon {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: rgba(235, 235, 230, 0.92);
+}
+
+.landing-help-card .landing-help-icon svg {
+  color: rgba(235, 235, 230, 0.92);
+  stroke: rgba(235, 235, 230, 0.92);
+  opacity: 1;
+}
+
+.landing-help-card-sm {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-help-card-sm h3 {
+  color: var(--landing-card-text);
+}
+
+.landing-help-card-sm p {
+  color: var(--landing-card-muted);
+}
+
+.landing-help-card-sm .landing-help-icon {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: rgba(235, 235, 230, 0.92);
+}
+
+.landing-help-card-sm .landing-help-icon svg {
+  color: rgba(235, 235, 230, 0.92);
+  stroke: rgba(235, 235, 230, 0.92);
+  opacity: 1;
+}
+
+.landing-help-cta-panel {
+  background: rgba(72, 74, 70, 0.62);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-help-cta-panel p {
+  color: var(--landing-card-muted);
+}
+
+/* Sekcja „Kilka słów o Yulii” */
+.landing-about-text-panel {
+  background: rgba(72, 74, 70, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.landing-about-text-panel .landing-about-eyebrow {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.landing-about-text-panel .landing-about-title {
+  color: var(--landing-card-text);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.landing-about-text-panel .landing-about-body {
+  color: var(--landing-card-muted);
+}
+
+.landing-about-tag {
+  background: rgba(72, 74, 70, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.88);
+  box-shadow: none;
+}
+
+/* Sekcja „Jak wygląda start?” */
+.landing-step-card {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-step-card h3 {
+  color: var(--landing-card-text);
+}
+
+.landing-step-card p {
+  color: var(--landing-card-muted);
+}
+
+.landing-step-number {
+  background: rgba(70, 73, 69, 0.92);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* Sekcja „Formy współpracy” */
+.landing-package-card {
+  background: rgba(72, 74, 70, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.2);
+}
+
+.landing-package-card .landing-package-tagline,
+.landing-package-card .landing-package-item {
+  color: var(--landing-card-muted);
+}
+
+.landing-package-card .landing-package-price {
+  color: #fff;
+}
+
+.landing-package-card .landing-package-list {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.landing-package-name {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.landing-package-badge {
+  background: rgba(70, 73, 69, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+}
+
+.landing-package-check {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #6f736d;
+}
+
+.landing-package-btn-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  transition:
+    transform 0.22s var(--landing-ease),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.28s ease;
+}
+
+.landing-package-btn-ghost:hover {
+  transform: translateY(-1px);
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+  box-shadow: 0 6px 20px -8px rgba(0, 0, 0, 0.2);
+}
+
+.landing-package-btn-ghost:active {
+  transform: translateY(0);
+}
+
+.landing-package-note {
+  background: rgba(72, 74, 70, 0.62);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-package-note p {
+  color: var(--landing-card-muted);
+}
+
+/* Sekcja „Zrób pierwszy krok” */
+.landing-contact-intro {
+  background: var(--landing-card-bg);
+  border: 1px solid var(--landing-card-border);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-contact-intro h2 {
+  color: var(--landing-card-text);
+}
+
+.landing-contact-intro p {
+  color: var(--landing-card-muted);
+}
+
+.landing-contact-intro .landing-contact-reassurance {
+  color: rgba(255, 255, 255, 0.88);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.landing-glass-form {
+  background: rgba(62, 64, 61, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
+}
+
+.landing-form-column,
+.landing-contact-column {
+  background: rgba(214, 214, 210, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  color: #2f312f;
+}
+
+.landing-form-label {
+  color: #5a6458;
+}
+
+.landing-form-input {
+  background: rgba(235, 235, 232, 0.92);
+  border: 1px solid rgba(55, 58, 54, 0.16);
+  color: #2f312f;
+  box-shadow: inset 0 1px 2px rgba(55, 58, 54, 0.04);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.landing-form-input::placeholder {
+  color: rgba(55, 58, 54, 0.52);
+}
+
+.landing-form-input:focus {
+  border-color: rgba(80, 83, 78, 0.46);
+  box-shadow: 0 0 0 3px rgba(80, 83, 78, 0.1);
+  outline: none;
+}
+
+.landing-contact-column h3 {
+  color: #6f736d;
+}
+
+.landing-contact-icon {
+  background: rgba(70, 72, 68, 0.1);
+  border: 1px solid rgba(55, 58, 54, 0.18);
+  color: #6f736d;
+}
+
+.landing-contact-link {
+  color: #2f312f;
+  transition: color 0.2s ease;
+}
+
+.landing-contact-link:hover {
+  color: #484a46;
+}
+
+/* Landing nav — overlay na zdjęciu */
+.landing-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  width: 100%;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.landing-nav__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.landing-nav__brand {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);
+}
+
+.landing-nav__logo-icon {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.landing-nav__brand-name {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);
+}
+
+.landing-nav__langs {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.landing-nav__lang {
+  color: rgba(255, 255, 255, 0.75);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.landing-nav__lang--active {
+  background: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.landing-nav__cta {
+  background: rgba(63, 66, 62, 0.94);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.22s var(--landing-ease),
+    background-color 0.25s ease,
+    box-shadow 0.28s ease;
+}
+
+.landing-nav__cta:hover {
+  background: rgba(48, 51, 47, 0.98);
+  transform: translateY(-1px);
+}
+
+.landing-nav__link {
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);
+}
+
+.landing-nav__link:hover {
+  color: #fff;
+}
+
+/* Ukrycie zduplikowanego zdjęcia hero — globalne tło przejmuje rolę wizualną */
+.landing-hero-photo-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.landing-hero-photo {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .landing-hero-photo-inner {
+    transition: transform 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .landing-hero-photo:hover .landing-hero-photo-inner {
+    transform: scale(1.025);
+  }
+}
+
+/* Sekcje — bardzo subtelne „plamy” w tle */
+@keyframes landing-blob-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate3d(12px, -8px, 0) scale(1.04);
+  }
+}
+
+.landing-section-decor {
+  position: relative;
+  overflow: hidden;
+}
+
+.landing-section-decor::after {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .landing-section-decor::after {
+    animation: landing-blob-drift 32s ease-in-out infinite alternate;
+  }
+}
+
+.landing-section-decor > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Karty „Dla kogo” — premium hover bez agresywnego podskoku */
+.landing-card-soft-lift {
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+
+.landing-card-soft-lift:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 2px 6px rgba(84, 116, 63, 0.05),
+    0 16px 40px -12px rgba(84, 116, 63, 0.11);
+  border-color: rgba(84, 116, 63, 0.1);
+}
+
+.landing-card-soft-lift:active {
+  transform: translateY(0);
+}
+
+@keyframes landing-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Domyślnie widoczne; scroll-reveal tylko gdy przeglądarka wspiera view() */
+.landing-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@supports (animation-timeline: view()) {
+  .landing-reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    animation: landing-reveal-up 0.72s var(--landing-ease-out) both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 32%;
+  }
+}
+
+/* FAQ — płynne rozwijanie (grid 0fr → 1fr) */
+.landing-faq-details {
+  background: rgba(72, 74, 70, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: rgba(255, 255, 255, 0.94);
+  box-shadow: var(--landing-card-shadow);
+}
+
+.landing-faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.4s var(--landing-ease);
+}
+
+.landing-faq-details[open] .landing-faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.landing-faq-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.landing-faq-details summary {
+  color: rgba(255, 255, 255, 0.94);
+  transition:
+    background-color 0.25s ease,
+    color 0.2s ease;
+}
+
+.landing-faq-details summary:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.landing-faq-details[open] summary {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.landing-faq-chevron {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #6f736d;
+}
+
+.landing-faq-answer {
+  color: var(--landing-card-muted);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Karty z delikatnym hover */
+.landing-card-tilt {
+  transition:
+    transform 0.35s var(--landing-ease),
+    box-shadow 0.35s var(--landing-ease),
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.landing-card-tilt:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--landing-card-shadow);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.landing-card-tilt:active {
+  transform: translateY(-1px);
+}
+
+/* Przyciski landing */
+.landing-btn-primary {
+  background: rgba(63, 66, 62, 0.94);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.22s var(--landing-ease),
+    background-color 0.25s ease,
+    box-shadow 0.28s ease;
+}
+
+.landing-btn-primary:hover {
+  background: rgba(48, 51, 47, 0.98);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.landing-btn-primary:active {
+  transform: translateY(0);
+  background: rgba(63, 66, 62, 0.94);
+}
+
+.landing-btn-ghost {
+  transition:
+    transform 0.22s var(--landing-ease),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.28s ease;
+}
+
+.landing-btn-ghost:hover {
+  transform: translateY(-1px);
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 6px 20px -8px rgba(0, 0, 0, 0.15);
+}
+
+.landing-btn-ghost:active {
+  transform: translateY(0);
+}
+
+/* Footer */
+.landing-footer {
+  background: rgba(52, 55, 51, 0.96);
+  color: rgba(255, 255, 255, 0.88);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .landing-hero-line,
+  .landing-reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .landing-faq-panel {
+    transition: none;
+  }
+
+  .landing-section-decor::after {
+    animation: none !important;
+  }
+
+  .landing-hero-photo:hover .landing-hero-photo-inner {
+    transform: none !important;
+  }
+
+  .landing-card-tilt,
+  .landing-btn-primary,
+  .landing-btn-ghost {
+    transition: none;
+  }
+
+  .landing-card-tilt:hover {
+    transform: none;
+  }
+
+  .landing-btn-primary:hover,
+  .landing-btn-ghost:hover {
+    transform: none;
+  }
+
+  .landing-package-featured {
+    transform: none !important;
+  }
+
+  .landing-card-soft-lift:hover {
+    transform: none;
+  }
 }

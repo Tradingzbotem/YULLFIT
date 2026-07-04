@@ -1,437 +1,652 @@
 "use client";
 
-// app/page.tsx — Nowy, pełny landing page (HERO, Dlaczego, Jak to działa, Programy, Opinie, Blog, CTA, Stopka)
-// Next.js 15 (App Router) + React 19 + Tailwind v4
-
-import React from "react";
-import Link from "next/link";
+// app/page.tsx — Landing YullFit (PL / EN / RU)
+import type { ReactNode } from "react";
+import { Suspense } from "react";
 import Image from "next/image";
-import Reveal from "@/components/Reveal";
-import Footer from "@/components/Footer";
-import CertificateCard from "@/components/CertificateCard";
-import { useI18n } from "@/lib/i18n";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import {
+  ArrowRight,
+  CalendarCheck,
+  Check,
+  ChevronDown,
+  Dumbbell,
+  Heart,
+  Leaf,
+  Mail,
+  MapPin,
+  Phone,
+  User,
+  Users,
+} from "lucide-react";
+import { getLandingCopy } from "@/lib/landing-copy";
+import { landingHref, parseLandingLang } from "@/lib/landing-locale";
 
-const Section: React.FC<React.PropsWithChildren<{ id?: string; className?: string }>> = ({ id, className, children }) => (
-  <section id={id} className={`relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 ${className ?? ""}`}>
-    {children}
-  </section>
-);
+const sectionPad = "w-full px-4 sm:px-6 lg:px-8";
+const textMuted = "text-[#5a645c]";
 
-export default function Page() {
+const helpIcons = [Dumbbell, Users, Leaf, Heart, CalendarCheck, User] as const;
+
+/** Ikony sekcji „Dla kogo” — inline SVG (ostre na każdym DPI, bez zależności od plików / Image). */
+function ForWhoCardIcon({ index }: { index: number }) {
+  const box = "h-11 w-11 sm:h-12 sm:w-12";
+  const stroke = 1.15;
+  const line = "currentColor";
+  const soft = "rgba(235, 235, 230, 0.12)";
+  const softMid = "rgba(235, 235, 230, 0.18)";
+  const softLight = "rgba(235, 235, 230, 0.14)";
+  const softFill = "rgba(235, 235, 230, 0.88)";
+  if (index === 0) {
+    return (
+      <svg className={box} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <path
+          d="M10 34c5-10 11-16 18-16s13 6 18 16"
+          stroke={line}
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          fill="none"
+          opacity={0.82}
+        />
+        <circle cx="16" cy="22" r="5" fill={soft} stroke={line} strokeWidth={1.05} />
+        <circle cx="24" cy="18" r="5.5" fill={softMid} stroke={line} strokeWidth={1.05} />
+        <circle cx="32" cy="24" r="4.5" fill={soft} stroke={line} strokeWidth={1.05} />
+        <path d="M17 30l5-4M24 24.5l5-3.5M29 28l4-3" stroke={line} strokeWidth={1} strokeLinecap="round" opacity={0.9} />
+      </svg>
+    );
+  }
+  if (index === 1) {
+    return (
+      <svg className={box} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <path
+          d="M8 30c5-7 11-11 16-11s11 4 16 11"
+          stroke={line}
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          fill="none"
+          opacity={0.85}
+        />
+        <rect x="12" y="14" width="9" height="12" rx="2.5" fill={soft} stroke={line} strokeWidth={1.05} />
+        <rect x="19.5" y="17" width="9" height="12" rx="2.5" fill={softMid} stroke={line} strokeWidth={1.05} />
+        <rect x="27" y="15" width="9" height="12" rx="2.5" fill={soft} stroke={line} strokeWidth={1.05} />
+        <circle cx="24" cy="10" r="2.8" fill={softFill} stroke={line} strokeWidth={1} />
+      </svg>
+    );
+  }
+  if (index === 2) {
+    return (
+      <svg className={box} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <path
+          fill={soft}
+          stroke={line}
+          strokeWidth={1.05}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M11 38v-6c0-2.4 1.8-4.3 4-4.8"
+        />
+        <circle cx="15" cy="21" r="3.5" fill={softLight} stroke={line} strokeWidth={1.05} />
+        <path
+          fill={softLight}
+          stroke={line}
+          strokeWidth={1.05}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M25 38v-5.5c0-2.1 1.6-3.9 3.6-4.3"
+        />
+        <circle cx="29.5" cy="22" r="3.5" fill={softMid} stroke={line} strokeWidth={1.05} />
+        <path
+          stroke={line}
+          strokeWidth={1.05}
+          strokeLinecap="round"
+          opacity={0.88}
+          d="M19 17.5c3 2 8 2 11 0"
+        />
+        <path stroke={line} strokeWidth={1} strokeLinecap="round" opacity={0.8} d="M9 40h30" />
+      </svg>
+    );
+  }
   return (
-    <main className="relative overflow-hidden bg-[#12061f] text-white">
-      <AnimatedBackdrop />
+    <svg className={box} viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+      <path
+        fill="none"
+        stroke={line}
+        strokeWidth={stroke}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M19 38c2-14 4.5-20 6.5-23S29 12 31 12s3.5 1.5 5.5 5 4.5 12 6.5 26"
+      />
+      <path
+        fill="none"
+        stroke={line}
+        strokeWidth={1}
+        strokeLinecap="round"
+        d="M22 15c2.5-2 6-2.5 9-1"
+        opacity={0.9}
+      />
+      <circle cx="31" cy="13" r="1.4" fill={softFill} opacity={0.92} />
+      <ellipse cx="24" cy="40" rx="11" ry="1.6" fill={soft} />
+    </svg>
+  );
+}
 
-      <Hero />
-      <Section className="py-16 md:py-24">
-        <CertificateCard />
-      </Section>
-      <WhyYullFit />
-      <HowItWorks />
-      <ProgramsShowcase />
-      <BlogTeasers />
-      <CommunityCTA />
-      <Footer />
+function Section({
+  id,
+  className = "",
+  children,
+  as: Tag = "section",
+}: {
+  id?: string;
+  className?: string;
+  children: ReactNode;
+  as?: "section" | "div";
+}) {
+  return (
+    <Tag id={id} className={`${sectionPad} ${className}`}>
+      {children}
+    </Tag>
+  );
+}
+
+function SectionHeading({
+  children,
+  label,
+  subtitle,
+}: {
+  children: ReactNode;
+  label?: string;
+  subtitle?: string;
+}) {
+  return (
+    <div className="landing-section-intro mb-9 sm:mb-10 lg:mb-11">
+      {label?.trim() ? (
+        <p className="landing-section-intro__label text-[0.8125rem] font-medium tracking-[0.02em] sm:text-[0.84375rem]">{label}</p>
+      ) : null}
+      <h2 className="landing-section-intro__title mt-1.5 text-[1.35rem] font-semibold leading-snug tracking-tight sm:mt-2 sm:text-[1.5rem]">{children}</h2>
+      {subtitle ? (
+        <p className="landing-section-intro__subtitle landing-prose-measure mx-auto mt-4 text-[0.9375rem] leading-[1.65] sm:mt-5 sm:text-base">{subtitle}</p>
+      ) : null}
+      <div className="landing-section-intro__rule" aria-hidden />
+    </div>
+  );
+}
+
+function WellnessPhoto({
+  objectPositionClass,
+  alt,
+  priority,
+  variant = "hero",
+}: {
+  objectPositionClass: string;
+  alt: string;
+  priority?: boolean;
+  variant?: "hero" | "portrait";
+}) {
+  const img =
+    variant === "hero"
+      ? `object-cover ${objectPositionClass} brightness-[1.02] contrast-[0.96] saturate-[1.05]`
+      : `object-cover ${objectPositionClass} scale-[1.02] brightness-[1.03] contrast-[0.96] saturate-[1.04]`;
+  return (
+    <>
+      <Image src="/photos/hero.png" alt={alt} fill priority={priority} sizes="(min-width: 1024px) 560px, 50vw" className={img} />
+      {variant === "hero" ? (
+        <>
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#fff9f4]/28 via-transparent to-[#e8ebe4]/18"
+          />
+          <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#f5efe6]/42 via-transparent to-[#fffcf9]/15" />
+        </>
+      ) : (
+        <>
+          <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#f2ebe3]/35 via-transparent to-white/12" />
+          <div aria-hidden className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/35" />
+        </>
+      )}
+    </>
+  );
+}
+
+function LandingPageContent() {
+  const searchParams = useSearchParams();
+  const lang = parseLandingLang(searchParams.get("lang"));
+  const c = getLandingCopy(lang);
+
+  return (
+    <main className="landing-page min-h-screen w-full overflow-x-hidden px-3 pb-3 pt-0 text-[#2a302c] antialiased sm:px-5 sm:pb-5">
+      <div className="landing-glass-shell mx-auto w-full max-w-[1440px]">
+        {/* Hero */}
+        <section className={`${sectionPad} scroll-mt-24 p-0`}>
+          <div className="landing-hero-frame">
+            <div className="landing-hero-content w-full px-2 sm:px-4 md:pl-6 md:pr-4 lg:pl-8">
+              <div className="mx-auto w-full max-w-[31.25rem] md:mx-0">
+                <div className="landing-hero-copy flex flex-col gap-3.5 sm:gap-4">
+                  <p className="landing-hero-line text-center text-[0.75rem] font-medium leading-snug tracking-wide sm:text-left sm:text-[0.78125rem]">
+                    <span className="landing-hero-badge inline-flex max-w-full items-center gap-1.5 rounded-full px-2.5 py-1">
+                      <Leaf className="h-3 w-3 shrink-0" strokeWidth={1.6} aria-hidden />
+                      <span className="text-balance">{c.hero.localBadge}</span>
+                    </span>
+                  </p>
+                  <h1 className="landing-hero-line whitespace-pre-line text-center text-[1.35rem] font-semibold leading-[1.12] tracking-[-0.022em] sm:text-left sm:text-[1.55rem] lg:text-[1.7rem]">
+                    {c.hero.title}
+                  </h1>
+                  <p className="landing-hero-line landing-hero-muted text-balance text-center text-[0.875rem] leading-[1.62] sm:text-left sm:text-[0.9375rem]">
+                    {c.hero.subtitle}
+                  </p>
+                  <div className="landing-hero-line landing-hero-divider h-px w-full" aria-hidden />
+                  <div className="landing-hero-line flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+                    <Link
+                      href={landingHref(lang, "kontakt")}
+                      className="landing-btn-primary inline-flex min-h-[40px] items-center justify-center rounded-full px-6 py-2 text-[0.875rem] font-semibold text-white"
+                    >
+                      {c.hero.ctaPrimary}
+                    </Link>
+                    <Link
+                      href={landingHref(lang, "pomoc")}
+                      className="landing-hero-ghost landing-btn-ghost inline-flex min-h-[40px] items-center justify-center rounded-full border px-6 py-2 text-[0.875rem] font-medium"
+                    >
+                      {c.hero.ctaSecondary}
+                    </Link>
+                  </div>
+                  <div className="landing-hero-line">
+                    <ul className="grid w-full min-w-0 grid-cols-1 gap-2 sm:grid-cols-3 sm:items-stretch sm:gap-2" role="list">
+                      {c.hero.serviceTiles.map((tile) => (
+                        <li
+                          key={tile.title}
+                          className="landing-hero-tile flex h-full min-h-0 min-w-0 flex-col rounded-[14px] p-2.5 sm:p-3"
+                        >
+                          <span className="landing-hero-tile-title text-[0.75rem] font-semibold leading-tight tracking-tight sm:text-[0.78125rem]">
+                            {tile.title}
+                          </span>
+                          <span className="landing-hero-muted mt-1.5 flex-1 text-[0.6875rem] leading-snug sm:mt-2 sm:text-[0.71875rem]">{tile.desc}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="landing-hero-photo landing-hero-photo-hidden" aria-hidden>
+              <div className="landing-hero-photo-inner relative h-full w-full">
+                <WellnessPhoto
+                  objectPositionClass="object-top sm:object-[center_14%] md:object-[center_18%] lg:object-[center_22%]"
+                  alt={c.altHero}
+                  priority
+                  variant="hero"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Dla kogo */}
+        <section className="landing-reveal landing-section-decor landing-section-for-who py-12 md:py-[3.75rem]">
+          <Section as="div">
+            <SectionHeading label={c.forWho.sectionLabel} subtitle={c.forWho.sectionSubtitle}>
+              {c.forWho.sectionTitle}
+            </SectionHeading>
+            <div className="mx-auto grid max-w-[1120px] auto-rows-fr gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4 lg:gap-5">
+              {c.forWho.cards.map((item, i) => (
+                <article
+                  key={item.title}
+                  className="landing-for-who-card group flex h-full min-h-0 flex-col items-center rounded-[22px] px-5 pb-5 pt-5 text-center sm:px-6 sm:pb-6 sm:pt-6 landing-card-soft-lift"
+                >
+                  <div className="mb-3.5 flex shrink-0 justify-center sm:mb-4">
+                    <div className="landing-for-who-icon flex h-[4rem] w-[4rem] shrink-0 items-center justify-center rounded-[18px] transition-[background-color,box-shadow] duration-300 ease-out sm:h-[4.25rem] sm:w-[4.25rem] md:group-hover:bg-[rgba(255,255,255,0.2)]">
+                      <ForWhoCardIcon index={i} />
+                    </div>
+                  </div>
+                  <h3 className="max-w-[16.5rem] text-[0.9375rem] font-semibold leading-snug tracking-tight sm:text-[1rem]">
+                    {item.title}
+                  </h3>
+                  <p className="landing-for-who-desc mt-2.5 min-h-0 max-w-[17.5rem] flex-1 text-[0.8125rem] leading-[1.68] sm:mt-3 sm:text-[0.875rem] sm:leading-[1.7]">
+                    {item.desc}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </Section>
+        </section>
+
+        {/* Jak mogę pomóc? */}
+        <section
+          id="pomoc"
+          className="landing-reveal landing-section-decor landing-section-surface scroll-mt-24 border-t py-12 md:py-[3.75rem]"
+        >
+          <span id="oferta" className="sr-only" aria-hidden></span>
+          <Section as="div">
+            <SectionHeading label={c.help.sectionLabel}>{c.help.sectionTitle}</SectionHeading>
+            <div className="mx-auto max-w-[1040px] space-y-5 lg:space-y-6">
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {c.help.services.slice(0, 3).map((svc, i) => {
+                  const Ico = helpIcons[i];
+                  return (
+                    <article
+                      key={svc.title}
+                      className="landing-help-card group flex min-h-[10.5rem] flex-col rounded-[26px] border px-6 pb-6 pt-6 transition-[box-shadow,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:min-h-[11rem] sm:px-7 sm:pb-7 sm:pt-7 md:hover:-translate-y-px"
+                    >
+                      <div className="landing-help-icon flex h-9 w-9 items-center justify-center rounded-full transition-colors duration-300">
+                        <Ico className="h-[1.1rem] w-[1.1rem]" strokeWidth={1.45} />
+                      </div>
+                      <h3 className="mt-4 text-base font-semibold tracking-tight">{svc.title}</h3>
+                      <p className="mt-2 text-[0.84375rem] leading-relaxed">{svc.desc}</p>
+                    </article>
+                  );
+                })}
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {c.help.services.slice(3, 6).map((svc, i) => {
+                  const Ico = helpIcons[i + 3];
+                  return (
+                    <article
+                      key={svc.title}
+                      className="landing-help-card-sm group flex flex-col gap-3 rounded-[20px] border px-4 py-4 sm:flex-row sm:items-start sm:gap-4 sm:px-5 sm:py-5"
+                    >
+                      <div className="landing-help-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full sm:mt-0.5">
+                        <Ico className="h-[1rem] w-[1rem]" strokeWidth={1.4} />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <h3 className="text-[0.9375rem] font-semibold tracking-tight">{svc.title}</h3>
+                        <p className="mt-1.5 text-xs leading-relaxed sm:text-[0.8125rem]">{svc.desc}</p>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+            <div className="mx-auto mt-10 max-w-lg lg:mt-12 lg:max-w-xl">
+              <div className="landing-help-cta-panel rounded-[22px] border px-6 py-8 text-center sm:px-8 sm:py-9">
+                <p className="text-[0.96875rem] leading-[1.65]">{c.help.closing}</p>
+                <Link
+                  href={landingHref(lang, "kontakt")}
+                  className="landing-btn-primary mt-6 inline-flex min-h-[48px] w-full max-w-xs items-center justify-center gap-2 rounded-full px-9 py-3 text-[0.9375rem] font-semibold text-white sm:w-auto"
+                >
+                  {c.help.cta}
+                  <ArrowRight className="h-4 w-4 opacity-95" strokeWidth={2} aria-hidden />
+                </Link>
+              </div>
+            </div>
+          </Section>
+        </section>
+
+        {/* O Yulii */}
+        <section
+          className="landing-reveal landing-section-decor landing-section-surface border-t py-12 md:py-[4rem]"
+        >
+          <Section as="div">
+            <div className="p-2 sm:p-4 md:p-6 lg:p-8">
+              <div className="grid items-center gap-9 md:grid-cols-[minmax(280px,0.48fr)_1fr] md:gap-11 lg:grid-cols-[minmax(300px,0.46fr)_1fr] lg:gap-14">
+                <div className="relative mx-auto w-full max-w-[320px] md:mx-0 md:max-w-none">
+                  <div
+                    className="relative aspect-[3/4] w-full overflow-hidden rounded-[26px] border border-white/80 bg-[#e8dfd6] shadow-[0_16px_48px_-16px_rgba(72,58,48,0.18),inset_0_1px_0_rgba(255,255,255,0.55)]"
+                  >
+                    <div className="absolute inset-0">
+                      <WellnessPhoto objectPositionClass="object-[center_12%] md:object-[center_14%]" alt={c.altPortrait} variant="portrait" />
+                    </div>
+                  </div>
+                </div>
+                <div className="landing-about-text-panel flex min-w-0 flex-col justify-center gap-5">
+                  <p className="landing-about-eyebrow text-[0.8125rem] font-medium tracking-wide">{c.about.eyebrow}</p>
+                  <h2 className="landing-about-title text-[1.4rem] font-semibold tracking-tight sm:text-[1.55rem]">{c.about.sectionTitle}</h2>
+                  <p className="landing-about-body landing-prose-measure max-w-xl text-[0.96875rem] leading-[1.75] sm:text-[1.05rem]">{c.about.body}</p>
+                  <div className="flex flex-wrap gap-2.5 pt-1">
+                    {c.about.highlights.map((b) => (
+                      <span
+                        key={b}
+                        className="landing-about-tag rounded-full px-4 py-2 text-[0.8125rem] font-medium"
+                      >
+                        {b}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Section>
+        </section>
+
+        {/* Start */}
+        <section
+          className="landing-reveal landing-section-decor landing-section-surface border-t py-12 md:py-[3.75rem]"
+        >
+          <Section as="div">
+            <SectionHeading label={c.steps.sectionLabel}>{c.steps.sectionTitle}</SectionHeading>
+            <div className="relative mx-auto max-w-[920px]">
+              <div
+                className="pointer-events-none absolute left-[10%] right-[10%] top-[2.35rem] hidden h-px bg-gradient-to-r from-transparent via-[rgba(255,255,255,0.18)] to-transparent sm:block"
+                aria-hidden
+              />
+              <div className="relative grid gap-4 sm:grid-cols-3 sm:gap-5">
+                {c.steps.items.map((s, i) => (
+                  <article
+                    key={s.title}
+                    className="landing-step-card landing-card-tilt flex flex-col items-center rounded-[22px] px-4 pb-6 pt-7 text-center sm:px-5 sm:pb-7 sm:pt-8"
+                  >
+                    <span className="landing-step-number relative z-[1] inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border text-[0.8125rem] font-semibold tabular-nums ring-2 ring-[rgba(255,255,255,0.14)]">
+                      {i + 1}
+                    </span>
+                    <h3 className="mt-4 text-[0.96875rem] font-semibold tracking-tight">{s.title}</h3>
+                    <p className="mt-2 max-w-[14rem] text-[0.8125rem] leading-relaxed">{s.desc}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </Section>
+        </section>
+
+        {/* Formy współpracy */}
+        <section
+          id="pakiety"
+          className="landing-reveal landing-section-decor landing-section-surface scroll-mt-24 border-t py-12 md:py-[3.75rem]"
+        >
+          <Section as="div">
+            <SectionHeading label={c.packages.sectionLabel} subtitle={c.packages.subtitle}>
+              {c.packages.sectionTitle}
+            </SectionHeading>
+            <div className="mt-2 grid items-stretch gap-5 lg:grid-cols-3 lg:gap-6">
+              {c.packages.packs.map((p, idx) => {
+                const featured = idx === 1;
+                return (
+                  <article
+                    key={p.name}
+                    className={`landing-package-card relative flex flex-col rounded-[26px] px-6 pb-7 pt-11 sm:px-7 sm:pb-8 sm:pt-12 ${
+                      featured
+                        ? "landing-package-featured border transition-shadow duration-300 lg:-translate-y-1 lg:scale-[1.02] lg:hover:shadow-[0_20px_44px_-12px_rgba(0,0,0,0.28)]"
+                        : "landing-card-tilt py-9 transition-[box-shadow,transform,border-color] duration-300 sm:py-10"
+                    } `}
+                  >
+                    {featured && (
+                      <span className="landing-package-badge absolute left-1/2 top-0 z-[1] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-3.5 py-1 text-[0.65rem] font-medium tracking-wide backdrop-blur-sm">
+                        {c.packages.badge}
+                      </span>
+                    )}
+                    <h3 className="landing-package-name text-[0.78rem] font-semibold uppercase tracking-[0.12em]">{p.name}</h3>
+                    <p className="landing-package-tagline mt-2 min-h-[2.6rem] text-[0.8125rem] leading-snug sm:text-[0.84375rem]">{p.tagline}</p>
+                    <p className="landing-package-price mt-4 text-xl font-semibold tracking-tight">{p.price}</p>
+                    <ul className="landing-package-list mt-5 flex flex-1 flex-col gap-3 border-t pt-5 text-[0.84375rem] leading-relaxed">
+                      {p.items.map((line) => (
+                        <li key={line} className="flex gap-3">
+                          <span className="landing-package-check mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full">
+                            <Check className="h-2.5 w-2.5" strokeWidth={2.5} aria-hidden />
+                          </span>
+                          <span className="landing-package-item">{line}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link
+                      href={landingHref(lang, "kontakt")}
+                      className={`mt-7 inline-flex min-h-[46px] w-full items-center justify-center rounded-full py-3 text-[0.8125rem] font-semibold sm:text-[0.84375rem] ${
+                        featured
+                          ? "landing-btn-primary text-white"
+                          : "landing-package-btn-ghost"
+                      }`}
+                    >
+                      {p.cta}
+                    </Link>
+                  </article>
+                );
+              })}
+            </div>
+            <div className="landing-package-note mx-auto mt-8 max-w-2xl rounded-[20px] border px-5 py-4 text-center sm:px-6 sm:py-5">
+              <p className="text-[0.8125rem] leading-relaxed sm:text-[0.84375rem]">{c.packages.priceNote}</p>
+            </div>
+          </Section>
+        </section>
+
+        {/* FAQ */}
+        <section
+          className="landing-reveal landing-section-decor landing-section-surface border-t py-12 md:py-[3.75rem]"
+        >
+          <Section as="div">
+            <SectionHeading label={c.faq.sectionLabel}>{c.faq.sectionTitle}</SectionHeading>
+            <div className="mx-auto max-w-[680px] space-y-2.5">
+              {c.faq.items.map((item) => (
+                <details
+                  key={item.q}
+                  className="landing-faq-details group rounded-[20px] border transition-shadow duration-300 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.22)]"
+                >
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-3 rounded-[20px] px-4 py-4 text-left text-sm font-medium sm:px-5 sm:py-4 [&::-webkit-details-marker]:hidden">
+                    <span className="pr-2 leading-snug">{item.q}</span>
+                    <span className="landing-faq-chevron flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-[transform,background-color] duration-300 group-open:rotate-180">
+                      <ChevronDown className="h-4 w-4" strokeWidth={1.85} aria-hidden />
+                    </span>
+                  </summary>
+                  <div className="landing-faq-panel">
+                    <div className="landing-faq-panel-inner">
+                      <p className="landing-faq-answer border-t px-4 pb-4 pt-3 text-[0.8125rem] leading-relaxed sm:px-5 sm:pb-5 sm:text-[0.84375rem]">
+                        {item.a}
+                      </p>
+                    </div>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </Section>
+        </section>
+
+        {/* Kontakt */}
+        <section
+          id="kontakt"
+          className="landing-reveal landing-section-decor landing-section-surface scroll-mt-24 border-t py-12 md:py-16"
+        >
+          <Section as="div">
+            <div className="landing-contact-intro mx-auto max-w-xl rounded-[22px] border px-6 py-8 text-center sm:px-9 sm:py-9">
+              <h2 className="text-[1.55rem] font-semibold tracking-tight sm:text-[1.7rem]">{c.contact.sectionTitle}</h2>
+              <p className="mx-auto mt-4 max-w-md text-[0.96875rem] leading-[1.72] sm:text-[1.05rem]">{c.contact.body}</p>
+              {c.contact.reassurance.trim() ? (
+                <p className="landing-contact-reassurance mx-auto mt-5 max-w-md border-t pt-5 text-[0.875rem] font-medium leading-relaxed">
+                  {c.contact.reassurance}
+                </p>
+              ) : null}
+            </div>
+            <div className="landing-glass-form mx-auto mt-10 max-w-[1000px] rounded-[28px] border p-6 sm:p-8 md:mt-12 md:p-10">
+              <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
+                <div className="landing-form-column rounded-[22px] border p-6 sm:p-7">
+                  <form className="flex flex-1 flex-col gap-4" onSubmit={(e) => e.preventDefault()} noValidate>
+                    <div>
+                      <label htmlFor="landing-name" className="landing-form-label text-[0.6875rem] font-semibold uppercase tracking-[0.1em]">
+                        {c.contact.labelName}
+                      </label>
+                      <input
+                        id="landing-name"
+                        name="name"
+                        type="text"
+                        autoComplete="name"
+                        className="landing-form-input mt-2 w-full rounded-[16px] px-4 py-3.5 text-[0.9375rem]"
+                        placeholder={c.contact.placeholderName}
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="landing-email" className="landing-form-label text-[0.6875rem] font-semibold uppercase tracking-[0.1em]">
+                        {c.contact.labelEmail}
+                      </label>
+                      <input
+                        id="landing-email"
+                        name="email"
+                        type="email"
+                        autoComplete="email"
+                        className="landing-form-input mt-2 w-full rounded-[16px] px-4 py-3.5 text-[0.9375rem]"
+                        placeholder={c.contact.placeholderEmail}
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="landing-msg" className="landing-form-label text-[0.6875rem] font-semibold uppercase tracking-[0.1em]">
+                        {c.contact.labelMessage}
+                      </label>
+                      <textarea
+                        id="landing-msg"
+                        name="message"
+                        rows={4}
+                        className="landing-form-input mt-2 w-full resize-y rounded-[16px] px-4 py-3.5 text-[0.9375rem]"
+                        placeholder={c.contact.placeholderMessage}
+                      />
+                    </div>
+                    <button
+                      type="submit"
+                      className="landing-btn-primary mt-2 w-full rounded-full py-4 text-[0.96875rem] font-semibold text-white"
+                    >
+                      {c.contact.submit}
+                    </button>
+                  </form>
+                </div>
+                <div className="landing-contact-column flex flex-col justify-center rounded-[22px] border p-6 sm:p-8">
+                  <h3 className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em]">{c.contact.quickTitle}</h3>
+                  <ul className="mt-5 space-y-5 text-[0.9375rem]">
+                    <li className="flex gap-3.5">
+                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                        <Phone className="h-4 w-4" strokeWidth={1.65} aria-hidden />
+                      </span>
+                      <a href="tel:+35795989418" className="landing-contact-link self-center font-medium" title="+357 95989418">
+                        95989418
+                      </a>
+                    </li>
+                    <li className="flex gap-3.5">
+                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                        <Mail className="h-4 w-4" strokeWidth={1.65} aria-hidden />
+                      </span>
+                      <a
+                        href="mailto:yuliia.cynka@gmail.com"
+                        className="landing-contact-link self-center break-all font-medium"
+                      >
+                        yuliia.cynka@gmail.com
+                      </a>
+                    </li>
+                    <li className="flex gap-3.5">
+                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                        <MapPin className="h-4 w-4" strokeWidth={1.65} aria-hidden />
+                      </span>
+                      <span className="landing-contact-link self-center font-medium">{c.contact.location}</span>
+                    </li>
+                    <li className="flex gap-3.5 text-[0.8125rem] leading-relaxed sm:text-[0.875rem]">
+                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                        <CalendarCheck className="h-4 w-4" strokeWidth={1.6} aria-hidden />
+                      </span>
+                      <span className="landing-contact-link self-center">{c.contact.schedule}</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </Section>
+        </section>
+
+        <footer className="landing-footer px-4 py-4 text-center text-[0.6875rem] font-medium leading-relaxed tracking-wide backdrop-blur-[10px] sm:py-5 sm:text-xs">
+          {c.footer}
+        </footer>
+      </div>
     </main>
   );
 }
-// Inline SVG icons to avoid external icon library issues on Windows installs
-function ArrowRightIcon(props: React.SVGProps<SVGSVGElement>) {
+
+export default function Page() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-      <path d="M5 12h14" />
-      <path d="M13 6l6 6-6 6" />
-    </svg>
+    <Suspense
+      fallback={
+        <main className="landing-page min-h-screen w-full overflow-x-hidden px-3 pb-3 pt-0 antialiased sm:px-5 sm:pb-5">
+          <div className="landing-glass-shell mx-auto w-full max-w-[1440px] min-h-[50vh]" />
+        </main>
+      }
+    >
+      <LandingPageContent />
+    </Suspense>
   );
 }
-
-function CheckCircleIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z" />
-      <path d="M9 12l2 2 4-4" />
-    </svg>
-  );
-}
-
-function HeartIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M11.645 20.91l-.007-.003-.022-.012a32.55 32.55 0 01-1.518-.89 52.32 52.32 0 01-4.106-2.868C3.4 15.036 1.5 12.682 1.5 9.955 1.5 7.614 3.368 5.75 5.7 5.75c1.36 0 2.693.561 3.6 1.54.907-.979 2.24-1.54 3.6-1.54 2.332 0 4.2 1.864 4.2 4.205 0 2.727-1.9 5.081-4.492 7.182a52.32 52.32 0 01-4.106 2.868 32.55 32.55 0 01-1.518.89l-.022.012-.007.003-.003.002a.75.75 0 01-.694 0l-.003-.002z" />
-    </svg>
-  );
-}
-
-function StarIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M11.48 3.5a.75.75 0 011.04 0l2.396 2.42 3.348.513a.75.75 0 01.412 1.28l-2.42 2.396.572 3.33a.75.75 0 01-1.09.79L12 12.9l-3.238 1.33a.75.75 0 01-1.09-.79l.572-3.33-2.42-2.396a.75.75 0 01.412-1.28l3.348-.513L11.48 3.5z" />
-    </svg>
-  );
-}
-
-function BoltIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
-      <path d="M13 3L4 14h6l-1 7 9-11h-6l1-7z" />
-    </svg>
-  );
-}
-
-function DocumentIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-      <path d="M7 3h6l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" />
-      <path d="M13 3v6h6" />
-      <path d="M9 13h6" />
-      <path d="M9 17h6" />
-    </svg>
-  );
-}
-
-
-function Hero() {
-  const { t } = useI18n();
-  return (
-    <div className="relative">
-      <div className="absolute inset-0 -z-10">
-        <div className="hero-animated-bg" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-br from-violet-900/50 via-fuchsia-900/30 to-indigo-900/40" />
-        <div aria-hidden className="absolute inset-0 bg-white/5" />
-        {/* No figure image on the right */}
-      </div>
-
-      <Section className="pt-24 sm:pt-28 md:pt-32 pb-16">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
-          {/* Heading + CTA */}
-          <Reveal className="md:col-span-7">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.05]">
-              {t("landing.hero.title")}
-            </h1>
-            <p className="mt-5 text-white/80 text-lg max-w-2xl">
-              {t("landing.hero.subtitle")}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/#programy" className="btn btn-primary">
-                {t("landing.hero.primaryCta")} <ArrowRightIcon className="ml-1 h-4 w-4" />
-              </Link>
-              <Link href="#dlaczego" className="btn btn-outline">
-                {t("landing.hero.secondaryCta")}
-              </Link>
-              <Link href="/treningi-dieta" className="btn btn-outline">
-                {t("landing.hero.offerCta")}
-              </Link>
-            </div>
-            <div className="mt-8 flex items-center gap-6 text-white/70">
-              <div className="flex items-center gap-2">
-                <StarIcon className="h-5 w-5 text-yellow-400" />
-                <span>{t("landing.hero.stat1")}</span>
-              </div>
-              <div className="hidden sm:flex items-center gap-2">
-                <HeartIcon className="h-5 w-5 text-rose-400" />
-                <span>{t("landing.hero.stat2")}</span>
-              </div>
-            </div>
-          </Reveal>
-          {/* Hero image */}
-          <div className="md:col-span-5 relative">
-            {/* Subtelny glow za kartą zdjęcia */}
-            <div aria-hidden className="absolute -z-10 right-4 top-6 h-56 w-56 rounded-full bg-violet-500/20 blur-3xl" />
-            <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-violet-900/30 to-fuchsia-900/20 shadow-lg photo-unify photo-overlay-warm photo-grain">
-              <Image
-                src="/photos/hero.png"
-                alt="YullFit — hero"
-                fill
-                priority
-                sizes="(min-width: 1024px) 520px, (min-width: 768px) 45vw, 90vw"
-                className="object-cover object-center"
-              />
-              <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
-            </div>
-          </div>
-        </div>
-      </Section>
-    </div>
-  );
-}
-
-function CertificateBanner() {
-  return (
-    <Section className="pt-2 pb-6">
-      <div className="rounded-2xl border border-white/10 bg-gradient-to-r from-violet-600/15 to-fuchsia-600/15 px-5 py-4 sm:px-6 sm:py-4">
-        <div className="flex flex-col gap-3 sm:gap-4">
-          {/* Tytuł wyśrodkowany */}
-          <div className="flex items-center justify-center gap-3">
-            <div className="rounded-xl bg-white/10 p-2">
-              <DocumentIcon className="h-6 w-6 text-violet-300" />
-            </div>
-            <h3 className="text-sm sm:text-base font-semibold text-center">
-              Certyfikat YullFit w pakiecie 99 €
-            </h3>
-          </div>
-
-          {/* Lista korzyści + CTA */}
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-            <div className="flex-1">
-              <ul className="text-sm sm:text-base text-white/90 list-disc list-inside space-y-1">
-                <li>Potwierdza zdobytą wiedzę z modułów</li>
-                <li>Świetny dodatek do CV/LinkedIn</li>
-                <li>PDF gotowy do pobrania i udostępnienia</li>
-              </ul>
-            </div>
-            <div className="sm:ml-auto">
-              <Link href="/konto/logowanie" className="btn btn-primary inline-flex items-center gap-2">
-                Rozpoczynam
-                <ArrowRightIcon className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-    </Section>
-  );
-}
-
-function WhyYullFit() {
-  const { t } = useI18n();
-  const items = [
-    {
-      icon: <StarIcon className="h-6 w-6 text-violet-300" />,
-      title: t("landing.why.items.simplicity.title"),
-      desc: t("landing.why.items.simplicity.desc"),
-    },
-    {
-      icon: <BoltIcon className="h-6 w-6 text-violet-300" />,
-      title: t("landing.why.items.fit.title"),
-      desc: t("landing.why.items.fit.desc"),
-    },
-    {
-      icon: <HeartIcon className="h-6 w-6 text-violet-300" />,
-      title: t("landing.why.items.relationship.title"),
-      desc: t("landing.why.items.relationship.desc"),
-    },
-  ];
-  return (
-    <Section id="dlaczego" className="py-20">
-      <Reveal>
-        <h2 className="text-3xl sm:text-4xl font-extrabold">{t("landing.why.title")}</h2>
-      </Reveal>
-      <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {items.map((it, i) => (
-          <Reveal key={it.title} delay={i * 60}>
-            <article className="rounded-3xl border border-white/10 bg-white/5 p-6 hover-lift">
-              <div className="flex items-start gap-4">
-                <div className="rounded-2xl bg-white/10 p-3">{it.icon}</div>
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold">{it.title}</h3>
-                  <p className="mt-1 text-white/75">{it.desc}</p>
-                </div>
-              </div>
-            </article>
-          </Reveal>
-        ))}
-      </div>
-    </Section>
-  );
-}
-
-function HowItWorks() {
-  const { t } = useI18n();
-  const steps = [
-    {
-      title: t("landing.how.steps.s1.title"),
-      desc: t("landing.how.steps.s1.desc"),
-    },
-    { title: t("landing.how.steps.s2.title"), desc: t("landing.how.steps.s2.desc") },
-    { title: t("landing.how.steps.s3.title"), desc: t("landing.how.steps.s3.desc") },
-  ];
-  return (
-    <Section className="py-20">
-      <Reveal>
-        <h2 className="text-3xl sm:text-4xl font-extrabold">{t("landing.how.title")}</h2>
-      </Reveal>
-      <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {steps.map((s, i) => (
-          <Reveal key={s.title} delay={i * 60}>
-            <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent p-6">
-              <div className="text-sm text-white/60">{t("landing.how.stepLabel")} {i + 1}</div>
-              <h3 className="mt-2 text-xl font-bold">{s.title}</h3>
-              <p className="mt-2 text-white/75">{s.desc}</p>
-            </div>
-          </Reveal>
-        ))}
-      </div>
-    </Section>
-  );
-}
-
-function ProgramsShowcase() {
-  const { t } = useI18n();
-  const programs = [
-    {
-      name: t("landing.programs.cards.training.name"),
-      subtitle: t("landing.programs.cards.training.subtitle"),
-      desc: t("landing.programs.cards.training.desc"),
-      price: 49,
-      badge: t("landing.programs.badge.premium"),
-      features: [
-        t("landing.programs.cards.training.features.f1"),
-        t("landing.programs.cards.training.features.f2"),
-        t("landing.programs.cards.training.features.f3"),
-        t("landing.programs.cards.training.features.f4"),
-        t("landing.programs.cards.training.features.f5"),
-      ],
-      href: "/program/indywidualny-trening",
-      image: "/images/program-premium.jpg",
-    },
-    {
-      name: t("landing.programs.cards.nutrition.name"),
-      subtitle: t("landing.programs.cards.nutrition.subtitle"),
-      desc: t("landing.programs.cards.nutrition.desc"),
-      price: 39,
-      badge: t("landing.programs.badge.standard"),
-      features: [
-        t("landing.programs.cards.nutrition.features.f1"),
-        t("landing.programs.cards.nutrition.features.f2"),
-        t("landing.programs.cards.nutrition.features.f3"),
-        t("landing.programs.cards.nutrition.features.f4"),
-        t("landing.programs.cards.nutrition.features.f5"),
-      ],
-      href: "/program/swiadome-odzywianie",
-      image: "/images/program-standard.jpg",
-    },
-  ];
-
-  return (
-    <Section id="programy" className="py-16 sm:py-20">
-      <Reveal>
-        <h2 className="mb-10 text-3xl font-extrabold sm:text-4xl text-center">{t("landing.programs.title")}</h2>
-      </Reveal>
-
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-        {programs.map((p, i) => (
-          <Reveal key={p.name} delay={i * 50}>
-            <div className={`relative overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] backdrop-blur-lg transition hover:scale-[1.02] hover:shadow-[0_0_80px_-20px_rgba(139,92,246,0.5)]`}>
-              {/* Badge Premium / Standard */}
-              <div className="absolute right-4 top-4 rounded-full bg-violet-600 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white shadow-md">
-                {p.badge}
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2">
-                <div className="p-6 sm:p-8">
-                  <h3 className="text-2xl font-extrabold">{p.name}</h3>
-                  <p className="mt-1 text-lg text-violet-300">{p.subtitle}</p>
-                  <p className="mt-3 text-white/70">{p.desc}</p>
-
-                  <ul className="mt-6 space-y-2 text-white/80">
-                    {p.features.slice(0, 3).map((f) => (
-                      <li key={f} className="flex items-start gap-2">
-                        <CheckCircleIcon className="mt-0.5 h-4 w-4 text-violet-300" />
-                        <span>{f}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div className="mt-6 text-3xl font-extrabold">
-                    €{p.price}{" "}
-                    <span className="text-sm font-medium text-white/60">{t("landing.programs.priceSuffix")}</span>
-                  </div>
-
-                  <Link
-                    href={p.href}
-                    className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-violet-600 px-6 py-3 font-semibold shadow-lg shadow-violet-600/30 transition hover:bg-violet-500"
-                  >
-                    {t("landing.programs.detailsCta")}
-                  </Link>
-                </div>
-
-                {/* Obrazek po prawej */}
-                {i === 0 ? (
-                  <div className="relative hidden md:block min-h-60 bg-gradient-to-br from-violet-900/30 to-fuchsia-900/30">
-                    <Image src={'/photos/zdjęcie na stronę główną.png'} alt={p.name} fill className="object-cover" sizes="(min-width: 1024px) 520px, 90vw" />
-                  </div>
-                ) : (
-                  <div className="relative hidden md:block min-h-60">
-                    <div className="grid grid-cols-2 gap-2 h-full p-2">
-                      <div className="relative min-h-60 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-violet-900/30 to-fuchsia-900/30">
-                        <Image src={'/photos/sałatka.png'} alt="Sałatka — zdrowe odżywianie" fill className="object-cover" sizes="(min-width: 1024px) 260px, 45vw" />
-                      </div>
-                      <div className="relative min-h-60 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-violet-900/30 to-fuchsia-900/30">
-                        <Image src={'/photos/obiad.png'} alt="Zdrowy obiad — zdrowe odżywianie" fill className="object-cover" sizes="(min-width: 1024px) 260px, 45vw" />
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
-          </Reveal>
-        ))}
-      </div>
-    </Section>
-  );
-}
-
-function BlogTeasers() {
-  const { t } = useI18n();
-  const posts = [
-    { title: t("landing.blog.posts.p1"), href: "/motywacja" },
-    { title: t("landing.blog.posts.p2"), href: "/przepisy" },
-    { title: t("landing.blog.posts.p3"), href: "/motywacja" },
-  ];
-  return (
-    <Section className="py-20">
-      <Reveal>
-        <h2 className="text-3xl sm:text-4xl font-extrabold">{t("landing.blog.title")}</h2>
-      </Reveal>
-      <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-        {posts.map((p, i) => (
-          <Reveal key={p.title} delay={i * 50}>
-            <article className="rounded-3xl border border-white/10 bg-white/5 p-6">
-              <h3 className="text-xl font-bold">{p.title}</h3>
-              <Link href={p.href} className="mt-3 inline-flex items-center gap-1 link-underline">
-                {t("landing.blog.read")} <ArrowRightIcon className="h-4 w-4" />
-              </Link>
-            </article>
-          </Reveal>
-        ))}
-      </div>
-    </Section>
-  );
-}
-
-function CommunityCTA() {
-  const { t } = useI18n();
-  return (
-    <Section className="py-24">
-      <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-violet-600/20 to-fuchsia-600/20 p-8">
-        <div aria-hidden className="absolute -z-10 right-10 top-10 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
-        <h3 className="text-2xl sm:text-3xl font-extrabold reveal-start reveal-in">{t("landing.community.title")}</h3>
-        <p className="mt-2 max-w-2xl text-white/80 reveal-start reveal-in" style={{ transition: "opacity 600ms ease-out 40ms, transform 600ms ease-out 40ms" }}>
-          {t("landing.community.desc")}
-        </p>
-        <form className="mt-6 grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3 reveal-start reveal-in" style={{ transition: "opacity 600ms ease-out 80ms, transform 600ms ease-out 80ms" }}>
-          <input
-            aria-label="Email"
-            type="email"
-            placeholder={t("landing.community.emailPlaceholder")}
-            className="rounded-full border border-white/20 bg-black/20 px-4 py-3 outline-none"
-          />
-          <button type="submit" className="btn btn-primary">{t("landing.community.submit")}</button>
-        </form>
-      </div>
-    </Section>
-  );
-}
-
-// Footer moved to shared component
-
-function AnimatedBackdrop() {
-  return (
-    <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-      <div className="absolute -top-24 right-32 h-[28rem] w-[28rem] rounded-full bg-[#7e3ff2]/20 blur-3xl" />
-      <div className="absolute top-1/3 left-[-6rem] h-[24rem] w-[24rem] rounded-full bg-fuchsia-500/10 blur-[100px]" />
-    </div>
-  );
-}
-
-

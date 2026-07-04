@@ -5,6 +5,9 @@
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { Leaf } from 'lucide-react';
+import { getLandingCopy } from '@/lib/landing-copy';
+import { landingHref, LANDING_LANGS, parseLandingLang } from '@/lib/landing-locale';
 import { SupportedLanguage, useI18n } from '@/lib/i18n';
 
 
@@ -16,6 +19,55 @@ const links = [
   { href: '/kontakt', key: 'nav.links.collaboration' },
 ];
 
+/** Minimalna nawigacja tylko dla strony głównej (jasny layout landing). */
+function HomeLandingNav() {
+  const searchParams = useSearchParams();
+  const lang = parseLandingLang(searchParams.get('lang'));
+  const c = getLandingCopy(lang);
+
+  return (
+    <header className="landing-nav">
+      <div className="landing-nav__inner">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+          <Link href={landingHref(lang)} className="landing-nav__brand flex items-center gap-2 transition hover:opacity-90">
+            <span className="landing-nav__logo-icon flex h-8 w-8 items-center justify-center rounded-full sm:h-9 sm:w-9">
+              <Leaf className="h-4 w-4 sm:h-[1.125rem] sm:w-[1.125rem]" strokeWidth={1.75} aria-hidden />
+            </span>
+            <span className="landing-nav__brand-name text-[0.95rem] font-bold tracking-tight sm:text-base">YullFit</span>
+          </Link>
+          <div className="landing-nav__langs flex items-center gap-0.5 rounded-full p-0.5" role="group" aria-label="Language">
+            {LANDING_LANGS.map((code) => {
+              const active = lang === code;
+              return (
+                <Link
+                  key={code}
+                  href={code === 'pl' ? '/' : `/?lang=${code}`}
+                  scroll={false}
+                  className={`landing-nav__lang rounded-full px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-wide transition sm:px-2.5 sm:text-xs ${
+                    active ? 'landing-nav__lang--active' : 'hover:bg-[rgba(255,255,255,0.1)]'
+                  }`}
+                >
+                  <span className={active ? 'text-white' : 'text-[rgba(255,255,255,0.75)]'}>{code}</span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+        <nav className="flex items-center gap-2 sm:gap-4">
+          <Link href={landingHref(lang, 'pakiety')} className="landing-nav__link text-sm font-medium transition">
+            {c.nav.pricing}
+          </Link>
+          <Link
+            href={landingHref(lang, 'kontakt')}
+            className="landing-nav__cta inline-flex shrink-0 items-center justify-center rounded-full px-3.5 py-2 text-xs font-semibold sm:px-5 sm:text-sm"
+          >
+            {c.nav.book}
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}
 
 export default function Nav() {
   const pathname = usePathname();
@@ -52,6 +104,11 @@ export default function Nav() {
       }
     })();
   }, [pathname, open]);
+
+  if (pathname === '/') {
+    return <HomeLandingNav />;
+  }
+
   return (
     <header className="sticky top-0 z-50">
       <div className="mx-auto mt-6 max-w-6xl px-6">

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <!-- Rytm dnia — łuk dnia i delikatne „okna” czasu -->
+  <path
+    fill="none"
+    stroke="#6d8060"
+    stroke-width="1.15"
+    stroke-linecap="round"
+    d="M10 32c4-8 10-12 14-12s10 4 14 12"
+  />
+  <rect x="13" y="16" width="8" height="10" rx="2.5" fill="rgba(143, 167, 122, 0.1)" stroke="#6d8060" stroke-width="1.05" />
+  <rect x="20" y="20" width="8" height="10" rx="2.5" fill="rgba(143, 167, 122, 0.14)" stroke="#6d8060" stroke-width="1.05" />
+  <rect x="27" y="18" width="8" height="10" rx="2.5" fill="rgba(143, 167, 122, 0.08)" stroke="#6d8060" stroke-width="1.05" />
+  <circle cx="24" cy="11" r="2.5" fill="rgba(232, 227, 216, 0.9)" stroke="#8fa77a" stroke-width="1" />
+</svg>
