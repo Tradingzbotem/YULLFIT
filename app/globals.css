@@ -344,8 +344,19 @@ select optgroup {
   --landing-card-muted: rgba(255, 255, 255, 0.78);
   --landing-card-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
   position: relative;
+  isolation: isolate;
   width: 100%;
   min-height: 100vh;
+  background-color: transparent;
+}
+
+/* Fixed pseudo-layer — mobile browsers ignore background-attachment: fixed on the element itself */
+.landing-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
   background-color: #b5b3b1;
   background-image:
     linear-gradient(rgba(10, 12, 9, 0.28), rgba(10, 12, 9, 0.38)),
@@ -353,7 +364,6 @@ select optgroup {
   background-size: auto 100vh;
   background-position: center top;
   background-repeat: no-repeat;
-  background-attachment: fixed;
 }
 
 html:has(.landing-page) body {
@@ -365,15 +375,17 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
 }
 
 @media (max-width: 768px) {
-  .landing-page {
+  .landing-page::before {
     background-size: cover;
     background-position: center top;
-    background-attachment: scroll;
   }
 }
 
 /* Transparent page shell */
 .landing-glass-shell {
+  position: relative;
+  z-index: 1;
+  overflow-x: hidden;
   background: transparent;
   border: none;
   box-shadow: none;
@@ -654,8 +666,25 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
   color: var(--landing-card-text);
 }
 
-.landing-help-card-sm p {
-  color: var(--landing-card-muted);
+#pakiety .landing-help-card-sm,
+#pakiety .landing-package-note {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+#pakiety .landing-help-card-sm span,
+#pakiety .landing-package-note h3,
+#pakiety .landing-package-note p,
+#pakiety .landing-pricing-subtext,
+#pakiety .landing-package-item {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+#pakiety .landing-package-unit {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+#pakiety .landing-package-check {
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .landing-help-card-sm .landing-help-icon {
@@ -747,7 +776,8 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
 }
 
 .landing-package-card .landing-package-tagline,
-.landing-package-card .landing-package-item {
+.landing-package-card .landing-package-item,
+.landing-package-card .landing-package-unit {
   color: var(--landing-card-muted);
 }
 
@@ -807,8 +837,13 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
   box-shadow: var(--landing-card-shadow);
 }
 
-.landing-package-note p {
-  color: var(--landing-card-muted);
+.landing-package-note p,
+.landing-package-note h3 {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.landing-pricing-subtext {
+  color: rgba(255, 255, 255, 0.92);
 }
 
 /* Sekcja „Zrób pierwszy krok” */
@@ -891,6 +926,27 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
 
 .landing-contact-link:hover {
   color: #484a46;
+}
+
+.landing-whatsapp-icon {
+  color: #25d366;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  animation: landing-whatsapp-pulse 2.4s ease-in-out infinite;
+}
+
+.landing-whatsapp-icon:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 0 4px rgba(37, 211, 102, 0.18);
+}
+
+@keyframes landing-whatsapp-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(37, 211, 102, 0);
+  }
 }
 
 /* Landing nav — overlay na zdjęciu */
@@ -1227,6 +1283,10 @@ html:has(.landing-page) body > div[aria-hidden="true"] {
   }
 
   .landing-section-decor::after {
+    animation: none !important;
+  }
+
+  .landing-whatsapp-icon {
     animation: none !important;
   }
 

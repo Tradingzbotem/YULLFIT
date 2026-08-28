@@ -11,22 +11,111 @@ import {
   CalendarCheck,
   Check,
   ChevronDown,
+  Clock,
   Dumbbell,
   Heart,
   Leaf,
+  Instagram,
   Mail,
   MapPin,
-  Phone,
+  MessageCircle,
+  TriangleAlert,
   User,
+  UserPlus,
   Users,
+  Utensils,
 } from "lucide-react";
-import { getLandingCopy } from "@/lib/landing-copy";
-import { landingHref, parseLandingLang } from "@/lib/landing-locale";
+import { getLandingCopy, type LandingPackage } from "@/lib/landing-copy";
+import { landingHref, parseLandingLang, type LandingLang } from "@/lib/landing-locale";
 
 const sectionPad = "w-full px-4 sm:px-6 lg:px-8";
-const textMuted = "text-[#5a645c]";
+const textMuted = "text-white/75";
 
-const helpIcons = [Dumbbell, Users, Leaf, Heart, CalendarCheck, User] as const;
+const helpIcons = [Dumbbell, Users, Leaf, Heart, UserPlus, User] as const;
+const inclusionIcons = [Utensils, MessageCircle, Heart] as const;
+const ruleIcons = [Clock, User, CalendarCheck, TriangleAlert] as const;
+
+function EmphasizedText({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.startsWith("**") && part.endsWith("**") ? (
+          <strong key={i} className="font-semibold text-white">
+            {part.slice(2, -2)}
+          </strong>
+        ) : (
+          <span key={i}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}
+
+function PricingPackGrid({
+  packs,
+  badge,
+  featuredIndex,
+  lang,
+}: {
+  packs: [LandingPackage, LandingPackage, LandingPackage];
+  badge?: string;
+  featuredIndex?: number;
+  lang: LandingLang;
+}) {
+  return (
+    <div className="mt-6 grid items-stretch gap-5 lg:grid-cols-3 lg:gap-6">
+      {packs.map((p, idx) => {
+        const featured = idx === featuredIndex;
+        return (
+          <article
+            key={p.name}
+            className={`landing-package-card relative flex flex-col rounded-[26px] px-6 pb-7 pt-11 sm:px-7 sm:pb-8 sm:pt-12 ${
+              featured
+                ? "landing-package-featured border transition-shadow duration-300 lg:-translate-y-1 lg:scale-[1.02] lg:hover:shadow-[0_20px_44px_-12px_rgba(0,0,0,0.28)]"
+                : "landing-card-tilt py-9 transition-[box-shadow,transform,border-color] duration-300 sm:py-10"
+            } `}
+          >
+            {featured && badge ? (
+              <span className="landing-package-badge absolute left-1/2 top-0 z-[1] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-3.5 py-1 text-[0.65rem] font-medium tracking-wide backdrop-blur-sm">
+                {badge}
+              </span>
+            ) : null}
+            <h3 className="landing-package-name text-[0.78rem] font-semibold uppercase tracking-[0.12em]">{p.name}</h3>
+            <p className="landing-package-price mt-4 text-xl font-semibold tracking-tight">{p.price}</p>
+            <p className="landing-package-unit mt-1.5 text-[0.75rem] font-medium tracking-wide">{p.unit}</p>
+            <ul className="landing-package-list mt-5 flex flex-1 flex-col gap-2.5 border-t pt-5">
+              {p.items.map((item) => (
+                <li key={item} className="landing-package-item flex items-start gap-2.5 text-[0.8125rem] leading-snug">
+                  <span className="landing-package-check mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full">
+                    <Check className="h-2.5 w-2.5" strokeWidth={2.6} aria-hidden />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href={landingHref(lang, "kontakt")}
+              className={`mt-6 inline-flex min-h-[46px] w-full items-center justify-center rounded-full py-3 text-[0.8125rem] font-semibold sm:text-[0.84375rem] ${
+                featured ? "landing-btn-primary text-white" : "landing-package-btn-ghost"
+              }`}
+            >
+              {p.cta}
+            </Link>
+          </article>
+        );
+      })}
+    </div>
+  );
+}
+
+function WhatsAppIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.881 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  );
+}
 
 /** Ikony sekcji „Dla kogo” — inline SVG (ostre na każdym DPI, bez zależności od plików / Image). */
 function ForWhoCardIcon({ index }: { index: number }) {
@@ -212,7 +301,7 @@ function LandingPageContent() {
   const c = getLandingCopy(lang);
 
   return (
-    <main className="landing-page min-h-screen w-full overflow-x-hidden px-3 pb-3 pt-0 text-[#2a302c] antialiased sm:px-5 sm:pb-5">
+    <main className="landing-page min-h-screen w-full px-3 pb-3 pt-0 antialiased sm:px-5 sm:pb-5">
       <div className="landing-glass-shell mx-auto w-full max-w-[1440px]">
         {/* Hero */}
         <section className={`${sectionPad} scroll-mt-24 p-0`}>
@@ -387,7 +476,11 @@ function LandingPageContent() {
                 <div className="landing-about-text-panel flex min-w-0 flex-col justify-center gap-5">
                   <p className="landing-about-eyebrow text-[0.8125rem] font-medium tracking-wide">{c.about.eyebrow}</p>
                   <h2 className="landing-about-title text-[1.4rem] font-semibold tracking-tight sm:text-[1.55rem]">{c.about.sectionTitle}</h2>
-                  <p className="landing-about-body landing-prose-measure max-w-xl text-[0.96875rem] leading-[1.75] sm:text-[1.05rem]">{c.about.body}</p>
+                  <div className="landing-about-body landing-prose-measure flex max-w-xl flex-col gap-3 text-[0.96875rem] leading-[1.75] sm:text-[1.05rem]">
+                    {c.about.body.map((p) => (
+                      <p key={p}>{p}</p>
+                    ))}
+                  </div>
                   <div className="flex flex-wrap gap-2.5 pt-1">
                     {c.about.highlights.map((b) => (
                       <span
@@ -433,7 +526,7 @@ function LandingPageContent() {
           </Section>
         </section>
 
-        {/* Formy współpracy */}
+        {/* Cennik */}
         <section
           id="pakiety"
           className="landing-reveal landing-section-decor landing-section-surface scroll-mt-24 border-t py-12 md:py-[3.75rem]"
@@ -442,52 +535,126 @@ function LandingPageContent() {
             <SectionHeading label={c.packages.sectionLabel} subtitle={c.packages.subtitle}>
               {c.packages.sectionTitle}
             </SectionHeading>
-            <div className="mt-2 grid items-stretch gap-5 lg:grid-cols-3 lg:gap-6">
-              {c.packages.packs.map((p, idx) => {
-                const featured = idx === 1;
+
+            <div className="mx-auto max-w-[920px]">
+              <h3 className="landing-package-name text-center text-[0.8125rem] font-semibold uppercase tracking-[0.14em]">
+                {c.packages.personalTitle}
+              </h3>
+
+              <div className="landing-package-note mx-auto mt-4 flex max-w-md flex-col items-center rounded-[20px] border px-5 py-4 text-center sm:px-6 sm:py-5">
+                <p className="landing-pricing-subtext text-[0.75rem] font-medium uppercase tracking-[0.1em] text-white/90">
+                  {c.packages.singleSession.label}
+                </p>
+                <p className="landing-package-price mt-1 text-2xl font-semibold tracking-tight">
+                  {c.packages.singleSession.price}
+                </p>
+                <p className="landing-pricing-subtext mt-2 max-w-xs text-[0.8125rem] leading-relaxed text-white/90">
+                  {c.packages.singleSession.note}
+                </p>
+              </div>
+
+              <div className="mt-8 text-center">
+                <p className="landing-package-name text-[0.8125rem] font-semibold uppercase tracking-[0.14em]">
+                  {c.packages.subscriptionsLabel}
+                </p>
+                <p className="landing-pricing-subtext mt-2 text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">
+                  {c.packages.validityNote}
+                </p>
+              </div>
+            </div>
+
+            <PricingPackGrid packs={c.packages.packs} badge={c.packages.badge} featuredIndex={1} lang={lang} />
+
+            <div className="mx-auto mt-14 max-w-[920px]">
+              <h3 className="landing-package-name text-center text-[0.8125rem] font-semibold uppercase tracking-[0.14em]">
+                {c.packages.pair.title}
+              </h3>
+              <p className="landing-pricing-subtext mx-auto mt-2 max-w-lg text-center text-[0.9375rem] leading-relaxed text-white/90 sm:text-base">
+                {c.packages.pair.slogan}
+              </p>
+
+              <div className="landing-package-note mx-auto mt-5 flex max-w-md flex-col items-center rounded-[20px] border px-5 py-4 text-center sm:px-6 sm:py-5">
+                <p className="landing-pricing-subtext text-[0.75rem] font-medium uppercase tracking-[0.1em] text-white/90">
+                  {c.packages.pair.singleSession.label}
+                </p>
+                <p className="landing-package-price mt-1 text-2xl font-semibold tracking-tight">
+                  {c.packages.pair.singleSession.price}
+                </p>
+                <p className="landing-pricing-subtext mt-2 max-w-xs text-[0.8125rem] leading-relaxed text-white/90">
+                  {c.packages.pair.singleSession.note}
+                </p>
+              </div>
+
+              <div className="mt-8 text-center">
+                <p className="landing-package-name text-[0.8125rem] font-semibold uppercase tracking-[0.14em]">
+                  {c.packages.pair.subscriptionsLabel}
+                </p>
+                <p className="landing-pricing-subtext mt-2 text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">
+                  {c.packages.pair.validityNote}
+                </p>
+                <p className="landing-pricing-subtext mx-auto mt-3 max-w-xl text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">
+                  {c.packages.pair.tagline}
+                </p>
+              </div>
+            </div>
+
+            <PricingPackGrid packs={c.packages.pair.packs} lang={lang} />
+
+            <ul className="mx-auto mt-8 grid max-w-[920px] gap-3 sm:grid-cols-3 sm:gap-4">
+              {c.packages.inclusions.map((line, i) => {
+                const Ico = inclusionIcons[i];
                 return (
-                  <article
-                    key={p.name}
-                    className={`landing-package-card relative flex flex-col rounded-[26px] px-6 pb-7 pt-11 sm:px-7 sm:pb-8 sm:pt-12 ${
-                      featured
-                        ? "landing-package-featured border transition-shadow duration-300 lg:-translate-y-1 lg:scale-[1.02] lg:hover:shadow-[0_20px_44px_-12px_rgba(0,0,0,0.28)]"
-                        : "landing-card-tilt py-9 transition-[box-shadow,transform,border-color] duration-300 sm:py-10"
-                    } `}
+                  <li
+                    key={line}
+                    className="landing-help-card-sm flex items-start gap-3 rounded-[20px] border px-4 py-4 sm:px-5 sm:py-5"
                   >
-                    {featured && (
-                      <span className="landing-package-badge absolute left-1/2 top-0 z-[1] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-3.5 py-1 text-[0.65rem] font-medium tracking-wide backdrop-blur-sm">
-                        {c.packages.badge}
-                      </span>
-                    )}
-                    <h3 className="landing-package-name text-[0.78rem] font-semibold uppercase tracking-[0.12em]">{p.name}</h3>
-                    <p className="landing-package-tagline mt-2 min-h-[2.6rem] text-[0.8125rem] leading-snug sm:text-[0.84375rem]">{p.tagline}</p>
-                    <p className="landing-package-price mt-4 text-xl font-semibold tracking-tight">{p.price}</p>
-                    <ul className="landing-package-list mt-5 flex flex-1 flex-col gap-3 border-t pt-5 text-[0.84375rem] leading-relaxed">
-                      {p.items.map((line) => (
-                        <li key={line} className="flex gap-3">
-                          <span className="landing-package-check mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full">
-                            <Check className="h-2.5 w-2.5" strokeWidth={2.5} aria-hidden />
-                          </span>
-                          <span className="landing-package-item">{line}</span>
-                        </li>
-                      ))}
-                    </ul>
-                    <Link
-                      href={landingHref(lang, "kontakt")}
-                      className={`mt-7 inline-flex min-h-[46px] w-full items-center justify-center rounded-full py-3 text-[0.8125rem] font-semibold sm:text-[0.84375rem] ${
-                        featured
-                          ? "landing-btn-primary text-white"
-                          : "landing-package-btn-ghost"
-                      }`}
-                    >
-                      {p.cta}
-                    </Link>
-                  </article>
+                    <span className="landing-help-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full">
+                      <Ico className="h-4 w-4" strokeWidth={1.5} aria-hidden />
+                    </span>
+                    <span className="text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">{line}</span>
+                  </li>
                 );
               })}
+            </ul>
+
+            <div className="landing-package-note mx-auto mt-6 max-w-[920px] rounded-[20px] border px-5 py-5 sm:px-7 sm:py-6">
+              <div className="flex items-start gap-3.5">
+                <span className="landing-help-icon flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                  <Users className="h-4 w-4" strokeWidth={1.6} aria-hidden />
+                </span>
+                <div>
+                  <h3 className="text-[0.9375rem] font-semibold tracking-tight text-white">{c.packages.group.title}</h3>
+                  <p className="mt-2 text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">{c.packages.group.note}</p>
+                </div>
+              </div>
             </div>
-            <div className="landing-package-note mx-auto mt-8 max-w-2xl rounded-[20px] border px-5 py-4 text-center sm:px-6 sm:py-5">
-              <p className="text-[0.8125rem] leading-relaxed sm:text-[0.84375rem]">{c.packages.priceNote}</p>
+
+            <div className="mx-auto mt-10 max-w-[920px]">
+              <h3 className="landing-package-name text-center text-[0.8125rem] font-semibold uppercase tracking-[0.14em]">
+                {c.packages.rules.title}
+              </h3>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-4">
+                {c.packages.rules.items.map((line, i) => {
+                  const Ico = ruleIcons[i];
+                  return (
+                    <li
+                      key={line}
+                      className="landing-help-card-sm flex items-start gap-3 rounded-[20px] border px-4 py-4 sm:px-5 sm:py-5"
+                    >
+                      <span className="landing-help-icon flex h-9 w-9 shrink-0 items-center justify-center rounded-full">
+                        <Ico className="h-4 w-4" strokeWidth={1.5} aria-hidden />
+                      </span>
+                      <span className="text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">
+                        <EmphasizedText text={line} />
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            <div className="landing-package-note mx-auto mt-6 max-w-2xl rounded-[20px] border px-5 py-4 text-center sm:px-6 sm:py-5">
+              <p className="text-[0.8125rem] leading-relaxed text-white/90 sm:text-[0.84375rem]">{c.packages.priceNote}</p>
             </div>
           </Section>
         </section>
@@ -592,11 +759,18 @@ function LandingPageContent() {
                   <h3 className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em]">{c.contact.quickTitle}</h3>
                   <ul className="mt-5 space-y-5 text-[0.9375rem]">
                     <li className="flex gap-3.5">
-                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
-                        <Phone className="h-4 w-4" strokeWidth={1.65} aria-hidden />
-                      </span>
+                      <a
+                        href="https://wa.me/35795989418"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="landing-contact-icon landing-whatsapp-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
+                        aria-label="WhatsApp +357 95989418"
+                        title="WhatsApp"
+                      >
+                        <WhatsAppIcon className="h-[1.125rem] w-[1.125rem]" />
+                      </a>
                       <a href="tel:+35795989418" className="landing-contact-link self-center font-medium" title="+357 95989418">
-                        95989418
+                        +357 95989418
                       </a>
                     </li>
                     <li className="flex gap-3.5">
@@ -622,6 +796,19 @@ function LandingPageContent() {
                       </span>
                       <span className="landing-contact-link self-center">{c.contact.schedule}</span>
                     </li>
+                    <li className="flex gap-3.5">
+                      <span className="landing-contact-icon mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+                        <Instagram className="h-4 w-4" strokeWidth={1.65} aria-hidden />
+                      </span>
+                      <a
+                        href="https://www.instagram.com/yullfit_cy/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="landing-contact-link self-center font-medium"
+                      >
+                        @yullfit_cy
+                      </a>
+                    </li>
                   </ul>
                 </div>
               </div>
@@ -641,7 +828,7 @@ export default function Page() {
   return (
     <Suspense
       fallback={
-        <main className="landing-page min-h-screen w-full overflow-x-hidden px-3 pb-3 pt-0 antialiased sm:px-5 sm:pb-5">
+        <main className="landing-page min-h-screen w-full px-3 pb-3 pt-0 antialiased sm:px-5 sm:pb-5">
           <div className="landing-glass-shell mx-auto w-full max-w-[1440px] min-h-[50vh]" />
         </main>
       }
