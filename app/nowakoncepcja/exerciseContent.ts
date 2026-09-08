@@ -95,6 +95,32 @@ export const UPCOMING_TABS: UpcomingTab[] = [
   { id: 'diaphragm', label: 'Rolling the diaphragm', meta: '—' },
 ];
 
+export const EXERCISE_TITLE = 'TRX squats';
+
+export type WorkoutPlanItem =
+  | { id: string; kind: 'section'; label: string }
+  | { id: string; kind: 'subsection'; label: string }
+  | { id: string; kind: 'item'; label: string; meta?: string; active?: boolean };
+
+export const WORKOUT_PLAN: WorkoutPlanItem[] = [
+  { id: 'sec-warmup', kind: 'section', label: 'Rozgrzewka' },
+  { id: 'endurance', kind: 'item', label: ENDURANCE.machine, meta: ENDURANCE.meta },
+  { id: 'sec-activation', kind: 'section', label: ACTIVATION_COPY.title },
+  ...MUSCLE_ACTIVATION.map((move) => ({
+    id: move.id,
+    kind: 'item' as const,
+    label: move.title,
+  })),
+  { id: 'sec-target', kind: 'section', label: 'Ćwiczenia docelowe' },
+  ...UPCOMING_TABS.map((tab) => ({
+    id: tab.id,
+    kind: 'item' as const,
+    label: tab.label,
+    meta: tab.meta,
+    active: tab.id === 'trx-squats',
+  })),
+];
+
 /** Zostawione pod osobne zakładki ćwiczeń docelowych. */
 export type PhaseId = 'start' | 'down' | 'up';
 
