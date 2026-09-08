@@ -281,15 +281,17 @@ export function getSessionEmailFromCookie(input?: string | null): string | null 
 
 // Admin helpers
 export function getAdminEmails(): string[] {
-  const admins = (process.env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
-  const coaches = (process.env.COACH_EMAILS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
-  return Array.from(new Set([...admins, ...coaches]));
+  const split = (value?: string) =>
+    (value ?? '')
+      .split(/[,;]+/)
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean);
+  return Array.from(new Set([...split(process.env.ADMIN_EMAILS), ...split(process.env.COACH_EMAILS)]));
 }
 
 export function isAdminEmail(email: string | null | undefined): boolean {
   if (!email) return false;
-  const allowed = getAdminEmails();
-  return allowed.includes(email);
+  return getAdminEmails().includes(email.trim().toLowerCase());
 }
 
 

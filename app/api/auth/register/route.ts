@@ -1,9 +1,10 @@
 import { NextResponse } from 'next/server';
-import { isAdminEmail } from '@/lib/yullfit/utils';
 import { prisma } from '@/lib/prisma';
 import { DB_URL } from '@/lib/env';
-// PROD FIX: używamy bcryptjs (działa na Vercel)
-import bcrypt from 'bcryptjs';
+import { logRegisterActivity } from '@/lib/admin/activity';
+import { isLegalAccepted, LEGAL_DOCUMENTS_VERSION } from '@/lib/legal-versions';
+import { normalizePhoneInput } from '@/lib/phone';
+import { hashPassword } from '@/lib/auth/password';
 
 export const runtime = 'nodejs';
 // PROD FIX: wymuś Node runtime dla Prisma/bcrypt
@@ -18,12 +19,9 @@ type RegisterBody = {
   surname?: string;
   phone?: string;
   country?: string;
+  termsAccepted?: unknown;
+  privacyAcknowledged?: unknown;
 };
-
-// PROD FIX: używamy bcryptjs (działa na Vercel)
-async function hashPassword(password: string): Promise<string> {
-  return bcrypt.hash(password, 10);
-}
 
 async function ensureUsersTable(client: { query: (text: string, params?: unknown[]) => Promise<unknown> }) {
   const sql = `
@@ -35,9 +33,20 @@ async function ensureUsersTable(client: { query: (text: string, params?: unknown
       surname TEXT,
       phone TEXT,
       country TEXT,
-      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      terms_accepted_at TIMESTAMPTZ,
+      terms_version TEXT,
+      privacy_acknowledged_at TIMESTAMPTZ,
+      privacy_version TEXT
     );`;
   await client.query(sql);
+}
+
+async function ensureLegalAcceptanceColumns() {
+  await prisma.$executeRawUnsafe('ALTER TABLE users ADD COLUMN IF NOT EXISTS terms_accepted_at TIMESTAMPTZ');
+  await prisma.$executeRawUnsafe('ALTER TABLE users ADD COLUMN IF NOT EXISTS terms_version TEXT');
+  await prisma.$executeRawUnsafe('ALTER TABLE users ADD COLUMN IF NOT EXISTS privacy_acknowledged_at TIMESTAMPTZ');
+  await prisma.$executeRawUnsafe('ALTER TABLE users ADD COLUMN IF NOT EXISTS privacy_version TEXT');
 }
 
 async function insertUser(body: Required<Pick<RegisterBody, 'email' | 'password'>> & Omit<RegisterBody, 'email' | 'password'>) {
@@ -76,7 +85,8 @@ export async function POST(req: Request) {
     const password = body.password ?? '';
     const name = (body.name ?? '').trim();
     const surname = (body.surname ?? '').trim();
-    const phone = (body.phone ?? '').trim();
+    const phoneRaw = (body.phone ?? '').trim();
+    const phone = normalizePhoneInput(phoneRaw);
     if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
       console.error('REGISTER_ERROR', { step: 'input', email, reason: 'invalid_email', err: '' });
       return NextResponse.json({ ok: false, error: 'Nieprawidłowy email' }, { status: 400 });
@@ -93,18 +103,41 @@ export async function POST(req: Request) {
       console.error('REGISTER_ERROR', { step: 'input', email, reason: 'missing_surname', err: '' });
       return NextResponse.json({ ok: false, error: 'Nazwisko jest wymagane' }, { status: 400 });
     }
-    if (!phone) {
+    if (!phoneRaw) {
       console.error('REGISTER_ERROR', { step: 'input', email, reason: 'missing_phone', err: '' });
-      return NextResponse.json({ ok: false, error: 'Numer telefonu jest wymagany' }, { status: 400 });
+      return NextResponse.json({ ok: false, error: 'PHONE_REQUIRED' }, { status: 400 });
     }
-    if (!/^[0-9 +()\-]{6,}$/.test(phone)) {
+    if (!phone) {
       console.error('REGISTER_ERROR', { step: 'input', email, reason: 'invalid_phone', err: '' });
-      return NextResponse.json({ ok: false, error: 'Nieprawidłowy numer telefonu' }, { status: 400 });
+      return NextResponse.json({ ok: false, error: 'PHONE_INVALID' }, { status: 400 });
     }
+
+    const termsAccepted = isLegalAccepted(body.termsAccepted);
+    const privacyAcknowledged = isLegalAccepted(body.privacyAcknowledged);
+    if (!termsAccepted && !privacyAcknowledged) {
+      console.error('REGISTER_ERROR', { step: 'input', email, reason: 'legal_required', err: '' });
+      return NextResponse.json({ ok: false, error: 'LEGAL_REQUIRED' }, { status: 400 });
+    }
+    if (!termsAccepted) {
+      console.error('REGISTER_ERROR', { step: 'input', email, reason: 'terms_required', err: '' });
+      return NextResponse.json({ ok: false, error: 'TERMS_REQUIRED' }, { status: 400 });
+    }
+    if (!privacyAcknowledged) {
+      console.error('REGISTER_ERROR', { step: 'input', email, reason: 'privacy_required', err: '' });
+      return NextResponse.json({ ok: false, error: 'PRIVACY_REQUIRED' }, { status: 400 });
+    }
+
+    const acceptedAt = new Date();
+    const legalAcceptance = {
+      termsAcceptedAt: acceptedAt,
+      termsVersion: LEGAL_DOCUMENTS_VERSION,
+      privacyAcknowledgedAt: acceptedAt,
+      privacyVersion: LEGAL_DOCUMENTS_VERSION,
+    };
 
     // Jeśli brak konfiguracji DB — tryb demo jak w loginie
     if (!DB_URL && !process.env.NEON_DATABASE_URL && !process.env.POSTGRES_URL_NON_POOLING && !process.env.POSTGRES_URL) {
-      const nextDemo = isAdminEmail(email) ? '/admin' : '/konto?onboarding=1';
+      const nextDemo = '/konto';
       const resDemo = NextResponse.json({ ok: true, next: nextDemo });
       resDemo.cookies.set('session', JSON.stringify({ email }), {
         httpOnly: true,
@@ -113,6 +146,11 @@ export async function POST(req: Request) {
         maxAge: 60 * 60 * 24 * 7,
       });
       console.log('REGISTER_OK', { email, mode: 'demo' });
+      try {
+        await logRegisterActivity({ email, name: [name, surname].filter(Boolean).join(' '), phone });
+      } catch (err) {
+        console.error('[register] activity log failed', err);
+      }
       return resDemo;
     }
 
@@ -121,6 +159,11 @@ export async function POST(req: Request) {
       const { randomUUID } = await import('crypto');
       const id = typeof randomUUID === 'function' ? randomUUID() : `user_${Math.random().toString(36).slice(2)}_${Date.now()}`;
       const passwordHash = await hashPassword(password);
+      try {
+        await ensureLegalAcceptanceColumns();
+      } catch (err) {
+        console.error('[register] ensure legal columns failed', err);
+      }
       await prisma.user.create({
         data: {
           id,
@@ -130,6 +173,7 @@ export async function POST(req: Request) {
           surname: surname || null,
           phone: phone || null,
           country: (body.country ?? null) || null,
+          ...legalAcceptance,
         },
       });
     } catch (e: any) {
@@ -142,7 +186,7 @@ export async function POST(req: Request) {
       console.error('REGISTER_ERROR', { step: 'db', email, reason: unreachable ? 'db_unreachable' : 'db_error', err: message });
       if (unreachable) {
         // LOGIN HOTFIX: fallback to demo session if DB is unreachable
-        const nextDemo = isAdminEmail(email) ? '/admin' : '/konto?onboarding=1';
+        const nextDemo = '/konto';
         const resDemo = NextResponse.json({ ok: true, next: nextDemo });
         resDemo.cookies.set('session', JSON.stringify({ email }), {
           httpOnly: true,
@@ -151,12 +195,17 @@ export async function POST(req: Request) {
           maxAge: 60 * 60 * 24 * 7,
         });
         console.log('REGISTER_OK', { email, mode: 'demo_db_unreachable' });
+        try {
+          await logRegisterActivity({ email, name: [name, surname].filter(Boolean).join(' '), phone });
+        } catch (err) {
+          console.error('[register] activity log failed', err);
+        }
         return resDemo;
       }
       return NextResponse.json({ ok: false, error: 'REGISTER_500' }, { status: 500 });
     }
 
-    const next = isAdminEmail(email) ? '/admin' : '/konto?onboarding=1';
+    const next = '/konto';
     const res = NextResponse.json({ ok: true, next });
     res.cookies.set('session', JSON.stringify({ email }), {
       httpOnly: true,
@@ -165,6 +214,11 @@ export async function POST(req: Request) {
       maxAge: 60 * 60 * 24 * 7,
     });
     console.log('REGISTER_OK', { email });
+    try {
+      await logRegisterActivity({ email, name: [name, surname].filter(Boolean).join(' '), phone });
+    } catch (err) {
+      console.error('[register] activity log failed', err);
+    }
     return res;
   } catch (e: any) {
     console.error('REGISTER_ERROR', { step: 'unknown', email: undefined, reason: 'exception', err: String(e?.message || e) });

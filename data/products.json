@@ -50,7 +50,7 @@
     "sugar": 1
   },
   {
-    "name": "Płatki owsiane",
+    "name": "Płatki owsiane (suche)",
     "calories": 379,
     "protein": 13,
     "carbs": 67,
@@ -71,7 +71,9 @@
     "protein": 13,
     "carbs": 41,
     "fat": 4,
-    "sugar": 6
+    "sugar": 6,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 35
   },
   {
     "name": "Twaróg chudy",
@@ -239,7 +241,9 @@
     "protein": 0.3,
     "carbs": 14,
     "fat": 0.2,
-    "sugar": 10
+    "sugar": 10,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 180
   },
   {
     "name": "Banan",
@@ -247,7 +251,9 @@
     "protein": 1.1,
     "carbs": 23,
     "fat": 0.3,
-    "sugar": 12
+    "sugar": 12,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 118
   },
   {
     "name": "Pomarańcza",
@@ -898,5 +904,433 @@
     "carbs": 0,
     "fat": 0,
     "sugar": 0
+  },
+  {
+    "name": "Makaron (gotowany)",
+    "calories": 131,
+    "protein": 5,
+    "carbs": 25,
+    "fat": 1.1,
+    "sugar": 0.6
+  },
+  {
+    "name": "Komosa ryżowa (quinoa, gotowana)",
+    "calories": 120,
+    "protein": 4.4,
+    "carbs": 21,
+    "fat": 1.9,
+    "sugar": 0.9
+  },
+  {
+    "name": "Kasza gryczana (gotowana)",
+    "calories": 92,
+    "protein": 3.4,
+    "carbs": 20,
+    "fat": 0.6,
+    "sugar": 0.9
+  },
+  {
+    "name": "Kasza jaglana (sucha)",
+    "calories": 378,
+    "protein": 11,
+    "carbs": 73,
+    "fat": 4.2,
+    "sugar": 1.5
+  },
+  {
+    "name": "Kasza jaglana (gotowana)",
+    "calories": 119,
+    "protein": 3.5,
+    "carbs": 23,
+    "fat": 1,
+    "sugar": 0.1
+  },
+  {
+    "name": "Kasza jęczmienna (sucha)",
+    "calories": 354,
+    "protein": 10,
+    "carbs": 73,
+    "fat": 2.3,
+    "sugar": 0.8
+  },
+  {
+    "name": "Hummus",
+    "calories": 166,
+    "protein": 8,
+    "carbs": 14,
+    "fat": 10,
+    "sugar": 0.3
+  },
+  {
+    "name": "Masło extra",
+    "calories": 749,
+    "protein": 0.7,
+    "carbs": 0.6,
+    "fat": 83,
+    "sugar": 0.6
+  },
+  {
+    "name": "Miód",
+    "calories": 304,
+    "protein": 0.3,
+    "carbs": 82,
+    "fat": 0,
+    "sugar": 82
+  },
+  {
+    "name": "Czekolada gorzka 70%",
+    "calories": 598,
+    "protein": 7.8,
+    "carbs": 46,
+    "fat": 43,
+    "sugar": 24
+  },
+  {
+    "name": "Czekolada mleczna",
+    "calories": 535,
+    "protein": 7.6,
+    "carbs": 59,
+    "fat": 30,
+    "sugar": 52
+  },
+  {
+    "name": "Udo z kurczaka (bez skóry)",
+    "calories": 177,
+    "protein": 24,
+    "carbs": 0,
+    "fat": 8.2,
+    "sugar": 0
+  },
+  {
+    "name": "Białko jajka",
+    "calories": 52,
+    "protein": 11,
+    "carbs": 0.7,
+    "fat": 0.2,
+    "sugar": 0.7,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 33
+  },
+  {
+    "name": "Żółtko jajka",
+    "calories": 322,
+    "protein": 16,
+    "carbs": 3.6,
+    "fat": 27,
+    "sugar": 0.6,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 17
+  },
+  {
+    "name": "Skyr naturalny",
+    "calories": 63,
+    "protein": 11,
+    "carbs": 4,
+    "fat": 0.2,
+    "sugar": 4
+  },
+  {
+    "name": "Jogurt grecki 0%",
+    "calories": 59,
+    "protein": 10,
+    "carbs": 3.6,
+    "fat": 0.4,
+    "sugar": 3.6
+  },
+  {
+    "name": "Jogurt grecki 5%",
+    "calories": 97,
+    "protein": 9,
+    "carbs": 3.8,
+    "fat": 5,
+    "sugar": 3.8
+  },
+  {
+    "name": "Kefir 2%",
+    "calories": 51,
+    "protein": 3.4,
+    "carbs": 4.5,
+    "fat": 2,
+    "sugar": 4.5
+  },
+  {
+    "name": "Śmietana 18%",
+    "calories": 186,
+    "protein": 2.5,
+    "carbs": 3.6,
+    "fat": 18,
+    "sugar": 3.6
+  },
+  {
+    "name": "Śmietana 30%",
+    "calories": 292,
+    "protein": 2.2,
+    "carbs": 3,
+    "fat": 30,
+    "sugar": 3
+  },
+  {
+    "name": "Majonez",
+    "calories": 680,
+    "protein": 1,
+    "carbs": 0.6,
+    "fat": 75,
+    "sugar": 0.6
+  },
+  {
+    "name": "Ketchup",
+    "calories": 112,
+    "protein": 1.3,
+    "carbs": 26,
+    "fat": 0.2,
+    "sugar": 22
+  },
+  {
+    "name": "Musli z bakaliami",
+    "calories": 389,
+    "protein": 9,
+    "carbs": 66,
+    "fat": 9,
+    "sugar": 18
+  },
+  {
+    "name": "Chleb tostowy",
+    "calories": 265,
+    "protein": 8,
+    "carbs": 49,
+    "fat": 3.5,
+    "sugar": 5,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 28
+  },
+  {
+    "name": "Tortilla pszenna",
+    "calories": 312,
+    "protein": 8,
+    "carbs": 51,
+    "fat": 8,
+    "sugar": 2,
+    "defaultUnit": "szt",
+    "gramsPerPiece": 60
+  },
+  {
+    "name": "Olej rzepakowy",
+    "calories": 884,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 100,
+    "sugar": 0,
+    "defaultUnit": "ml",
+    "density": 0.92
+  },
+  {
+    "name": "Olej kokosowy",
+    "calories": 862,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 100,
+    "sugar": 0,
+    "defaultUnit": "ml",
+    "density": 0.92
+  },
+  {
+    "name": "Cukier biały",
+    "calories": 400,
+    "protein": 0,
+    "carbs": 100,
+    "fat": 0,
+    "sugar": 100
+  },
+  {
+    "name": "Mąka pszenna",
+    "calories": 364,
+    "protein": 10,
+    "carbs": 76,
+    "fat": 1,
+    "sugar": 0.3
+  },
+  {
+    "name": "Mąka pełnoziarnista",
+    "calories": 340,
+    "protein": 13,
+    "carbs": 72,
+    "fat": 2.5,
+    "sugar": 0.4
+  },
+  {
+    "name": "Orzechy laskowe",
+    "calories": 628,
+    "protein": 15,
+    "carbs": 17,
+    "fat": 61,
+    "sugar": 4.3
+  },
+  {
+    "name": "Pestki dyni",
+    "calories": 559,
+    "protein": 30,
+    "carbs": 10,
+    "fat": 49,
+    "sugar": 1.4
+  },
+  {
+    "name": "Słonecznik (pestki)",
+    "calories": 584,
+    "protein": 21,
+    "carbs": 20,
+    "fat": 51,
+    "sugar": 2.6
+  },
+  {
+    "name": "Sezam",
+    "calories": 573,
+    "protein": 18,
+    "carbs": 23,
+    "fat": 50,
+    "sugar": 0.3
+  },
+  {
+    "name": "Dżem truskawkowy",
+    "calories": 246,
+    "protein": 0.4,
+    "carbs": 61,
+    "fat": 0.1,
+    "sugar": 48
+  },
+  {
+    "name": "Kakao 16% tłuszczu",
+    "calories": 366,
+    "protein": 20,
+    "carbs": 14,
+    "fat": 16,
+    "sugar": 0.5
+  },
+  {
+    "name": "Dorsz",
+    "calories": 82,
+    "protein": 18,
+    "carbs": 0,
+    "fat": 0.7,
+    "sugar": 0
+  },
+  {
+    "name": "Mintaj",
+    "calories": 73,
+    "protein": 16,
+    "carbs": 0,
+    "fat": 0.8,
+    "sugar": 0
+  },
+  {
+    "name": "Krewetki",
+    "calories": 99,
+    "protein": 24,
+    "carbs": 0.2,
+    "fat": 0.3,
+    "sugar": 0
+  },
+  {
+    "name": "Szynka gotowana",
+    "calories": 145,
+    "protein": 18,
+    "carbs": 1.5,
+    "fat": 8,
+    "sugar": 1.5
+  },
+  {
+    "name": "Mozzarella",
+    "calories": 280,
+    "protein": 18,
+    "carbs": 3,
+    "fat": 22,
+    "sugar": 1
+  },
+  {
+    "name": "Parmezan",
+    "calories": 431,
+    "protein": 38,
+    "carbs": 4.1,
+    "fat": 29,
+    "sugar": 0.9
+  },
+  {
+    "name": "Twaróg półtłusty",
+    "calories": 132,
+    "protein": 16,
+    "carbs": 3.5,
+    "fat": 6,
+    "sugar": 3.5
+  },
+  {
+    "name": "Twaróg tłusty",
+    "calories": 175,
+    "protein": 15,
+    "carbs": 3,
+    "fat": 12,
+    "sugar": 3
+  },
+  {
+    "name": "Mleko 3,2%",
+    "calories": 61,
+    "protein": 3.2,
+    "carbs": 4.7,
+    "fat": 3.2,
+    "sugar": 4.7
+  },
+  {
+    "name": "Mleko 0,5%",
+    "calories": 35,
+    "protein": 3.4,
+    "carbs": 5,
+    "fat": 0.5,
+    "sugar": 5
+  },
+  {
+    "name": "Napój owsiany",
+    "calories": 46,
+    "protein": 1,
+    "carbs": 6.7,
+    "fat": 1.5,
+    "sugar": 4.1
+  },
+  {
+    "name": "Napój migdałowy",
+    "calories": 24,
+    "protein": 0.6,
+    "carbs": 3,
+    "fat": 1.1,
+    "sugar": 2.5
+  },
+  {
+    "name": "Mleko sojowe",
+    "calories": 43,
+    "protein": 3.3,
+    "carbs": 3.6,
+    "fat": 1.8,
+    "sugar": 2.5
+  },
+  {
+    "name": "Rodzynki",
+    "calories": 299,
+    "protein": 3.1,
+    "carbs": 79,
+    "fat": 0.5,
+    "sugar": 59
+  },
+  {
+    "name": "Daktyle suszone",
+    "calories": 282,
+    "protein": 2.5,
+    "carbs": 75,
+    "fat": 0.4,
+    "sugar": 63
+  },
+  {
+    "name": "Tahini",
+    "calories": 595,
+    "protein": 17,
+    "carbs": 21,
+    "fat": 54,
+    "sugar": 0.5
   }
 ]

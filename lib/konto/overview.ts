@@ -1,4 +1,5 @@
 import { listEntries } from '@/lib/db';
+import { kcalFromFoodPayload } from '@/lib/foods/diary';
 
 export type Overview = {
   sleepAvgMin7d: number;
@@ -23,7 +24,7 @@ export async function getOverview(userId: string): Promise<Overview> {
 
   const [sleep, foods, water, measures, goals] = await Promise.all([
     listEntries<{ durationMin: number; rating: number }>(userId, 'sleep', { from, to }),
-    listEntries<{ items: { kcal: number }[] }>(userId, 'foods', { from, to }),
+    listEntries<unknown>(userId, 'foods', { from, to }),
     listEntries<{ ml: number }>(userId, 'water', { from, to }),
     listEntries<{ weightKg?: number; waistCm?: number; hipsCm?: number; chestCm?: number; trainingAgeYears?: number; goal?: string; bio?: string; baseline?: boolean }>(userId, 'measures', { limit: 3 }),
     listEntries<{ status: 'active' | 'done' }>(userId, 'goals', {}),
@@ -34,9 +35,11 @@ export async function getOverview(userId: string): Promise<Overview> {
 
   const kcalByDay = new Map<string, number>();
   for (const d of dates) kcalByDay.set(d, 0);
+  const seenFoodDays = new Set<string>();
   for (const r of foods) {
-    const sum = (r.payload.items ?? []).reduce((s, it) => s + (Number(it.kcal) || 0), 0);
-    kcalByDay.set(r.date, (kcalByDay.get(r.date) ?? 0) + sum);
+    if (seenFoodDays.has(r.date)) continue;
+    seenFoodDays.add(r.date);
+    kcalByDay.set(r.date, kcalFromFoodPayload(r.payload));
   }
   const kcal7d = dates.map((d) => ({ date: d, total: kcalByDay.get(d) ?? 0 }));
 

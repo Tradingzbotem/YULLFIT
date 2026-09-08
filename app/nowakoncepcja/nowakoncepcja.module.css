@@ -1,0 +1,901 @@
+.shell {
+  --nk-ink: rgba(255, 255, 255, 0.96);
+  --nk-muted: rgba(244, 236, 232, 0.78);
+  --nk-soft: rgba(234, 211, 207, 0.7);
+  --nk-line: rgba(255, 255, 255, 0.14);
+  --nk-card: rgba(32, 28, 26, 0.52);
+  --nk-blush: #ead3cf;
+  --nk-blush-deep: #ead3cf;
+  --nk-blush-soft: #efd9d5;
+  --nk-wash: rgba(255, 255, 255, 0.07);
+  --nk-shadow: 0 10px 32px rgba(20, 16, 14, 0.22);
+  --nk-shadow-soft: 0 8px 24px rgba(20, 16, 14, 0.16);
+  --nk-radius: 26px;
+  --nk-radius-sm: 18px;
+  --nk-glass: rgba(255, 255, 255, 0.16);
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100dvh;
+  color: var(--nk-ink);
+  background-color: #8a827c;
+  background-image:
+    linear-gradient(180deg, rgba(36, 30, 28, 0.4) 0%, rgba(28, 24, 22, 0.58) 100%),
+    url("/photos/yullfit-background.jpg");
+  background-size: auto 100vh;
+  background-position: center top;
+  background-repeat: no-repeat;
+  font-family: var(--font-manrope), var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .shell {
+    background-size: cover;
+  }
+}
+
+.shell *,
+.shell *::before,
+.shell *::after {
+  box-sizing: border-box;
+}
+
+.shell a {
+  color: inherit;
+}
+
+.glow {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.glowOrb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(48px);
+  opacity: 0.45;
+}
+
+.glowOrbA {
+  top: 8%;
+  left: -8%;
+  width: 42vw;
+  max-width: 420px;
+  aspect-ratio: 1;
+  background: rgba(234, 211, 207, 0.18);
+}
+
+.glowOrbB {
+  right: -6%;
+  bottom: 12%;
+  width: 36vw;
+  max-width: 360px;
+  aspect-ratio: 1;
+  background: rgba(44, 39, 36, 0.35);
+}
+
+.frame {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.35rem 0 2.75rem;
+}
+
+.mark {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--nk-ink);
+}
+
+.brandDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--nk-blush);
+}
+
+.proto {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--nk-soft);
+  border: 1px solid var(--nk-glass);
+  background: rgba(32, 28, 26, 0.4);
+  border-radius: 999px;
+  padding: 0.28rem 0.65rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-areas:
+    "hero hero"
+    "preview sidebar"
+    "steps sidebar";
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 1.35rem 1.5rem;
+  align-items: start;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.intro,
+.block,
+.tabsBlock {
+  min-width: 0;
+}
+
+.hero {
+  min-width: 0;
+}
+
+.preview {
+  grid-area: preview;
+}
+
+.sidebar {
+  grid-area: sidebar;
+}
+
+.steps {
+  grid-area: steps;
+}
+
+.heroMeta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.65rem 1rem;
+}
+
+.heroRole {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--nk-blush-deep);
+}
+
+.heroTag {
+  margin: 0;
+  font-family: var(--font-signature), cursive;
+  font-size: 1.55rem;
+  line-height: 1;
+  color: var(--nk-blush);
+}
+
+.introCard,
+.tabsCard {
+  border-radius: var(--nk-radius);
+  background: var(--nk-card);
+  box-shadow: var(--nk-shadow);
+  border: 1px solid var(--nk-glass);
+  backdrop-filter: blur(16px);
+  padding: 1.2rem 1.2rem 1.25rem;
+}
+
+.introHead,
+.tabsHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.introTitle {
+  margin: 0;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.introText,
+.cardText {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--nk-muted);
+  max-width: 46rem;
+}
+
+.lead {
+  margin: 0 0 0.65rem;
+  font-size: 1.02rem;
+  line-height: 1.5;
+  color: var(--nk-ink);
+  max-width: 40rem;
+}
+
+.ruleList {
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.32rem;
+}
+
+.ruleList li {
+  position: relative;
+  padding-left: 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--nk-muted);
+}
+
+.ruleList li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48em;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--nk-blush);
+}
+
+.splitCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  gap: 1.1rem;
+  align-items: center;
+  border-radius: var(--nk-radius);
+  background: var(--nk-card);
+  box-shadow: var(--nk-shadow);
+  border: 1px solid var(--nk-glass);
+  backdrop-filter: blur(16px);
+  padding: 1.15rem 1.15rem 1.2rem;
+}
+
+.splitCopy {
+  min-width: 0;
+}
+
+.splitPhoto {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(28, 24, 22, 0.28);
+}
+
+.photoContain {
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.moveList {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.move {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+  padding: 0.7rem;
+  border-radius: 18px;
+  background: var(--nk-wash);
+  border: 1px solid var(--nk-line);
+}
+
+.movePhoto {
+  position: relative;
+  width: 118px;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(28, 24, 22, 0.28);
+}
+
+.moveCopy {
+  min-width: 0;
+}
+
+.moveTitle {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.moveWhy {
+  margin: 0 0 0.35rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--nk-ink);
+}
+
+.moveHow {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--nk-muted);
+}
+
+.cardText {
+  position: relative;
+  z-index: 1;
+  margin: 0.15rem 0.25rem 0.75rem;
+}
+
+.blockEyebrow {
+  margin: 0 0 0.2rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--nk-blush-deep);
+}
+
+.carouselFour {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tabsHint {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--nk-muted);
+  text-align: right;
+}
+
+.tabs {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.tab {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.72rem 0.8rem;
+  border: 1px solid var(--nk-line);
+  border-radius: 16px;
+  background: var(--nk-wash);
+  color: var(--nk-ink);
+  text-align: left;
+  cursor: default;
+}
+
+.tab:disabled {
+  opacity: 0.72;
+}
+
+.tabIndex {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--nk-blush-deep);
+}
+
+.tabLabel {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.tabMeta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--nk-blush-deep);
+  white-space: nowrap;
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--nk-radius);
+  background: var(--nk-card);
+  box-shadow: var(--nk-shadow);
+  border: 1px solid var(--nk-glass);
+  backdrop-filter: blur(16px);
+  padding: 0.7rem 0.7rem 0.85rem;
+}
+
+.stageWash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(80% 70% at 50% 18%, rgba(234, 211, 207, 0.08), transparent 70%);
+}
+
+.stageTop {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+  padding: 0 0.25rem;
+}
+
+.stageTitle {
+  margin: 0;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.stageHint {
+  margin: 0.2rem 0 0;
+  font-size: 0.78rem;
+  color: var(--nk-muted);
+}
+
+.visual {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  max-height: 520px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: rgba(28, 24, 22, 0.28);
+}
+
+.visualFill {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 22px;
+  background: rgba(28, 24, 22, 0.28);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
+.galleryItem {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background: rgba(28, 24, 22, 0.28);
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.galleryItemActive {
+  border-color: rgba(155, 107, 98, 0.28);
+  box-shadow: var(--nk-shadow-soft);
+  transform: translateY(-2px);
+}
+
+.galleryPhoto {
+  position: relative;
+  aspect-ratio: 3 / 4;
+}
+
+.galleryCaption {
+  padding: 0.45rem 0.6rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--nk-ink);
+  background: rgba(32, 28, 26, 0.45);
+}
+
+.photoWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.photo {
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.phaseLabel {
+  position: absolute;
+  left: 50%;
+  bottom: 4.6rem;
+  z-index: 2;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--nk-shadow-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--nk-ink);
+  white-space: nowrap;
+}
+
+.phaseDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--nk-blush-deep);
+}
+
+.carousel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+.phaseCard {
+  margin: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 12px;
+  padding: 0.35rem 0.2rem 0.2rem;
+  text-align: center;
+  color: var(--nk-muted);
+}
+
+.phaseCardActive {
+  color: var(--nk-ink);
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(155, 107, 98, 0.18);
+  box-shadow: var(--nk-shadow-soft);
+}
+
+.phaseIndex {
+  display: block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.12rem;
+  color: var(--nk-blush);
+}
+
+.phaseCardActive .phaseIndex {
+  color: var(--nk-blush-deep);
+}
+
+.phaseCardTitle {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.progress {
+  position: relative;
+  z-index: 1;
+  height: 3px;
+  margin: 0.85rem 2px 0;
+  border-radius: 999px;
+  background: rgba(155, 107, 98, 0.12);
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  width: 100%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, #ead3cf, #9b6b62);
+  border-radius: inherit;
+}
+
+.sideCard,
+.stepsCard {
+  border-radius: var(--nk-radius);
+  background: var(--nk-card);
+  box-shadow: var(--nk-shadow);
+  border: 1px solid var(--nk-glass);
+}
+
+.sideCard {
+  padding: 1.15rem 1.1rem 1.2rem;
+}
+
+.sideHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.sideTitle {
+  margin: 0;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.sideSub {
+  margin: 0.2rem 0 0;
+  font-size: 0.75rem;
+  color: var(--nk-muted);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.85rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: var(--nk-blush);
+  color: #1c1917;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.plan {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.planSection,
+.planSub {
+  margin: 0.7rem 0 0.2rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--nk-blush-deep);
+}
+
+.planSection:first-child {
+  margin-top: 0;
+}
+
+.planSub {
+  margin-top: 0.55rem;
+  color: var(--nk-soft);
+}
+
+.planItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 0.62rem 0.7rem;
+  border-radius: 14px;
+  background: var(--nk-wash);
+  color: var(--nk-ink);
+}
+
+.planItemActive {
+  background: rgba(234, 211, 207, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(234, 211, 207, 0.28);
+}
+
+.planLabel {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.planMeta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--nk-blush-deep);
+}
+
+.stepsCard {
+  padding: 1.15rem 1.1rem 1.2rem;
+}
+
+.stepsTitle {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.step {
+  border-radius: var(--nk-radius-sm);
+  padding: 0.9rem 0.85rem 1rem;
+  background: var(--nk-wash);
+  border: 1px solid transparent;
+  transition: background 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+}
+
+.stepActive {
+  background: rgba(234, 211, 207, 0.12);
+  border-color: rgba(234, 211, 207, 0.28);
+  box-shadow: var(--nk-shadow-soft);
+  transform: translateY(-1px);
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+  background: #ead3cf;
+  color: var(--nk-blush-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.stepActive .stepNum {
+  background: var(--nk-blush);
+  color: #1c1917;
+}
+
+.stepHeading {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.stepList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.28rem;
+}
+
+.stepList li {
+  position: relative;
+  padding-left: 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--nk-muted);
+}
+
+.stepList li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--nk-blush);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 860px) {
+  .frame {
+    width: min(100% - 1.25rem, 520px);
+    padding: 0.85rem 0 1.75rem;
+  }
+
+  .layout,
+  .stack {
+    gap: 0.95rem;
+  }
+
+  .layout {
+    grid-template-areas:
+      "hero"
+      "preview"
+      "sidebar"
+      "steps";
+    grid-template-columns: 1fr;
+  }
+
+  .carouselFour {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tabsHead {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .tabsHint {
+    text-align: left;
+  }
+
+  .stage,
+  .sideCard,
+  .stepsCard,
+  .introCard,
+  .tabsCard {
+    border-radius: 24px;
+  }
+
+  .visual {
+    max-height: 420px;
+  }
+
+  .gallery {
+    gap: 0.5rem;
+  }
+
+  .splitCard {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .splitPhoto {
+    max-height: 280px;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .move {
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 0.7rem;
+    padding: 0.6rem;
+  }
+
+  .movePhoto {
+    width: 92px;
+  }
+
+  .phaseCard {
+    padding: 0.55rem 0.45rem 0.6rem;
+  }
+
+  .phaseCardTitle {
+    font-size: 0.72rem;
+  }
+
+  .stepsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mark {
+    margin-bottom: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phaseCard,
+  .step,
+  .progressBar {
+    transition: none;
+  }
+}

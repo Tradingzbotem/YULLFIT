@@ -1,6 +1,5 @@
 import type { NextRequest } from 'next/server';
 import { NextResponse } from 'next/server';
-import { isAdminEmail, getSessionEmailFromCookie } from '@/lib/yullfit/utils';
 
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -15,13 +14,11 @@ export function middleware(req: NextRequest) {
     }
   }
 
-  // Protect /admin routes — require admin session
   if (pathname.startsWith('/admin')) {
-    const val = req.cookies.get('session')?.value ?? '';
-    const email = getSessionEmailFromCookie(val);
-    if (!isAdminEmail(email)) {
+    const hasSession = req.cookies.get('session');
+    if (!hasSession) {
       const url = req.nextUrl.clone();
-      url.pathname = '/konto';
+      url.pathname = '/konto/logowanie';
       return NextResponse.redirect(url);
     }
   }

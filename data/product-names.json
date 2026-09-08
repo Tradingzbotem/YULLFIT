@@ -1,0 +1,4814 @@
+{
+  "Jajko": {
+    "en": "Egg",
+    "ru": "Яйцо"
+  },
+  "Pierś z kurczaka": {
+    "en": "Chicken breast",
+    "ru": "Куриная грудка"
+  },
+  "Ryż biały (gotowany)": {
+    "en": "White rice (cooked)",
+    "ru": "Белый рис (варёный)"
+  },
+  "Ryż biały (suchy)": {
+    "en": "White rice (dry)",
+    "ru": "Белый рис (сухой)"
+  },
+  "Ryż brązowy (gotowany)": {
+    "en": "Brown rice (cooked)",
+    "ru": "Коричневый рис (варёный)"
+  },
+  "Ryż brązowy (suchy)": {
+    "en": "Brown rice (dry)",
+    "ru": "Коричневый рис (сухой)"
+  },
+  "Płatki owsiane (suche)": {
+    "en": "Rolled oats (dry)",
+    "ru": "Овсяные хлопья (сухие)"
+  },
+  "Makaron pełnoziarnisty (suchy)": {
+    "en": "Wholewheat pasta (dry)",
+    "ru": "Цельнозерновая паста (сухая)"
+  },
+  "Chleb pełnoziarnisty": {
+    "en": "Bread wholegrain",
+    "ru": "Хлеб цельнозерновой"
+  },
+  "Twaróg chudy": {
+    "en": "Quark/ cottage cheese lean",
+    "ru": "Творог обезжиренный"
+  },
+  "Jogurt naturalny 2%": {
+    "en": "Natural yogurt 2%",
+    "ru": "Натуральный йогурт 2%"
+  },
+  "Mleko 2%": {
+    "en": "Milk 2%",
+    "ru": "Молоко 2%"
+  },
+  "Ser żółty": {
+    "en": "Cheese yellow",
+    "ru": "Сыр жёлтый"
+  },
+  "Tuńczyk w sosie własnym": {
+    "en": "Tuna in brine",
+    "ru": "Тунец в собственном соку"
+  },
+  "Łosoś": {
+    "en": "Salmon",
+    "ru": "Лосось"
+  },
+  "Indyk (pierś)": {
+    "en": "Turkey breast",
+    "ru": "Грудка индейки"
+  },
+  "Wołowina chuda": {
+    "en": "Beef lean",
+    "ru": "Говядина нежирная"
+  },
+  "Schab wieprzowy": {
+    "en": "Pork loin pork",
+    "ru": "Корейка свиной"
+  },
+  "Soczewica gotowana": {
+    "en": "Lentils cooked",
+    "ru": "Чечевица варёная"
+  },
+  "Ciecierzyca gotowana": {
+    "en": "Chickpeas cooked",
+    "ru": "Нут варёная"
+  },
+  "Fasola czerwona gotowana": {
+    "en": "Beans red cooked",
+    "ru": "Фасоль красная варёная"
+  },
+  "Tofu": {
+    "en": "Tofu",
+    "ru": "Тофу"
+  },
+  "Tempeh": {
+    "en": "Tempeh",
+    "ru": "Темпе"
+  },
+  "Brokuł": {
+    "en": "Broccoli",
+    "ru": "Брокколи"
+  },
+  "Marchew": {
+    "en": "Carrot",
+    "ru": "Морковь"
+  },
+  "Pomidor": {
+    "en": "Tomato",
+    "ru": "Помидор"
+  },
+  "Ogórek": {
+    "en": "Cucumber",
+    "ru": "Огурец"
+  },
+  "Papryka czerwona": {
+    "en": "Pepper red",
+    "ru": "Перец красная"
+  },
+  "Awokado": {
+    "en": "Avocado",
+    "ru": "Авокадо"
+  },
+  "Jabłko": {
+    "en": "Apple",
+    "ru": "Яблоко"
+  },
+  "Banan": {
+    "en": "Banana",
+    "ru": "Банан"
+  },
+  "Pomarańcza": {
+    "en": "Orange",
+    "ru": "Апельсин"
+  },
+  "Truskawki": {
+    "en": "Strawberries",
+    "ru": "Клубника"
+  },
+  "Borówki": {
+    "en": "Blueberries",
+    "ru": "Голубика"
+  },
+  "Orzechy włoskie": {
+    "en": "Walnuts",
+    "ru": "Грецкие орехи"
+  },
+  "Migdały": {
+    "en": "Almonds",
+    "ru": "Миндаль"
+  },
+  "Nerkowce": {
+    "en": "Cashews",
+    "ru": "Кешью"
+  },
+  "Masło orzechowe": {
+    "en": "Peanut butter",
+    "ru": "Арахисовая паста"
+  },
+  "Nasiona chia": {
+    "en": "Seeds chia",
+    "ru": "Семена chia"
+  },
+  "Komosa ryżowa (quinoa, sucha)": {
+    "en": "Quinoa (dry)",
+    "ru": "Киноа (сухая)"
+  },
+  "Kasza gryczana (sucha)": {
+    "en": "Buckwheat groats (dry)",
+    "ru": "Гречка (сухая)"
+  },
+  "Ziemniaki gotowane": {
+    "en": "Potatoes cooked",
+    "ru": "Картофель варёные"
+  },
+  "Bataty": {
+    "en": "Sweet potato",
+    "ru": "Батат"
+  },
+  "Oliwa z oliwek": {
+    "en": "Olive oil with oliwek",
+    "ru": "Оливковое масло с oliwek"
+  },
+  "Oliwki zielone": {
+    "en": "Olives green",
+    "ru": "Оливки зелёные"
+  },
+  "Ser feta": {
+    "en": "Cheese feta",
+    "ru": "Сыр feta"
+  },
+  "Gruszka": {
+    "en": "Pear",
+    "ru": "Груша"
+  },
+  "Winogrona": {
+    "en": "Grapes",
+    "ru": "Виноград"
+  },
+  "Ananas": {
+    "en": "Pineapple",
+    "ru": "Ананас"
+  },
+  "Mango": {
+    "en": "Mango",
+    "ru": "Манго"
+  },
+  "Kiwi": {
+    "en": "Kiwi",
+    "ru": "Киви"
+  },
+  "Arbuz": {
+    "en": "Watermelon",
+    "ru": "Арбуз"
+  },
+  "Melon": {
+    "en": "Melon",
+    "ru": "Дыня"
+  },
+  "Brzoskwinia": {
+    "en": "Peach",
+    "ru": "Персик"
+  },
+  "Nektarynka": {
+    "en": "Nectarine",
+    "ru": "Нектарин"
+  },
+  "Śliwka": {
+    "en": "Plum",
+    "ru": "Слива"
+  },
+  "Czereśnie": {
+    "en": "Sweet cherries",
+    "ru": "Черешня"
+  },
+  "Wiśnie": {
+    "en": "Sour cherries",
+    "ru": "Вишня"
+  },
+  "Morele": {
+    "en": "Apricots",
+    "ru": "Абрикосы"
+  },
+  "Grejpfrut": {
+    "en": "Grapefruit",
+    "ru": "Грейпфрут"
+  },
+  "Granat": {
+    "en": "Pomegranate",
+    "ru": "Гранат"
+  },
+  "Cytryna": {
+    "en": "Lemon",
+    "ru": "Лимон"
+  },
+  "Limonka": {
+    "en": "Lime",
+    "ru": "Лайм"
+  },
+  "Mandarynka": {
+    "en": "Mandarin",
+    "ru": "Мандарин"
+  },
+  "Maliny": {
+    "en": "Raspberries",
+    "ru": "Малина"
+  },
+  "Jeżyny": {
+    "en": "Blackberries",
+    "ru": "Ежевика"
+  },
+  "Sałata lodowa": {
+    "en": "Lettuce lodowa",
+    "ru": "Салат lodowa"
+  },
+  "Szpinak": {
+    "en": "Spinach",
+    "ru": "Шпинат"
+  },
+  "Jarmuż": {
+    "en": "Kale",
+    "ru": "Кале"
+  },
+  "Rukola": {
+    "en": "Rocket",
+    "ru": "Рукола"
+  },
+  "Cukinia": {
+    "en": "Courgette",
+    "ru": "Цукини"
+  },
+  "Bakłażan": {
+    "en": "Aubergine",
+    "ru": "Баклажан"
+  },
+  "Kalafior": {
+    "en": "Cauliflower",
+    "ru": "Цветная капуста"
+  },
+  "Kapusta biała": {
+    "en": "Cabbage white",
+    "ru": "Капуста белая"
+  },
+  "Kapusta czerwona": {
+    "en": "Cabbage red",
+    "ru": "Капуста красная"
+  },
+  "Kapusta kiszona": {
+    "en": "Cabbage kiszona",
+    "ru": "Капуста kiszona"
+  },
+  "Burak": {
+    "en": "Beetroot",
+    "ru": "Свёкла"
+  },
+  "Cebula": {
+    "en": "Onion",
+    "ru": "Лук"
+  },
+  "Czosnek": {
+    "en": "Garlic",
+    "ru": "Чеснок"
+  },
+  "Por": {
+    "en": "Leek",
+    "ru": "Порей"
+  },
+  "Kukurydza konserwowa": {
+    "en": "Corn canned",
+    "ru": "Кукуруза консервированная"
+  },
+  "Groszek zielony": {
+    "en": "Green peas green",
+    "ru": "Зелёный горошек зелёный"
+  },
+  "Fasolka szparagowa": {
+    "en": "Green beans szparagowa",
+    "ru": "Стручковая фасоль szparagowa"
+  },
+  "Pieczarki": {
+    "en": "Button mushrooms",
+    "ru": "Шампиньоны"
+  },
+  "Szparagi": {
+    "en": "Asparagus",
+    "ru": "Спаржа"
+  },
+  "Seler naciowy": {
+    "en": "Celery naciowy",
+    "ru": "Сельдерей naciowy"
+  },
+  "Seler korzeniowy": {
+    "en": "Celery korzeniowy",
+    "ru": "Сельдерей korzeniowy"
+  },
+  "Pietruszka (korzeń)": {
+    "en": "Parsley root",
+    "ru": "Корень петрушки"
+  },
+  "Rzodkiewka": {
+    "en": "Radish",
+    "ru": "Редис"
+  },
+  "Dynia": {
+    "en": "Pumpkin",
+    "ru": "Тыква"
+  },
+  "Brukselka": {
+    "en": "Brussels sprouts",
+    "ru": "Брюссельская капуста"
+  },
+  "Woda niegazowana": {
+    "en": "Water niegazowana",
+    "ru": "Вода niegazowana"
+  },
+  "Woda gazowana": {
+    "en": "Water gazowana",
+    "ru": "Вода gazowana"
+  },
+  "Coca-Cola": {
+    "en": "Coca-Cola",
+    "ru": "Coca-Cola"
+  },
+  "Coca-Cola Zero": {
+    "en": "Coca-Cola Zero",
+    "ru": "Coca-Cola Zero"
+  },
+  "Pepsi": {
+    "en": "Pepsi",
+    "ru": "Pepsi"
+  },
+  "Pepsi Max": {
+    "en": "Pepsi Max",
+    "ru": "Pepsi Max"
+  },
+  "Sprite": {
+    "en": "Sprite",
+    "ru": "Sprite"
+  },
+  "Fanta pomarańczowa": {
+    "en": "Fanta orange",
+    "ru": "Fanta апельсиновая"
+  },
+  "Ice tea brzoskwiniowa": {
+    "en": "Ice tea brzoskwiniowa",
+    "ru": "Ice tea brzoskwiniowa"
+  },
+  "Red Bull": {
+    "en": "Red Bull",
+    "ru": "Red Bull"
+  },
+  "Monster Energy": {
+    "en": "Monster Energy",
+    "ru": "Monster Energy"
+  },
+  "Sok pomarańczowy 100%": {
+    "en": "100% orange juice",
+    "ru": "Апельсиновый сок 100%"
+  },
+  "Sok jabłkowy 100%": {
+    "en": "100% apple juice",
+    "ru": "Яблочный сок 100%"
+  },
+  "Sok marchwiowy": {
+    "en": "Juice marchwiowy",
+    "ru": "Сок marchwiowy"
+  },
+  "Sok z czarnej porzeczki 100%": {
+    "en": "100% blackcurrant juice",
+    "ru": "Сок чёрной смородины 100%"
+  },
+  "Kawa czarna": {
+    "en": "Coffee black",
+    "ru": "Кофе чёрная"
+  },
+  "Herbata czarna": {
+    "en": "Tea black",
+    "ru": "Чай чёрная"
+  },
+  "Piwo jasne": {
+    "en": "Beer pale",
+    "ru": "Пиво светлое"
+  },
+  "Wino czerwone wytrawne": {
+    "en": "Wine red wytrawne",
+    "ru": "Вино красные wytrawne"
+  },
+  "Wino białe wytrawne": {
+    "en": "Wine white wytrawne",
+    "ru": "Вино белые wytrawne"
+  },
+  "Wódka 40%": {
+    "en": "Vodka 40%",
+    "ru": "Водка 40%"
+  },
+  "Makaron (gotowany)": {
+    "en": "Pasta (cooked)",
+    "ru": "Макароны (варёные)"
+  },
+  "Komosa ryżowa (quinoa, gotowana)": {
+    "en": "Quinoa (cooked)",
+    "ru": "Киноа (варёная)"
+  },
+  "Kasza gryczana (gotowana)": {
+    "en": "Buckwheat groats (cooked)",
+    "ru": "Гречка (варёная)"
+  },
+  "Kasza jaglana (sucha)": {
+    "en": "Millet groats (dry)",
+    "ru": "Пшено (сухое)"
+  },
+  "Kasza jaglana (gotowana)": {
+    "en": "Millet groats (cooked)",
+    "ru": "Пшено (варёное)"
+  },
+  "Kasza jęczmienna (sucha)": {
+    "en": "Barley groats (dry)",
+    "ru": "Ячневая крупа (сухая)"
+  },
+  "Hummus": {
+    "en": "Hummus",
+    "ru": "Хумус"
+  },
+  "Masło extra": {
+    "en": "Butter extra",
+    "ru": "Масло extra"
+  },
+  "Miód": {
+    "en": "Honey",
+    "ru": "Мёд"
+  },
+  "Czekolada gorzka 70%": {
+    "en": "70% dark chocolate",
+    "ru": "Тёмный шоколад 70%"
+  },
+  "Czekolada mleczna": {
+    "en": "Chocolate mleczna",
+    "ru": "Шоколад mleczna"
+  },
+  "Udo z kurczaka (bez skóry)": {
+    "en": "Chicken thigh (skinless)",
+    "ru": "Куриное бедро (без кожи)"
+  },
+  "Białko jajka": {
+    "en": "Egg white",
+    "ru": "Яичный белок"
+  },
+  "Żółtko jajka": {
+    "en": "Egg yolk",
+    "ru": "Яичный желток"
+  },
+  "Skyr naturalny": {
+    "en": "Skyr plain",
+    "ru": "Скир натуральный"
+  },
+  "Jogurt grecki 0%": {
+    "en": "0% Greek yogurt",
+    "ru": "Греческий йогурт 0%"
+  },
+  "Jogurt grecki 5%": {
+    "en": "5% Greek yogurt",
+    "ru": "Греческий йогурт 5%"
+  },
+  "Kefir 2%": {
+    "en": "Kefir 2%",
+    "ru": "Кефир 2%"
+  },
+  "Śmietana 18%": {
+    "en": "Sour cream 18%",
+    "ru": "Сметана 18%"
+  },
+  "Śmietana 30%": {
+    "en": "Sour cream 30%",
+    "ru": "Сметана 30%"
+  },
+  "Majonez": {
+    "en": "Mayonnaise",
+    "ru": "Майонез"
+  },
+  "Ketchup": {
+    "en": "Ketchup",
+    "ru": "Кетчуп"
+  },
+  "Musli z bakaliami": {
+    "en": "Muesli with bakaliami",
+    "ru": "Мюсли с bakaliami"
+  },
+  "Chleb tostowy": {
+    "en": "Bread tostowy",
+    "ru": "Хлеб tostowy"
+  },
+  "Tortilla pszenna": {
+    "en": "Tortilla wheat",
+    "ru": "Тортилья пшеничная"
+  },
+  "Olej rzepakowy": {
+    "en": "Oil rzepakowy",
+    "ru": "Масло rzepakowy"
+  },
+  "Olej kokosowy": {
+    "en": "Oil kokosowy",
+    "ru": "Масло kokosowy"
+  },
+  "Cukier biały": {
+    "en": "Sugar white",
+    "ru": "Сахар белый"
+  },
+  "Mąka pszenna": {
+    "en": "Flour wheat",
+    "ru": "Мука пшеничная"
+  },
+  "Mąka pełnoziarnista": {
+    "en": "Flour wholegrain",
+    "ru": "Мука цельнозерновая"
+  },
+  "Orzechy laskowe": {
+    "en": "Nuts laskowe",
+    "ru": "Орехи laskowe"
+  },
+  "Pestki dyni": {
+    "en": "Seeds dyni",
+    "ru": "Семечки dyni"
+  },
+  "Słonecznik (pestki)": {
+    "en": "Sunflower seeds",
+    "ru": "Семечки подсолнечника"
+  },
+  "Sezam": {
+    "en": "Sesame",
+    "ru": "Кунжут"
+  },
+  "Dżem truskawkowy": {
+    "en": "Jam strawberry",
+    "ru": "Джем клубничный"
+  },
+  "Kakao 16% tłuszczu": {
+    "en": "Cocoa powder 16% fat",
+    "ru": "Какао 16% жира"
+  },
+  "Dorsz": {
+    "en": "Cod",
+    "ru": "Треска"
+  },
+  "Mintaj": {
+    "en": "Pollock",
+    "ru": "Минтай"
+  },
+  "Krewetki": {
+    "en": "Prawns",
+    "ru": "Креветки"
+  },
+  "Szynka gotowana": {
+    "en": "Ham cooked",
+    "ru": "Ветчина варёная"
+  },
+  "Mozzarella": {
+    "en": "Mozzarella",
+    "ru": "Моцарелла"
+  },
+  "Parmezan": {
+    "en": "Parmesan",
+    "ru": "Пармезан"
+  },
+  "Twaróg półtłusty": {
+    "en": "Quark/ cottage cheese semi-skimmed",
+    "ru": "Творог полужирный"
+  },
+  "Twaróg tłusty": {
+    "en": "Quark/ cottage cheese full-fat",
+    "ru": "Творог жирный"
+  },
+  "Mleko 3,2%": {
+    "en": "Milk 3,2%",
+    "ru": "Молоко 3,2%"
+  },
+  "Mleko 0,5%": {
+    "en": "Milk 0,5%",
+    "ru": "Молоко 0,5%"
+  },
+  "Napój owsiany": {
+    "en": "Drink oat",
+    "ru": "Напиток овсяный"
+  },
+  "Napój migdałowy": {
+    "en": "Almond drink",
+    "ru": "Миндальный напиток"
+  },
+  "Mleko sojowe": {
+    "en": "Milk sojowe",
+    "ru": "Молоко sojowe"
+  },
+  "Rodzynki": {
+    "en": "Raisins",
+    "ru": "Изюм"
+  },
+  "Daktyle suszone": {
+    "en": "Dates dried",
+    "ru": "Финики сушёные"
+  },
+  "Tahini": {
+    "en": "Tahini",
+    "ru": "Тахини"
+  },
+  "Pierś z kurczaka (gotowana)": {
+    "en": "Boiled chicken breast",
+    "ru": "Варёная куриная грудка"
+  },
+  "Pierś z kurczaka (pieczona)": {
+    "en": "Roasted chicken breast",
+    "ru": "Запечённая куриная грудка"
+  },
+  "Pierś z kurczaka (grillowana)": {
+    "en": "Grilled chicken breast",
+    "ru": "Куриная грудка на гриле"
+  },
+  "Kurczak ze skórą (pieczony)": {
+    "en": "Roasted chicken with skin",
+    "ru": "Запечённая курица с кожей"
+  },
+  "Skrzydełka z kurczaka (pieczone)": {
+    "en": "Roasted chicken wings",
+    "ru": "Запечённые куриные крылышки"
+  },
+  "Skrzydełka z kurczaka (smażone)": {
+    "en": "Fried chicken wings",
+    "ru": "Жареные куриные крылышки"
+  },
+  "Udo z kurczaka ze skórą": {
+    "en": "Chicken thigh with skin",
+    "ru": "Куриное бедро с кожей"
+  },
+  "Podudzie z kurczaka": {
+    "en": "Chicken drumstick",
+    "ru": "Куриная голень"
+  },
+  "Mięso z kurczaka mielone": {
+    "en": "Minced chicken",
+    "ru": "Куриный фарш"
+  },
+  "Wątróbka drobiowa": {
+    "en": "Liver poultry",
+    "ru": "Печень куриная"
+  },
+  "Serca drobiowe": {
+    "en": "Hearts poultry",
+    "ru": "Сердечки куриные"
+  },
+  "Żołądki drobiowe": {
+    "en": "Gizzards poultry",
+    "ru": "Желудки куриные"
+  },
+  "Nuggetsy z kurczaka": {
+    "en": "Chicken nuggets",
+    "ru": "Куриные наггетсы"
+  },
+  "Stripsy z kurczaka": {
+    "en": "Chicken strips",
+    "ru": "Куриные стрипсы"
+  },
+  "Indyk (udo)": {
+    "en": "Turkey thigh",
+    "ru": "Бедро индейки"
+  },
+  "Indyk mielony": {
+    "en": "Turkey minced",
+    "ru": "Индейка фарш"
+  },
+  "Indyk pieczony": {
+    "en": "Turkey roasted",
+    "ru": "Индейка печёный"
+  },
+  "Kaczka (pierś bez skóry)": {
+    "en": "Duck breast, skinless",
+    "ru": "Утиная грудка без кожи"
+  },
+  "Kaczka pieczona ze skórą": {
+    "en": "Roasted duck with skin",
+    "ru": "Запечённая утка с кожей"
+  },
+  "Gęś pieczona": {
+    "en": "Goose roasted",
+    "ru": "Гусь печёная"
+  },
+  "Królik": {
+    "en": "Rabbit",
+    "ru": "Кролик"
+  },
+  "Przepiórka": {
+    "en": "Quail",
+    "ru": "Перепел"
+  },
+  "Wołowina mielona 5%": {
+    "en": "Minced beef 5%",
+    "ru": "Говяжий фарш 5%"
+  },
+  "Wołowina mielona 10%": {
+    "en": "Minced beef 10%",
+    "ru": "Говяжий фарш 10%"
+  },
+  "Wołowa mielona 15%": {
+    "en": "Minced beef 15%",
+    "ru": "Говяжий фарш 15%"
+  },
+  "Wołowina mielona 20%": {
+    "en": "Minced beef 20%",
+    "ru": "Говяжий фарш 20%"
+  },
+  "Antrykot wołowy": {
+    "en": "Antrykot beef",
+    "ru": "Antrykot говяжий"
+  },
+  "Rostbef wołowy": {
+    "en": "Rostbef beef",
+    "ru": "Rostbef говяжий"
+  },
+  "Polędwica wołowa": {
+    "en": "Loin/ tenderloin beef",
+    "ru": "Вырезка говяжья"
+  },
+  "Stek wołowy (średnio wysmażony)": {
+    "en": "Beef steak (medium)",
+    "ru": "Говяжий стейк (средней прожарки)"
+  },
+  "Gulasz wołowy (mięso)": {
+    "en": "Beef goulash (meat)",
+    "ru": "Говяжий гуляш (мясо)"
+  },
+  "Wątroba wołowa": {
+    "en": "Liver beef",
+    "ru": "Печень говяжья"
+  },
+  "Cielęcina chuda": {
+    "en": "Veal lean",
+    "ru": "Телятина нежирная"
+  },
+  "Jagnięcina (udziec)": {
+    "en": "Lamb leg",
+    "ru": "Баранья нога"
+  },
+  "Baranina": {
+    "en": "Mutton",
+    "ru": "Баранина"
+  },
+  "Kotlet jagnięcy": {
+    "en": "Lamb chop",
+    "ru": "Баранья котлета"
+  },
+  "Karkówka wieprzowa": {
+    "en": "Pork neck pork",
+    "ru": "Шея свиная свиная"
+  },
+  "Schab bez kości": {
+    "en": "Boneless pork loin",
+    "ru": "Свиная корейка без кости"
+  },
+  "Polędwica wieprzowa": {
+    "en": "Loin/ tenderloin pork",
+    "ru": "Вырезка свиная"
+  },
+  "Żeberka wieprzowe": {
+    "en": "Ribs pork",
+    "ru": "Рёбра свиные"
+  },
+  "Golonka wieprzowa": {
+    "en": "Pork knuckle pork",
+    "ru": "Рулька свиная"
+  },
+  "Wieprzowina mielona": {
+    "en": "Pork minced",
+    "ru": "Свинина фарш"
+  },
+  "Boczek surowy": {
+    "en": "Pork belly/ bacon raw",
+    "ru": "Грудинка сырой"
+  },
+  "Boczek smażony": {
+    "en": "Pork belly/ bacon fried",
+    "ru": "Грудинка жареный"
+  },
+  "Bekon": {
+    "en": "Bacon",
+    "ru": "Бекон"
+  },
+  "Schabowy panierowany": {
+    "en": "Pork schnitzel breaded",
+    "ru": "Шницель в панировке"
+  },
+  "Kotlet mielony": {
+    "en": "Cutlet minced",
+    "ru": "Котлета фарш"
+  },
+  "Kiełbasa śląska": {
+    "en": "Silesian sausage",
+    "ru": "Силезская колбаса"
+  },
+  "Kiełbasa krakowska": {
+    "en": "Sausage krakowska",
+    "ru": "Колбаса krakowska"
+  },
+  "Kiełbasa jałowcowa": {
+    "en": "Juniper sausage",
+    "ru": "Можжевеловая колбаса"
+  },
+  "Kiełbasa biała": {
+    "en": "Sausage white",
+    "ru": "Колбаса белая"
+  },
+  "Kabanos": {
+    "en": "Kabanos",
+    "ru": "Кабанос"
+  },
+  "Parówka": {
+    "en": "Frankfurter",
+    "ru": "Сосиска"
+  },
+  "Parówka drobiowa": {
+    "en": "Frankfurter poultry",
+    "ru": "Сосиска куриная"
+  },
+  "Salami": {
+    "en": "Salami",
+    "ru": "Салями"
+  },
+  "Mortadela": {
+    "en": "Mortadella",
+    "ru": "Мортаделла"
+  },
+  "Polędwica sopocka": {
+    "en": "Loin/ tenderloin sopocka",
+    "ru": "Вырезка sopocka"
+  },
+  "Baleron": {
+    "en": "Smoked pork loin",
+    "ru": "Балерон"
+  },
+  "Szynka parmeńska": {
+    "en": "Parma ham",
+    "ru": "Пармская ветчина"
+  },
+  "Szynka wędzona": {
+    "en": "Ham smoked",
+    "ru": "Ветчина копчёная"
+  },
+  "Pasztet drobiowy": {
+    "en": "Pâté poultry",
+    "ru": "Паштет куриный"
+  },
+  "Pasztet wieprzowy": {
+    "en": "Pâté pork",
+    "ru": "Паштет свиной"
+  },
+  "Mielonka": {
+    "en": "Luncheon meat",
+    "ru": "Ветчинная колбаса"
+  },
+  "Kaszanka": {
+    "en": "Blood sausage",
+    "ru": "Кровяная колбаса"
+  },
+  "Salceson": {
+    "en": "Brawn",
+    "ru": "Зельц"
+  },
+  "Łosoś pieczony": {
+    "en": "Salmon roasted",
+    "ru": "Лосось печёный"
+  },
+  "Łosoś wędzony": {
+    "en": "Salmon smoked",
+    "ru": "Лосось копчёный"
+  },
+  "Łosoś z puszki": {
+    "en": "Salmon with puszki",
+    "ru": "Лосось с puszki"
+  },
+  "Tuńczyk w oleju": {
+    "en": "Tuna in oleju",
+    "ru": "Тунец в oleju"
+  },
+  "Tuńczyk świeży": {
+    "en": "Tuna fresh",
+    "ru": "Тунец свежий"
+  },
+  "Makrela": {
+    "en": "Mackerel",
+    "ru": "Скумбрия"
+  },
+  "Makrela wędzona": {
+    "en": "Mackerel smoked",
+    "ru": "Скумбрия копчёная"
+  },
+  "Śledź w oleju": {
+    "en": "Herring in oleju",
+    "ru": "Сельдь в oleju"
+  },
+  "Śledź solony": {
+    "en": "Herring solony",
+    "ru": "Сельдь solony"
+  },
+  "Sardynki w oleju": {
+    "en": "Sardines in oleju",
+    "ru": "Сардины в oleju"
+  },
+  "Pstrąg": {
+    "en": "Trout",
+    "ru": "Форель"
+  },
+  "Pstrąg pieczony": {
+    "en": "Trout roasted",
+    "ru": "Форель печёный"
+  },
+  "Halibut": {
+    "en": "Halibut",
+    "ru": "Палтус"
+  },
+  "Sola": {
+    "en": "Sole",
+    "ru": "Солéa"
+  },
+  "Flądra": {
+    "en": "Plaice",
+    "ru": "Камбала"
+  },
+  "Sandacz": {
+    "en": "Zander",
+    "ru": "Судак"
+  },
+  "Szczupak": {
+    "en": "Pike",
+    "ru": "Щука"
+  },
+  "Karp": {
+    "en": "Carp",
+    "ru": "Карп"
+  },
+  "Tilapia": {
+    "en": "Tilapia",
+    "ru": "Тилапия"
+  },
+  "Dorsz pieczony": {
+    "en": "Cod roasted",
+    "ru": "Треска печёный"
+  },
+  "Mintaj panierowany": {
+    "en": "Pollock breaded",
+    "ru": "Минтай в панировке"
+  },
+  "Anchois": {
+    "en": "Anchovy",
+    "ru": "Анчоус"
+  },
+  "Kalmary": {
+    "en": "Squid",
+    "ru": "Кальмары"
+  },
+  "Kalmary smażone": {
+    "en": "Squid fried",
+    "ru": "Кальмары жареные"
+  },
+  "Małże": {
+    "en": "Mussels",
+    "ru": "Мидии"
+  },
+  "Ostrygi": {
+    "en": "Oysters",
+    "ru": "Устрицы"
+  },
+  "Krab": {
+    "en": "Crab",
+    "ru": "Краб"
+  },
+  "Homar": {
+    "en": "Lobster",
+    "ru": "Омар"
+  },
+  "Surimi": {
+    "en": "Surimi",
+    "ru": "Сурими"
+  },
+  "Ikra / kawior": {
+    "en": "Roe / caviar",
+    "ru": "Икра"
+  },
+  "Ryba panierowana (filet)": {
+    "en": "Fish panierowana (filet)",
+    "ru": "Рыба panierowana (filet)"
+  },
+  "Fish & chips (ryba)": {
+    "en": "Fish and chips (fish)",
+    "ru": "Фиш-энд-чипс (рыба)"
+  },
+  "Jajko na twardo": {
+    "en": "Egg on twardo",
+    "ru": "Яйцо на twardo"
+  },
+  "Jajko na miękko": {
+    "en": "Soft-boiled egg",
+    "ru": "Яйцо всмятку"
+  },
+  "Jajecznica z 2 jaj (bez tłuszczu)": {
+    "en": "Scrambled eggs from 2 eggs (no fat)",
+    "ru": "Яичница из 2 яиц (без жира)"
+  },
+  "Omlet z 2 jaj": {
+    "en": "Omelette with 2 jaj",
+    "ru": "Омлет с 2 jaj"
+  },
+  "Jajko przepiórcze": {
+    "en": "Quail egg",
+    "ru": "Перепелиное яйцо"
+  },
+  "Jogurt naturalny 0%": {
+    "en": "0% natural yogurt",
+    "ru": "Натуральный йогурт 0%"
+  },
+  "Jogurt naturalny 3%": {
+    "en": "Natural yogurt 3%",
+    "ru": "Натуральный йогурт 3%"
+  },
+  "Jogurt owocowy": {
+    "en": "Yogurt fruit",
+    "ru": "Йогурт фруктовый"
+  },
+  "Jogurt pitny": {
+    "en": "Yogurt pitny",
+    "ru": "Йогурт pitny"
+  },
+  "Jogurt typu islandzkiego": {
+    "en": "Icelandic-style yogurt",
+    "ru": "Йогурт в исландском стиле"
+  },
+  "Maślanka": {
+    "en": "Buttermilk",
+    "ru": "Пахта"
+  },
+  "Zsiadłe mleko": {
+    "en": "Clabbered mleko",
+    "ru": "Простокваша mleko"
+  },
+  "Kefir 0%": {
+    "en": "Kefir 0%",
+    "ru": "Кефир 0%"
+  },
+  "Mleko kozie": {
+    "en": "Milk kozie",
+    "ru": "Молоко kozie"
+  },
+  "Mleko bez laktozy 2%": {
+    "en": "Lactose-free milk 2%",
+    "ru": "Безлактозное молоко 2%"
+  },
+  "Mleko skondensowane słodzone": {
+    "en": "Sweetened condensed milk",
+    "ru": "Сгущённое молоко"
+  },
+  "Mleko w proszku pełne": {
+    "en": "Whole milk powder",
+    "ru": "Цельное сухое молоко"
+  },
+  "Śmietana 12%": {
+    "en": "Sour cream 12%",
+    "ru": "Сметана 12%"
+  },
+  "Śmietanka 36%": {
+    "en": "Cream 36%",
+    "ru": "Сливки 36%"
+  },
+  "Fromage naturalny": {
+    "en": "Fromage frais plain",
+    "ru": "Зернёный творог натуральный"
+  },
+  "Serek homogenizowany": {
+    "en": "Cheese spread homogenizowany",
+    "ru": "Сырок homogenizowany"
+  },
+  "Serek wiejski": {
+    "en": "Cheese spread wiejski",
+    "ru": "Сырок wiejski"
+  },
+  "Cottage cheese": {
+    "en": "Cottage cheese",
+    "ru": "Cottage cheese"
+  },
+  "Ricotta": {
+    "en": "Ricotta",
+    "ru": "Рикотта"
+  },
+  "Mascarpone": {
+    "en": "Mascarpone",
+    "ru": "Маскарпоне"
+  },
+  "Serek śmietankowy (cream cheese)": {
+    "en": "Cream cheese",
+    "ru": "Сливочный сыр"
+  },
+  "Halloumi": {
+    "en": "Halloumi",
+    "ru": "Халлуми"
+  },
+  "Ser kozi": {
+    "en": "Cheese kozi",
+    "ru": "Сыр kozi"
+  },
+  "Camembert": {
+    "en": "Camembert",
+    "ru": "Камамбер"
+  },
+  "Brie": {
+    "en": "Brie",
+    "ru": "Бри"
+  },
+  "Gouda": {
+    "en": "Gouda",
+    "ru": "Гауда"
+  },
+  "Cheddar": {
+    "en": "Cheddar",
+    "ru": "Чеддер"
+  },
+  "Edam": {
+    "en": "Edam",
+    "ru": "Эдам"
+  },
+  "Emmentaler": {
+    "en": "Emmental",
+    "ru": "Эмменталь"
+  },
+  "Mozzarella light": {
+    "en": "Mozzarella light",
+    "ru": "Моцарелла light"
+  },
+  "Ser pleśniowy (blue)": {
+    "en": "Blue cheese",
+    "ru": "Голубой сыр"
+  },
+  "Oscypek": {
+    "en": "Oscypek",
+    "ru": "Осцыпек"
+  },
+  "Bundz": {
+    "en": "Bundz cheese",
+    "ru": "Бундз"
+  },
+  "Ser twarogowy ziarnisty": {
+    "en": "Cottage cheese curds",
+    "ru": "Зернёный творог"
+  },
+  "Burrata": {
+    "en": "Burrata",
+    "ru": "Буррата"
+  },
+  "Grana Padano": {
+    "en": "Grana Padano",
+    "ru": "Grana Padano"
+  },
+  "Makaron spaghetti (suchy)": {
+    "en": "Spaghetti (dry)",
+    "ru": "Спагетти (сухие)"
+  },
+  "Makaron spaghetti (gotowany)": {
+    "en": "Spaghetti (cooked)",
+    "ru": "Спагетти (варёные)"
+  },
+  "Makaron penne (suchy)": {
+    "en": "Penne (dry)",
+    "ru": "Пенне (сухие)"
+  },
+  "Makaron penne (gotowany)": {
+    "en": "Penne (cooked)",
+    "ru": "Пенне (варёные)"
+  },
+  "Makaron jajeczny (suchy)": {
+    "en": "Egg pasta (dry)",
+    "ru": "Яичная лапша (сухая)"
+  },
+  "Makaron pełnoziarnisty (gotowany)": {
+    "en": "Wholewheat pasta (cooked)",
+    "ru": "Цельнозерновая паста (варёная)"
+  },
+  "Makaron ryżowy (gotowany)": {
+    "en": "Rice noodles (cooked)",
+    "ru": "Рисовая лапша (варёная)"
+  },
+  "Lasagne (płaty suche)": {
+    "en": "Lasagne sheets (dry)",
+    "ru": "Листы лазаньи (сухие)"
+  },
+  "Ryż jaśminowy (suchy)": {
+    "en": "Jasmine rice (dry)",
+    "ru": "Жасминовый рис (сухой)"
+  },
+  "Ryż jaśminowy (gotowany)": {
+    "en": "Jasmine rice (cooked)",
+    "ru": "Жасминовый рис (варёный)"
+  },
+  "Ryż basmati (suchy)": {
+    "en": "Basmati rice (dry)",
+    "ru": "Рис басмати (сухой)"
+  },
+  "Ryż basmati (gotowany)": {
+    "en": "Basmati rice (cooked)",
+    "ru": "Рис басмати (варёный)"
+  },
+  "Ryż arborio (suchy)": {
+    "en": "Arborio rice (dry)",
+    "ru": "Рис арборио (сухой)"
+  },
+  "Ryż dziki (gotowany)": {
+    "en": "Wild rice (cooked)",
+    "ru": "Дикий рис (варёный)"
+  },
+  "Ryż sushi (gotowany)": {
+    "en": "Sushi rice (cooked)",
+    "ru": "Рис для суши (варёный)"
+  },
+  "Kasza manna (sucha)": {
+    "en": "Semolina (dry)",
+    "ru": "Манка (сухая)"
+  },
+  "Kasza manna (gotowana)": {
+    "en": "Semolina (cooked)",
+    "ru": "Манная каша"
+  },
+  "Kuskus (suchy)": {
+    "en": "Couscous (dry)",
+    "ru": "Кускус (сухой)"
+  },
+  "Kuskus (gotowany)": {
+    "en": "Couscous (cooked)",
+    "ru": "Кускус (варёный)"
+  },
+  "Bulgur (suchy)": {
+    "en": "Bulgur (dry)",
+    "ru": "Булгур (сухой)"
+  },
+  "Bulgur (gotowany)": {
+    "en": "Bulgur (cooked)",
+    "ru": "Булгур (варёный)"
+  },
+  "Pęczak (suchy)": {
+    "en": "Pearl barley (dry)",
+    "ru": "Перловка (сухая)"
+  },
+  "Pęczak (gotowany)": {
+    "en": "Pearl barley (cooked)",
+    "ru": "Перловка (варёная)"
+  },
+  "Kasza jęczmienna (gotowana)": {
+    "en": "Barley groats (cooked)",
+    "ru": "Ячневая каша (варёная)"
+  },
+  "Kasza orkiszowa (sucha)": {
+    "en": "Spelt groats (dry)",
+    "ru": "Полбяная крупа (сухая)"
+  },
+  "Płatki gryczane": {
+    "en": "Flakes gryczane",
+    "ru": "Хлопья gryczane"
+  },
+  "Płatki jaglane": {
+    "en": "Flakes jaglane",
+    "ru": "Хлопья jaglane"
+  },
+  "Płatki kukurydziane": {
+    "en": "Flakes corn",
+    "ru": "Хлопья кукурузные"
+  },
+  "Granola": {
+    "en": "Granola",
+    "ru": "Гранола"
+  },
+  "Owsianka na wodzie": {
+    "en": "Oatmeal with water (dry oats)",
+    "ru": "Овсянка на воде (сухие хлопья)"
+  },
+  "Owsianka na wodzie (gotowana)": {
+    "en": "Oatmeal with water (cooked)",
+    "ru": "Овсянка на воде (варёная)"
+  },
+  "Owsianka na mleku 2% (gotowana)": {
+    "en": "Oatmeal with 2% milk (cooked)",
+    "ru": "Овсянка на молоке 2% (варёная)"
+  },
+  "Chleb pszenny": {
+    "en": "Bread wheat",
+    "ru": "Хлеб пшеничный"
+  },
+  "Chleb żytni": {
+    "en": "Bread rye",
+    "ru": "Хлеб ржаной"
+  },
+  "Chleb żytni razowy": {
+    "en": "Bread rye razowy",
+    "ru": "Хлеб ржаной razowy"
+  },
+  "Chleb graham": {
+    "en": "Bread graham",
+    "ru": "Хлеб graham"
+  },
+  "Bagietka": {
+    "en": "Baguette",
+    "ru": "Багет"
+  },
+  "Kajzerka": {
+    "en": "Kaiser roll",
+    "ru": "Кайзерка"
+  },
+  "Bułka grahamka": {
+    "en": "Roll grahamka",
+    "ru": "Булочка grahamka"
+  },
+  "Pita": {
+    "en": "Pita",
+    "ru": "Пита"
+  },
+  "Naan": {
+    "en": "Naan",
+    "ru": "Наан"
+  },
+  "Bagel": {
+    "en": "Bagel",
+    "ru": "Бейгл"
+  },
+  "Ciabatta": {
+    "en": "Ciabatta",
+    "ru": "Чиабатта"
+  },
+  "Chleb tostowy pełnoziarnisty": {
+    "en": "Wholegrain toast bread",
+    "ru": "Цельнозерновой тостовый хлеб"
+  },
+  "Tortilla kukurydziana": {
+    "en": "Tortilla corn",
+    "ru": "Тортилья кукурузная"
+  },
+  "Tortilla pełnoziarnista": {
+    "en": "Tortilla wholegrain",
+    "ru": "Тортилья цельнозерновая"
+  },
+  "Krakersy": {
+    "en": "Crackers",
+    "ru": "Крекеры"
+  },
+  "Paluszki słone": {
+    "en": "Salted breadsticks",
+    "ru": "Солёные палочки"
+  },
+  "Wafle ryżowe": {
+    "en": "Rice cakes",
+    "ru": "Рисовые хлебцы"
+  },
+  "Pieczywo chrupkie": {
+    "en": "Crispbread chrupkie",
+    "ru": "Хлебцы chrupkie"
+  },
+  "Grzanki": {
+    "en": "Croutons",
+    "ru": "Гренки"
+  },
+  "Bułka tarta": {
+    "en": "Roll tarta",
+    "ru": "Булочка tarta"
+  },
+  "Mąka żytnia": {
+    "en": "Flour rye",
+    "ru": "Мука ржаная"
+  },
+  "Mąka kukurydziana": {
+    "en": "Flour corn",
+    "ru": "Мука кукурузная"
+  },
+  "Mąka kokosowa": {
+    "en": "Flour kokosowa",
+    "ru": "Мука kokosowa"
+  },
+  "Mąka migdałowa": {
+    "en": "Almond flour",
+    "ru": "Миндальная мука"
+  },
+  "Skrobia ziemniaczana": {
+    "en": "Starch ziemniaczana",
+    "ru": "Крахмал ziemniaczana"
+  },
+  "Drożdże świeże": {
+    "en": "Yeast fresh",
+    "ru": "Дрожжи свежие"
+  },
+  "Ziemniaki surowe": {
+    "en": "Potatoes raw",
+    "ru": "Картофель сырые"
+  },
+  "Ziemniaki pieczone": {
+    "en": "Potatoes roasted",
+    "ru": "Картофель печёные"
+  },
+  "Ziemniaki puree": {
+    "en": "Potatoes puree",
+    "ru": "Картофель puree"
+  },
+  "Ziemniaki smażone (domowe)": {
+    "en": "Home-fried potatoes",
+    "ru": "Жареный картофель (домашний)"
+  },
+  "Frytki": {
+    "en": "Fries",
+    "ru": "Картофель фри"
+  },
+  "Frytki pieczone": {
+    "en": "Fries roasted",
+    "ru": "Картофель фри печёные"
+  },
+  "Chipsy ziemniaczane": {
+    "en": "Crisps ziemniaczane",
+    "ru": "Чипсы ziemniaczane"
+  },
+  "Placki ziemniaczane": {
+    "en": "Pancakes ziemniaczane",
+    "ru": "Оладьи ziemniaczane"
+  },
+  "Kopytka": {
+    "en": "Potato dumplings",
+    "ru": "Копыткa"
+  },
+  "Pyzy": {
+    "en": "Potato dumplings",
+    "ru": "Пызы"
+  },
+  "Knedle ze śliwkami": {
+    "en": "Plum dumplings",
+    "ru": "Клёцки со сливами"
+  },
+  "Papryka żółta": {
+    "en": "Pepper yellow",
+    "ru": "Перец жёлтая"
+  },
+  "Papryka zielona": {
+    "en": "Pepper green",
+    "ru": "Перец зелёная"
+  },
+  "Pomidor cherry": {
+    "en": "Tomato cherry",
+    "ru": "Помидор cherry"
+  },
+  "Pomidory suszone": {
+    "en": "Tomatoes dried",
+    "ru": "Помидоры сушёные"
+  },
+  "Ogórek kiszony": {
+    "en": "Cucumber kiszony",
+    "ru": "Огурец kiszony"
+  },
+  "Sałata masłowa": {
+    "en": "Butterhead lettuce",
+    "ru": "Масляный салат"
+  },
+  "Sałata rzymska": {
+    "en": "Lettuce rzymska",
+    "ru": "Салат rzymska"
+  },
+  "Mix sałat": {
+    "en": "Mixed salad leaves",
+    "ru": "Смесь салатов"
+  },
+  "Endywia": {
+    "en": "Endive",
+    "ru": "Эндивий"
+  },
+  "Kapusta pekińska": {
+    "en": "Napa cabbage",
+    "ru": "Пекинская капуста"
+  },
+  "Kapusta młoda": {
+    "en": "Young cabbage",
+    "ru": "Молодая капуста"
+  },
+  "Brokuł gotowany": {
+    "en": "Broccoli cooked",
+    "ru": "Брокколи варёный"
+  },
+  "Marchew gotowana": {
+    "en": "Carrot cooked",
+    "ru": "Морковь варёная"
+  },
+  "Szpinak gotowany": {
+    "en": "Spinach cooked",
+    "ru": "Шпинат варёный"
+  },
+  "Kalafior gotowany": {
+    "en": "Cauliflower cooked",
+    "ru": "Цветная капуста варёный"
+  },
+  "Cukinia grillowana": {
+    "en": "Courgette grilled",
+    "ru": "Цукини на гриле"
+  },
+  "Bakłażan pieczony": {
+    "en": "Aubergine roasted",
+    "ru": "Баклажан печёный"
+  },
+  "Burak gotowany": {
+    "en": "Beetroot cooked",
+    "ru": "Свёкла варёный"
+  },
+  "Kukurydza słodka (kolba)": {
+    "en": "Sweetcorn (cob)",
+    "ru": "Сахарная кукуруза (початок)"
+  },
+  "Koper włoski": {
+    "en": "Fennel",
+    "ru": "Фенхель"
+  },
+  "Koper (zielony)": {
+    "en": "Dill",
+    "ru": "Укроп"
+  },
+  "Pietruszka naciowa": {
+    "en": "Parsley naciowa",
+    "ru": "Петрушка naciowa"
+  },
+  "Bazylia świeża": {
+    "en": "Basil fresh",
+    "ru": "Базилик свежая"
+  },
+  "Mięta": {
+    "en": "Mint",
+    "ru": "Мята"
+  },
+  "Imbir świeży": {
+    "en": "Ginger fresh",
+    "ru": "Имбирь свежий"
+  },
+  "Chrzan tarty": {
+    "en": "Horseradish tarty",
+    "ru": "Хрен tarty"
+  },
+  "Rzepa": {
+    "en": "Turnip",
+    "ru": "Репа"
+  },
+  "Pasternak": {
+    "en": "Parsnip",
+    "ru": "Пастернак"
+  },
+  "Topinambur": {
+    "en": "Jerusalem artichoke",
+    "ru": "Топинамбур"
+  },
+  "Karczoch": {
+    "en": "Artichoke",
+    "ru": "Артишок"
+  },
+  "Chili świeże": {
+    "en": "Chili fresh",
+    "ru": "Чили свежие"
+  },
+  "Kiełki soi": {
+    "en": "Sprouts soi",
+    "ru": "Проростки soi"
+  },
+  "Kiełki rzodkiewki": {
+    "en": "Sprouts rzodkiewki",
+    "ru": "Проростки rzodkiewki"
+  },
+  "Botwina": {
+    "en": "Beet greens",
+    "ru": "Свекольная ботва"
+  },
+  "Botwinka": {
+    "en": "Young beet greens",
+    "ru": "Молодая ботва"
+  },
+  "Szczypiorek": {
+    "en": "Chives",
+    "ru": "Зелёный лук"
+  },
+  "Cebula dymka": {
+    "en": "Onion dymka",
+    "ru": "Лук dymka"
+  },
+  "Cebula czerwona": {
+    "en": "Onion red",
+    "ru": "Лук красная"
+  },
+  "Szalotka": {
+    "en": "Shallot",
+    "ru": "Шалот"
+  },
+  "Oliwki czarne": {
+    "en": "Olives black",
+    "ru": "Оливки чёрные"
+  },
+  "Papryka konserwowa": {
+    "en": "Pepper canned",
+    "ru": "Перец консервированная"
+  },
+  "Kukurydza z puszki": {
+    "en": "Corn with puszki",
+    "ru": "Кукуруза с puszki"
+  },
+  "Groszek z puszki": {
+    "en": "Green peas with puszki",
+    "ru": "Зелёный горошек с puszki"
+  },
+  "Fasolka szparagowa gotowana": {
+    "en": "Green beans szparagowa cooked",
+    "ru": "Стручковая фасоль szparagowa варёная"
+  },
+  "Bób": {
+    "en": "Broad beans",
+    "ru": "Бобы"
+  },
+  "Groch gotowany": {
+    "en": "Peas cooked",
+    "ru": "Горох варёный"
+  },
+  "Soczewica czerwona (sucha)": {
+    "en": "Red lentils (dry)",
+    "ru": "Красная чечевица (сухая)"
+  },
+  "Soczewica czerwona (gotowana)": {
+    "en": "Red lentils (cooked)",
+    "ru": "Красная чечевица (варёная)"
+  },
+  "Ciecierzyca (sucha)": {
+    "en": "Chickpeas (dry)",
+    "ru": "Нут (сухой)"
+  },
+  "Fasola biała gotowana": {
+    "en": "Beans white cooked",
+    "ru": "Фасоль белая варёная"
+  },
+  "Fasola mung gotowana": {
+    "en": "Beans mung cooked",
+    "ru": "Фасоль mung варёная"
+  },
+  "Edamame": {
+    "en": "Edamame",
+    "ru": "Эдамаме"
+  },
+  "Soja gotowana": {
+    "en": "Soybeans cooked",
+    "ru": "Соя варёная"
+  },
+  "Seitan": {
+    "en": "Seitan",
+    "ru": "Сейтан"
+  },
+  "Tofu wędzone": {
+    "en": "Tofu smoked",
+    "ru": "Тофу копчёные"
+  },
+  "Tofu jedwabiste": {
+    "en": "Tofu jedwabiste",
+    "ru": "Тофу jedwabiste"
+  },
+  "Burger roślinny": {
+    "en": "Plant-based burger",
+    "ru": "Растительный бургер"
+  },
+  "Kiełbasa roślinna": {
+    "en": "Plant-based sausage",
+    "ru": "Растительная колбаса"
+  },
+  "Papaja": {
+    "en": "Papaya",
+    "ru": "Папайя"
+  },
+  "Liczi": {
+    "en": "Lychee",
+    "ru": "Личи"
+  },
+  "Marakuja": {
+    "en": "Passion fruit",
+    "ru": "Маракуйя"
+  },
+  "Kokos świeży": {
+    "en": "Coconut fresh",
+    "ru": "Кокос свежий"
+  },
+  "Wiórki kokosowe": {
+    "en": "Flakes kokosowe",
+    "ru": "Стружка kokosowe"
+  },
+  "Mleko kokosowe": {
+    "en": "Milk kokosowe",
+    "ru": "Молоко kokosowe"
+  },
+  "Napój kokosowy": {
+    "en": "Drink kokosowy",
+    "ru": "Напиток kokosowy"
+  },
+  "Figi świeże": {
+    "en": "Figs fresh",
+    "ru": "Инжир свежие"
+  },
+  "Figi suszone": {
+    "en": "Figs dried",
+    "ru": "Инжир сушёные"
+  },
+  "Morele suszone": {
+    "en": "Apricots dried",
+    "ru": "Абрикосы сушёные"
+  },
+  "Śliwki suszone": {
+    "en": "Prunes dried",
+    "ru": "Чернослив сушёные"
+  },
+  "Jabłko suszone": {
+    "en": "Apple dried",
+    "ru": "Яблоко сушёные"
+  },
+  "Żurawina świeża": {
+    "en": "Cranberry fresh",
+    "ru": "Клюква свежая"
+  },
+  "Żurawina suszona": {
+    "en": "Cranberry dried",
+    "ru": "Клюква сушёная"
+  },
+  "Porzeczka czarna": {
+    "en": "Currant black",
+    "ru": "Смородина чёрная"
+  },
+  "Porzeczka czerwona": {
+    "en": "Currant red",
+    "ru": "Смородина красная"
+  },
+  "Agrest": {
+    "en": "Gooseberry",
+    "ru": "Крыжовник"
+  },
+  "Aronia": {
+    "en": "Aronia",
+    "ru": "Арония"
+  },
+  "Jagody": {
+    "en": "Berries",
+    "ru": "Ягоды"
+  },
+  "Melon miodowy": {
+    "en": "Melon miodowy",
+    "ru": "Дыня miodowy"
+  },
+  "Kaki / persymona": {
+    "en": "Persimmon",
+    "ru": "Хурма"
+  },
+  "Pitaja (smoczy owoc)": {
+    "en": "Dragon fruit",
+    "ru": "Питайя (драконий фрукт)"
+  },
+  "Grejpfrut różowy": {
+    "en": "Pink grapefruit",
+    "ru": "Розовый грейпфрут"
+  },
+  "Pomarańcza krwi": {
+    "en": "Orange krwi",
+    "ru": "Апельсин krwi"
+  },
+  "Grejpfrut biały": {
+    "en": "Grapefruit white",
+    "ru": "Грейпфрут белый"
+  },
+  "Banan suszony": {
+    "en": "Banana dried",
+    "ru": "Банан сушёный"
+  },
+  "Winogrona czerwone": {
+    "en": "Grapes red",
+    "ru": "Виноград красные"
+  },
+  "Winogrona zielone": {
+    "en": "Grapes green",
+    "ru": "Виноград зелёные"
+  },
+  "Jabłko zielone": {
+    "en": "Apple green",
+    "ru": "Яблоко зелёные"
+  },
+  "Gruszka azjatycka": {
+    "en": "Pear azjatycka",
+    "ru": "Груша azjatycka"
+  },
+  "Pistacje": {
+    "en": "Pistachios",
+    "ru": "Фисташки"
+  },
+  "Orzechy pekan": {
+    "en": "Nuts pekan",
+    "ru": "Орехи pekan"
+  },
+  "Orzechy brazylijskie": {
+    "en": "Nuts brazylijskie",
+    "ru": "Орехи brazylijskie"
+  },
+  "Orzechy makadamia": {
+    "en": "Nuts makadamia",
+    "ru": "Орехи makadamia"
+  },
+  "Orzeszki piniowe": {
+    "en": "Nuts piniowe",
+    "ru": "Орешки piniowe"
+  },
+  "Orzeszki ziemne": {
+    "en": "Nuts ziemne",
+    "ru": "Орешки ziemne"
+  },
+  "Masło migdałowe": {
+    "en": "Almond butter",
+    "ru": "Миндальная паста"
+  },
+  "Masło orzechowe 100%": {
+    "en": "100% peanut butter",
+    "ru": "Арахисовая паста 100%"
+  },
+  "Krem pistacjowy": {
+    "en": "Cream/ spread pistacjowy",
+    "ru": "Крем pistacjowy"
+  },
+  "Nasiona lnu": {
+    "en": "Seeds lnu",
+    "ru": "Семена lnu"
+  },
+  "Nasiona konopi": {
+    "en": "Seeds konopi",
+    "ru": "Семена konopi"
+  },
+  "Nasiona dyni prażone": {
+    "en": "Seeds dyni roasted",
+    "ru": "Семена dyni жареные"
+  },
+  "Sezam prażony": {
+    "en": "Sesame roasted",
+    "ru": "Кунжут жареный"
+  },
+  "Mak": {
+    "en": "Poppy seeds",
+    "ru": "Мак"
+  },
+  "Amarantus (suchy)": {
+    "en": "Amaranth (dry)",
+    "ru": "Амарант (сухой)"
+  },
+  "Amarantus (gotowany)": {
+    "en": "Amaranth (cooked)",
+    "ru": "Амарант (варёный)"
+  },
+  "Olej słonecznikowy": {
+    "en": "Sunflower oil",
+    "ru": "Подсолнечное масло"
+  },
+  "Olej lniany": {
+    "en": "Oil lniany",
+    "ru": "Масло lniany"
+  },
+  "Olej sezamowy": {
+    "en": "Oil sezamowy",
+    "ru": "Масло sezamowy"
+  },
+  "Olej z awokado": {
+    "en": "Oil with awokado",
+    "ru": "Масло с awokado"
+  },
+  "Masło klarowane (ghee)": {
+    "en": "Ghee / clarified butter",
+    "ru": "Топлёное масло (гхи)"
+  },
+  "Margaryna": {
+    "en": "Margarine",
+    "ru": "Маргарин"
+  },
+  "Smalec": {
+    "en": "Lard",
+    "ru": "Смалец"
+  },
+  "Majonez light": {
+    "en": "Mayonnaise light",
+    "ru": "Майонез light"
+  },
+  "Musztarda": {
+    "en": "Mustard",
+    "ru": "Горчица"
+  },
+  "Musztarda dijon": {
+    "en": "Mustard dijon",
+    "ru": "Горчица dijon"
+  },
+  "Sos sojowy": {
+    "en": "Sauce sojowy",
+    "ru": "Соус sojowy"
+  },
+  "Sos sojowy jasny": {
+    "en": "Sauce sojowy pale",
+    "ru": "Соус sojowy светлый"
+  },
+  "Pesto bazyliowe": {
+    "en": "Pesto bazyliowe",
+    "ru": "Песто bazyliowe"
+  },
+  "Salsa pomidorowa": {
+    "en": "Tomato salsa",
+    "ru": "Томатная сальса"
+  },
+  "Guacamole": {
+    "en": "Guacamole",
+    "ru": "Гуакамоле"
+  },
+  "Sos czosnkowy": {
+    "en": "Sauce czosnkowy",
+    "ru": "Соус czosnkowy"
+  },
+  "Sos tysiąca wysp": {
+    "en": "Thousand Island dressing",
+    "ru": "Соус тысяча островов"
+  },
+  "Dressing winegret": {
+    "en": "Dressing winegret",
+    "ru": "Заправка winegret"
+  },
+  "Dressing cezara": {
+    "en": "Dressing cezara",
+    "ru": "Заправка cezara"
+  },
+  "Sos BBQ": {
+    "en": "Sauce BBQ",
+    "ru": "Соус BBQ"
+  },
+  "Sos słodko-kwaśny": {
+    "en": "Sweet and sour sauce",
+    "ru": "Кисло-сладкий соус"
+  },
+  "Sos teriyaki": {
+    "en": "Sauce teriyaki",
+    "ru": "Соус teriyaki"
+  },
+  "Sos pomidorowy (passata)": {
+    "en": "Tomato passata",
+    "ru": "Томатная пассата"
+  },
+  "Koncentrat pomidorowy": {
+    "en": "Tomato paste",
+    "ru": "Томатная паста"
+  },
+  "Ketchup bez cukru": {
+    "en": "Ketchup without cukru",
+    "ru": "Кетчуп без cukru"
+  },
+  "Ocet balsamiczny": {
+    "en": "Vinegar balsamiczny",
+    "ru": "Уксус balsamiczny"
+  },
+  "Ocet jabłkowy": {
+    "en": "Apple cider vinegar",
+    "ru": "Яблочный уксус"
+  },
+  "Harissa": {
+    "en": "Harissa",
+    "ru": "Харисса"
+  },
+  "Wasabi": {
+    "en": "Wasabi",
+    "ru": "Васаби"
+  },
+  "Tzatziki": {
+    "en": "Tzatziki",
+    "ru": "Дзадзики"
+  },
+  "Ajvar": {
+    "en": "Ajvar",
+    "ru": "Айвар"
+  },
+  "Hummus z burakiem": {
+    "en": "Hummus with burakiem",
+    "ru": "Хумус с burakiem"
+  },
+  "Pasta tahini-cytrynowa": {
+    "en": "Spread/ pasta tahini-cytrynowa",
+    "ru": "Паста tahini-cytrynowa"
+  },
+  "Pierogi ruskie": {
+    "en": "Pierogi ruskie",
+    "ru": "Вареники ruskie"
+  },
+  "Pierogi z mięsem": {
+    "en": "Meat pierogi",
+    "ru": "Вареники с мясом"
+  },
+  "Pierogi z kapustą i grzybami": {
+    "en": "Pierogi with cabbage and mushrooms",
+    "ru": "Вареники с капустой и грибами"
+  },
+  "Pierogi z serem na słodko": {
+    "en": "Sweet cheese pierogi",
+    "ru": "Вареники с сладким творогом"
+  },
+  "Bigos": {
+    "en": "Bigos",
+    "ru": "Бигос"
+  },
+  "Gołąbki": {
+    "en": "Cabbage rolls",
+    "ru": "Голубцы"
+  },
+  "Kotlet schabowy": {
+    "en": "Cutlet schabowy",
+    "ru": "Котлета schabowy"
+  },
+  "Kotlet de volaille": {
+    "en": "Chicken Kiev",
+    "ru": "Котлета по-киевски"
+  },
+  "Żurek": {
+    "en": "Sour rye soup",
+    "ru": "Журек"
+  },
+  "Barszcz czerwony": {
+    "en": "Barszcz red",
+    "ru": "Barszcz красный"
+  },
+  "Barszcz ukraiński": {
+    "en": "Ukrainian borscht",
+    "ru": "Украинский борщ"
+  },
+  "Rosół z makaronem": {
+    "en": "Broth with noodles",
+    "ru": "Бульон с лапшой"
+  },
+  "Zupa pomidorowa": {
+    "en": "Tomato soup",
+    "ru": "Томатный суп"
+  },
+  "Zupa ogórkowa": {
+    "en": "Pickle soup",
+    "ru": "Рассольник"
+  },
+  "Kapuśniak": {
+    "en": "Cabbage soup",
+    "ru": "Капустняк"
+  },
+  "Zupa pieczarkowa": {
+    "en": "Soup pieczarkowa",
+    "ru": "Суп pieczarkowa"
+  },
+  "Krem z brokułów": {
+    "en": "Broccoli cream soup",
+    "ru": "Крем-суп из брокколи"
+  },
+  "Krem z dyni": {
+    "en": "Cream/ spread with dyni",
+    "ru": "Крем с dyni"
+  },
+  "Naleśniki (ciasto)": {
+    "en": "Pancakes/ crêpes (ciasto)",
+    "ru": "Блины (ciasto)"
+  },
+  "Naleśniki z serem": {
+    "en": "Pancakes/ crêpes with serem",
+    "ru": "Блины с serem"
+  },
+  "Racuchy": {
+    "en": "Apple fritters",
+    "ru": "Оладьи"
+  },
+  "Placki z cukinii": {
+    "en": "Pancakes with cukinii",
+    "ru": "Оладьи с cukinii"
+  },
+  "Sałatka jarzynowa": {
+    "en": "Salad jarzynowa",
+    "ru": "Салат jarzynowa"
+  },
+  "Mizeria": {
+    "en": "Cucumber salad",
+    "ru": "Мицерия"
+  },
+  "Surówka z marchewki": {
+    "en": "Carrot slaw",
+    "ru": "Морковный салат"
+  },
+  "Surówka z kapusty": {
+    "en": "Cabbage slaw",
+    "ru": "Капустный салат"
+  },
+  "Śledź w śmietanie": {
+    "en": "Herring in cream",
+    "ru": "Сельдь в сметане"
+  },
+  "Tatar wołowy": {
+    "en": "Steak tartare beef",
+    "ru": "Тартар говяжий"
+  },
+  "Fasolka po bretońsku": {
+    "en": "Breton-style beans",
+    "ru": "Фасоль по-бретонски"
+  },
+  "Łazanki z kapustą": {
+    "en": "Lazanki with cabbage",
+    "ru": "Лазанки с капустой"
+  },
+  "Krokiety": {
+    "en": "Croquettes",
+    "ru": "Крокеты"
+  },
+  "Gofr wytrawny": {
+    "en": "Waffle wytrawny",
+    "ru": "Вафля wytrawny"
+  },
+  "Pizza Margherita": {
+    "en": "Pizza Margherita",
+    "ru": "Пицца Margherita"
+  },
+  "Pizza pepperoni": {
+    "en": "Pizza pepperoni",
+    "ru": "Пицца pepperoni"
+  },
+  "Pizza hawajska": {
+    "en": "Pizza hawajska",
+    "ru": "Пицца hawajska"
+  },
+  "Burger wołowy": {
+    "en": "Burger beef",
+    "ru": "Бургер говяжий"
+  },
+  "Cheeseburger": {
+    "en": "Cheeseburger",
+    "ru": "Чизбургер"
+  },
+  "Hot dog": {
+    "en": "Hot dog",
+    "ru": "Hot dog"
+  },
+  "Kebab w picie": {
+    "en": "Kebab in picie",
+    "ru": "Кебаб в picie"
+  },
+  "Gyros (mięso)": {
+    "en": "Gyros meat",
+    "ru": "Гирос (мясо)"
+  },
+  "Souvlaki z kurczaka": {
+    "en": "Chicken souvlaki",
+    "ru": "Сувлаки из курицы"
+  },
+  "Souvlaki wieprzowe": {
+    "en": "Souvlaki pork",
+    "ru": "Сувлаки свиные"
+  },
+  "Moussaka": {
+    "en": "Moussaka",
+    "ru": "Мусака"
+  },
+  "Dolmades": {
+    "en": "Dolmades",
+    "ru": "Долма"
+  },
+  "Falafel": {
+    "en": "Falafel",
+    "ru": "Фалафель"
+  },
+  "Tabbouleh": {
+    "en": "Tabbouleh",
+    "ru": "Табуле"
+  },
+  "Baklava": {
+    "en": "Baklava",
+    "ru": "Пахлава"
+  },
+  "Sheftalia": {
+    "en": "Sheftalia",
+    "ru": "Шефталия"
+  },
+  "Halloumi grillowany": {
+    "en": "Halloumi grilled",
+    "ru": "Халлуми на гриле"
+  },
+  "Sushi (nigiri łosoś)": {
+    "en": "Sushi (salmon nigiri)",
+    "ru": "Суши (нигири с лососем)"
+  },
+  "Sushi (maki ogórek)": {
+    "en": "Sushi (cucumber maki)",
+    "ru": "Суши (маки с огурцом)"
+  },
+  "Sashimi z łososia": {
+    "en": "Salmon sashimi",
+    "ru": "Сашими из лосося"
+  },
+  "Pad Thai": {
+    "en": "Pad Thai",
+    "ru": "Pad Thai"
+  },
+  "Curry z kurczakiem": {
+    "en": "Chicken curry",
+    "ru": "Карри с курицей"
+  },
+  "Ramen": {
+    "en": "Ramen",
+    "ru": "Рамен"
+  },
+  "Pho": {
+    "en": "Pho",
+    "ru": "Фо"
+  },
+  "Risotto": {
+    "en": "Risotto",
+    "ru": "Ризотто"
+  },
+  "Spaghetti Bolognese": {
+    "en": "Spaghetti Bolognese",
+    "ru": "Spaghetti Bolognese"
+  },
+  "Spaghetti Carbonara": {
+    "en": "Spaghetti Carbonara",
+    "ru": "Spaghetti Carbonara"
+  },
+  "Lasagne mięsna": {
+    "en": "Meat lasagne",
+    "ru": "Мясная лазанья"
+  },
+  "Tiramisu": {
+    "en": "Tiramisu",
+    "ru": "Тирамису"
+  },
+  "Paella": {
+    "en": "Paella",
+    "ru": "Паэлья"
+  },
+  "Tacos z kurczakiem": {
+    "en": "Chicken tacos",
+    "ru": "Тако с курицей"
+  },
+  "Burrito": {
+    "en": "Burrito",
+    "ru": "Буррито"
+  },
+  "Quesadilla": {
+    "en": "Quesadilla",
+    "ru": "Кесадилья"
+  },
+  "Nachos z serem": {
+    "en": "Nachos with serem",
+    "ru": "Начос с serem"
+  },
+  "Sałatka Cezar": {
+    "en": "Salad Cezar",
+    "ru": "Салат Cezar"
+  },
+  "Sałatka grecka": {
+    "en": "Salad grecka",
+    "ru": "Салат grecka"
+  },
+  "Sałatka z tuńczykiem": {
+    "en": "Tuna salad",
+    "ru": "Салат с тунцом"
+  },
+  "Sałatka Cobb": {
+    "en": "Salad Cobb",
+    "ru": "Салат Cobb"
+  },
+  "Wrap z kurczakiem": {
+    "en": "Chicken wrap",
+    "ru": "Ролл с курицей"
+  },
+  "Kanapka z szynką i serem": {
+    "en": "Ham and cheese sandwich",
+    "ru": "Сэндвич с ветчиной и сыром"
+  },
+  "Kanapka z tuńczykiem": {
+    "en": "Tuna sandwich",
+    "ru": "Сэндвич с тунцом"
+  },
+  "Tost z serem": {
+    "en": "Toast with serem",
+    "ru": "Тост с serem"
+  },
+  "Jajko w koszulce": {
+    "en": "Poached egg",
+    "ru": "Яйцо пашот"
+  },
+  "Jajko sadzone": {
+    "en": "Egg sadzone",
+    "ru": "Яйцо sadzone"
+  },
+  "Pancakes": {
+    "en": "Pancakes",
+    "ru": "Панкейки"
+  },
+  "Gofry słodkie": {
+    "en": "Sweet waffles",
+    "ru": "Сладкие вафли"
+  },
+  "French toast": {
+    "en": "French toast",
+    "ru": "French toast"
+  },
+  "Owsianka proteinowa": {
+    "en": "Oatmeal proteinowa",
+    "ru": "Овсянка proteinowa"
+  },
+  "Smoothie owocowe": {
+    "en": "Smoothie fruit",
+    "ru": "Смузи фруктовое"
+  },
+  "Smoothie zielone": {
+    "en": "Smoothie green",
+    "ru": "Смузи зелёные"
+  },
+  "Shake proteinowy na wodzie": {
+    "en": "Protein shake with water",
+    "ru": "Протеиновый коктейль на воде"
+  },
+  "Shake proteinowy na mleku": {
+    "en": "Protein shake with milk",
+    "ru": "Протеиновый коктейль на молоке"
+  },
+  "Lody waniliowe": {
+    "en": "Ice cream waniliowe",
+    "ru": "Мороженое waniliowe"
+  },
+  "Lody czekoladowe": {
+    "en": "Ice cream chocolate",
+    "ru": "Мороженое шоколадные"
+  },
+  "Lody owocowe": {
+    "en": "Ice cream fruit",
+    "ru": "Мороженое фруктовое"
+  },
+  "Pączek": {
+    "en": "Doughnut",
+    "ru": "Пончик"
+  },
+  "Sernik": {
+    "en": "Cheesecake",
+    "ru": "Чизкейк"
+  },
+  "Sernik na zimno": {
+    "en": "Cheesecake on zimno",
+    "ru": "Чизкейк на zimno"
+  },
+  "Brownie": {
+    "en": "Brownie",
+    "ru": "Брауни"
+  },
+  "Muffinka czekoladowa": {
+    "en": "Muffin czekoladowa",
+    "ru": "Маффин czekoladowa"
+  },
+  "Ciastko owsiane": {
+    "en": "Cookie oat",
+    "ru": "Печенье овсяные"
+  },
+  "Wafel w czekoladzie": {
+    "en": "Wafer in czekoladzie",
+    "ru": "Вафля в czekoladzie"
+  },
+  "Baton czekoladowy": {
+    "en": "Baton chocolate",
+    "ru": "Baton шоколадный"
+  },
+  "Baton proteinowy": {
+    "en": "Baton proteinowy",
+    "ru": "Baton proteinowy"
+  },
+  "Żelki": {
+    "en": "Gummies",
+    "ru": "Мармелад"
+  },
+  "Lizak": {
+    "en": "Lollipop",
+    "ru": "Леденец"
+  },
+  "Chałwa": {
+    "en": "Halva",
+    "ru": "Халва"
+  },
+  "Sezamki": {
+    "en": "Sesame snaps",
+    "ru": "Кунжутные конфеты"
+  },
+  "Ptasie mleczko": {
+    "en": "Ptasie mleczko",
+    "ru": "Ptasie mleczko"
+  },
+  "Szarlotka": {
+    "en": "Apple pie",
+    "ru": "Шарлотка"
+  },
+  "Panna cotta": {
+    "en": "Panna cotta",
+    "ru": "Panna cotta"
+  },
+  "Budyń waniliowy": {
+    "en": "Custard pudding vanilla",
+    "ru": "Пудинг ванильный"
+  },
+  "Kisiel": {
+    "en": "Fruit kissel",
+    "ru": "Кисель"
+  },
+  "Galaretka": {
+    "en": "Jelly",
+    "ru": "Желе"
+  },
+  "Czekolada biała": {
+    "en": "Chocolate white",
+    "ru": "Шоколад белая"
+  },
+  "Czekolada deserowa": {
+    "en": "Chocolate deserowa",
+    "ru": "Шоколад deserowa"
+  },
+  "Pralinki": {
+    "en": "Pralines",
+    "ru": "Пралине"
+  },
+  "Beza": {
+    "en": "Meringue",
+    "ru": "Безе"
+  },
+  "Makaroniki": {
+    "en": "Macarons",
+    "ru": "Макароны"
+  },
+  "Croissant": {
+    "en": "Croissant",
+    "ru": "Круассан"
+  },
+  "Drożdżówka": {
+    "en": "Sweet bun",
+    "ru": "Сдоба"
+  },
+  "Rogalik": {
+    "en": "Crescent roll",
+    "ru": "Рогалик"
+  },
+  "Chałka": {
+    "en": "Challah",
+    "ru": "Хала"
+  },
+  "Piernik": {
+    "en": "Gingerbread",
+    "ru": "Пряник"
+  },
+  "Makowiec": {
+    "en": "Poppy-seed roll",
+    "ru": "Маковник"
+  },
+  "Sękacz": {
+    "en": "Tree cake",
+    "ru": "Шакер"
+  },
+  "Popcorn solony": {
+    "en": "Popcorn solony",
+    "ru": "Попкорн solony"
+  },
+  "Popcorn maślany": {
+    "en": "Butter popcorn",
+    "ru": "Сливочный попкорн"
+  },
+  "Chipsy kukurydziane": {
+    "en": "Crisps corn",
+    "ru": "Чипсы кукурузные"
+  },
+  "Paluszki chlebowe": {
+    "en": "Sticks chlebowe",
+    "ru": "Палочки chlebowe"
+  },
+  "Precel": {
+    "en": "Pretzel",
+    "ru": "Крендель"
+  },
+  "Orzeszki w czekoladzie": {
+    "en": "Nuts in czekoladzie",
+    "ru": "Орешки в czekoladzie"
+  },
+  "Mieszanka studencka": {
+    "en": "Mix studencka",
+    "ru": "Смесь studencka"
+  },
+  "Kawa latte": {
+    "en": "Coffee latte",
+    "ru": "Кофе latte"
+  },
+  "Cappuccino": {
+    "en": "Cappuccino",
+    "ru": "Капучино"
+  },
+  "Flat white": {
+    "en": "Flat white",
+    "ru": "Flat white"
+  },
+  "Espresso": {
+    "en": "Espresso",
+    "ru": "Эспрессо"
+  },
+  "Kakao na mleku": {
+    "en": "Cocoa on mleku",
+    "ru": "Какао на mleku"
+  },
+  "Matcha latte": {
+    "en": "Matcha latte",
+    "ru": "Matcha latte"
+  },
+  "Herbata zielona": {
+    "en": "Tea green",
+    "ru": "Чай зелёная"
+  },
+  "Herbata owocowa": {
+    "en": "Tea fruit",
+    "ru": "Чай фруктовая"
+  },
+  "Kompot": {
+    "en": "Kompot",
+    "ru": "Компот"
+  },
+  "Lemoniada": {
+    "en": "Lemonade",
+    "ru": "Лимонад"
+  },
+  "Tonik": {
+    "en": "Tonic",
+    "ru": "Тоник"
+  },
+  "Woda smakowa": {
+    "en": "Water smakowa",
+    "ru": "Вода smakowa"
+  },
+  "Napój izotoniczny": {
+    "en": "Drink izotoniczny",
+    "ru": "Напиток izotoniczny"
+  },
+  "Sok grejpfrutowy": {
+    "en": "Juice grejpfrutowy",
+    "ru": "Сок grejpfrutowy"
+  },
+  "Sok ananasowy": {
+    "en": "Juice ananasowy",
+    "ru": "Сок ananasowy"
+  },
+  "Sok multiwitamina": {
+    "en": "Juice multiwitamina",
+    "ru": "Сок multiwitamina"
+  },
+  "Sok pomidorowy": {
+    "en": "Tomato juice",
+    "ru": "Томатный сок"
+  },
+  "Piwo bezalkoholowe": {
+    "en": "Beer bezalkoholowe",
+    "ru": "Пиво bezalkoholowe"
+  },
+  "Piwo ciemne": {
+    "en": "Beer dark",
+    "ru": "Пиво тёмное"
+  },
+  "Piwo pszeniczne": {
+    "en": "Beer pszeniczne",
+    "ru": "Пиво pszeniczne"
+  },
+  "Cydr": {
+    "en": "Cider",
+    "ru": "Сидр"
+  },
+  "Wino różowe": {
+    "en": "Rosé wine",
+    "ru": "Розовое вино"
+  },
+  "Prosecco": {
+    "en": "Prosecco",
+    "ru": "Просекко"
+  },
+  "Szampan": {
+    "en": "Champagne",
+    "ru": "Шампанское"
+  },
+  "Whisky": {
+    "en": "Whisky",
+    "ru": "Виски"
+  },
+  "Gin": {
+    "en": "Gin",
+    "ru": "Джин"
+  },
+  "Rum": {
+    "en": "Rum",
+    "ru": "Ром"
+  },
+  "Tequila": {
+    "en": "Tequila",
+    "ru": "Текила"
+  },
+  "Likier jajeczny": {
+    "en": "Liqueur jajeczny",
+    "ru": "Ликёр jajeczny"
+  },
+  "Aperol spritz": {
+    "en": "Aperol spritz",
+    "ru": "Aperol spritz"
+  },
+  "Dżem malinowy": {
+    "en": "Jam malinowy",
+    "ru": "Джем malinowy"
+  },
+  "Dżem morelowy": {
+    "en": "Jam morelowy",
+    "ru": "Джем morelowy"
+  },
+  "Marmolada": {
+    "en": "Marmalade",
+    "ru": "Мармелад"
+  },
+  "Nutella / krem czekoladowy": {
+    "en": "Nutella / chocolate spread",
+    "ru": "Nutella / шоколадная паста"
+  },
+  "Miód rzepakowy": {
+    "en": "Honey rzepakowy",
+    "ru": "Мёд rzepakowy"
+  },
+  "Syrop klonowy": {
+    "en": "Syrup klonowy",
+    "ru": "Сироп klonowy"
+  },
+  "Syrop z agawy": {
+    "en": "Syrup with agawy",
+    "ru": "Сироп с agawy"
+  },
+  "Cukier trzcinowy": {
+    "en": "Sugar trzcinowy",
+    "ru": "Сахар trzcinowy"
+  },
+  "Cukier puder": {
+    "en": "Sugar puder",
+    "ru": "Сахар puder"
+  },
+  "Stewia (słodzik)": {
+    "en": "Stevia (sweetener)",
+    "ru": "Стевия (подсластитель)"
+  },
+  "Ksylitol": {
+    "en": "Xylitol",
+    "ru": "Ксилит"
+  },
+  "Erytrytol": {
+    "en": "Erythritol",
+    "ru": "Эритрит"
+  },
+  "Dżem 0% cukru": {
+    "en": "Jam 0% cukru",
+    "ru": "Джем 0% cukru"
+  },
+  "Masło orzechowe chrupiące": {
+    "en": "Crunchy peanut butter",
+    "ru": "Хрустящая арахисовая паста"
+  },
+  "Pasta kanapkowa z tuńczyka": {
+    "en": "Tuna sandwich spread",
+    "ru": "Паста из тунца"
+  },
+  "Pasta jajeczna": {
+    "en": "Spread/ pasta jajeczna",
+    "ru": "Паста jajeczna"
+  },
+  "Pasta z awokado": {
+    "en": "Spread/ pasta with awokado",
+    "ru": "Паста с awokado"
+  },
+  "Pasta z makreli": {
+    "en": "Spread/ pasta with makreli",
+    "ru": "Паста с makreli"
+  },
+  "Twarożek ze szczypiorkiem": {
+    "en": "Cottage cheese with chives",
+    "ru": "Творог с зелёным луком"
+  },
+  "Jajko faszerowane": {
+    "en": "Egg faszerowane",
+    "ru": "Яйцо faszerowane"
+  },
+  "Sałatka z jajkiem": {
+    "en": "Egg salad",
+    "ru": "Салат с яйцом"
+  },
+  "Kanapka z awokado": {
+    "en": "Sandwich with awokado",
+    "ru": "Сэндвич с awokado"
+  },
+  "Kanapka z hummusem": {
+    "en": "Sandwich with hummusem",
+    "ru": "Сэндвич с hummusem"
+  },
+  "Owsianka overnight": {
+    "en": "Oatmeal overnight",
+    "ru": "Овсянка overnight"
+  },
+  "Chia pudding": {
+    "en": "Chia pudding",
+    "ru": "Chia pudding"
+  },
+  "Jogurt z granolą": {
+    "en": "Yogurt with granola",
+    "ru": "Йогурт с гранолой"
+  },
+  "Skyr z owocami": {
+    "en": "Skyr with owocami",
+    "ru": "Скир с owocami"
+  },
+  "Twaróg z miodem": {
+    "en": "Quark/ cottage cheese with miodem",
+    "ru": "Творог с miodem"
+  },
+  "Twaróg z rzodkiewką": {
+    "en": "Cottage cheese with radish",
+    "ru": "Творог с редисом"
+  },
+  "Szynka z indyka": {
+    "en": "Turkey ham",
+    "ru": "Ветчина из индейки"
+  },
+  "Pierś z kurczaka wędzona": {
+    "en": "Smoked chicken breast",
+    "ru": "Копчёная куриная грудка"
+  },
+  "Kiełbasa żywiecka": {
+    "en": "Zywiec sausage",
+    "ru": "Живецкая колбаса"
+  },
+  "Kiełbasa myśliwska": {
+    "en": "Hunter’s sausage",
+    "ru": "Охотничья колбаса"
+  },
+  "Metka": {
+    "en": "Metka sausage",
+    "ru": "Метка"
+  },
+  "Salami Milano": {
+    "en": "Salami Milano",
+    "ru": "Салями Milano"
+  },
+  "Prosciutto": {
+    "en": "Prosciutto",
+    "ru": "Прошутто"
+  },
+  "Pancetta": {
+    "en": "Pancetta",
+    "ru": "Панчетта"
+  },
+  "Chorizo": {
+    "en": "Chorizo",
+    "ru": "Чоризо"
+  },
+  "Warzywa na patelnię": {
+    "en": "Stir-fry vegetables",
+    "ru": "Овощи на сковороде"
+  },
+  "Mieszanka chińska": {
+    "en": "Chinese vegetable mix",
+    "ru": "Китайская смесь"
+  },
+  "Szpinak liście mrożony": {
+    "en": "Frozen spinach leaves",
+    "ru": "Замороженный шпинат"
+  },
+  "Brokuły mrożone": {
+    "en": "Broccoli frozen",
+    "ru": "Брокколи замороженные"
+  },
+  "Pizza mrożona": {
+    "en": "Pizza frozen",
+    "ru": "Пицца замороженная"
+  },
+  "Pierogi mrożone": {
+    "en": "Pierogi frozen",
+    "ru": "Вареники замороженные"
+  },
+  "Obiad gotowy z kurczakiem": {
+    "en": "Ready chicken meal",
+    "ru": "Готовый обед с курицей"
+  },
+  "Zupa krem z torebki (przygotowana)": {
+    "en": "Packet cream soup (prepared)",
+    "ru": "Крем-суп из пакета"
+  },
+  "Rosół z kostki (przygotowany)": {
+    "en": "Broth from stock cube",
+    "ru": "Бульон из кубика"
+  },
+  "Cukier waniliowy": {
+    "en": "Sugar vanilla",
+    "ru": "Сахар ванильный"
+  },
+  "Kakao 20–22%": {
+    "en": "Cocoa powder 20–22% fat",
+    "ru": "Какао 20–22%"
+  },
+  "Czekolada do picia": {
+    "en": "Chocolate for picia",
+    "ru": "Шоколад для picia"
+  },
+  "Posypka czekoladowa": {
+    "en": "Sprinkles czekoladowa",
+    "ru": "Посыпка czekoladowa"
+  },
+  "Bułka tarta panko": {
+    "en": "Roll tarta panko",
+    "ru": "Булочка tarta panko"
+  },
+  "Sezam do posypania": {
+    "en": "Sesame for posypania",
+    "ru": "Кунжут для posypania"
+  },
+  "Parmezan tarty": {
+    "en": "Parmesan tarty",
+    "ru": "Пармезан tarty"
+  },
+  "Wątróbka wieprzowa": {
+    "en": "Liver pork",
+    "ru": "Печень свиная"
+  },
+  "Ozór wołowy": {
+    "en": "Tongue beef",
+    "ru": "Язык говяжий"
+  },
+  "Flaki": {
+    "en": "Tripe",
+    "ru": "Фляки"
+  },
+  "Żeberka wołowe": {
+    "en": "Ribs beef",
+    "ru": "Рёбра говяжьи"
+  },
+  "Mostek wołowy": {
+    "en": "Brisket beef",
+    "ru": "Грудинка говяжий"
+  },
+  "Łopatka wieprzowa": {
+    "en": "Shoulder pork",
+    "ru": "Лопатка свиная"
+  },
+  "Żeberka BBQ": {
+    "en": "Ribs BBQ",
+    "ru": "Рёбра BBQ"
+  },
+  "Kurczak w panierce": {
+    "en": "Chicken in panierce",
+    "ru": "Курица в panierce"
+  },
+  "Skrzydełka Buffalo": {
+    "en": "Wings Buffalo",
+    "ru": "Крылышки Buffalo"
+  },
+  "Ryż z warzywami": {
+    "en": "Rice with warzywami",
+    "ru": "Рис с warzywami"
+  },
+  "Ryż smażony": {
+    "en": "Rice fried",
+    "ru": "Рис жареный"
+  },
+  "Danie z patelni (kurczak + ryż)": {
+    "en": "Stir-fry (chicken + rice)",
+    "ru": "Жаркое сковородка (курица + рис)"
+  },
+  "Kasza gryczana z warzywami": {
+    "en": "Buckwheat with vegetables",
+    "ru": "Гречка с овощами"
+  },
+  "Komosa z warzywami": {
+    "en": "Quinoa with warzywami",
+    "ru": "Киноа с warzywami"
+  },
+  "Oliwa extra virgin": {
+    "en": "Olive oil extra virgin",
+    "ru": "Оливковое масло extra virgin"
+  },
+  "Ser anari": {
+    "en": "Cheese anari",
+    "ru": "Сыр anari"
+  },
+  "Loukaniko": {
+    "en": "Loukaniko",
+    "ru": "Луканико"
+  },
+  "Keftedes": {
+    "en": "Keftedes",
+    "ru": "Кефтедес"
+  },
+  "Stifado": {
+    "en": "Stifado",
+    "ru": "Стифадо"
+  },
+  "Afelia": {
+    "en": "Afelia",
+    "ru": "Афелия"
+  },
+  "Kleftiko": {
+    "en": "Kleftiko",
+    "ru": "Клефтико"
+  },
+  "Tahinopita": {
+    "en": "Tahinopita",
+    "ru": "Тахинопита"
+  },
+  "Loukoumades": {
+    "en": "Loukoumades",
+    "ru": "Лукумадес"
+  },
+  "Commandaria (wino deserowe)": {
+    "en": "Commandaria (dessert wine)",
+    "ru": "Коммандария (десертное вино)"
+  },
+  "Jogurt owczy": {
+    "en": "Yogurt owczy",
+    "ru": "Йогурт owczy"
+  },
+  "Ser halloumi light": {
+    "en": "Light halloumi",
+    "ru": "Халлуми лайт"
+  },
+  "Oliwki kalamata": {
+    "en": "Olives kalamata",
+    "ru": "Оливки kalamata"
+  },
+  "Pitta cypryjska": {
+    "en": "Pitta cypryjska",
+    "ru": "Пита cypryjska"
+  },
+  "Chleb bezglutenowy": {
+    "en": "Bread bezglutenowy",
+    "ru": "Хлеб bezglutenowy"
+  },
+  "Chleb orkiszowy": {
+    "en": "Bread orkiszowy",
+    "ru": "Хлеб orkiszowy"
+  },
+  "Chleb żytni na zakwasie": {
+    "en": "Sourdough rye bread",
+    "ru": "Ржаной хлеб на закваске"
+  },
+  "Bułka hamburgerowa": {
+    "en": "Roll hamburgerowa",
+    "ru": "Булочка hamburgerowa"
+  },
+  "Bułka do hot-doga": {
+    "en": "Roll for hot-doga",
+    "ru": "Булочка для hot-doga"
+  },
+  "Grzanka czosnkowa": {
+    "en": "Toast czosnkowa",
+    "ru": "Гренка czosnkowa"
+  },
+  "Jogurt kokosowy": {
+    "en": "Yogurt kokosowy",
+    "ru": "Йогурт kokosowy"
+  },
+  "Jogurt sojowy": {
+    "en": "Yogurt sojowy",
+    "ru": "Йогурт sojowy"
+  },
+  "Ser mozzarella w zalewie": {
+    "en": "Mozzarella in brine",
+    "ru": "Моцарелла в рассоле"
+  },
+  "Serek topiony": {
+    "en": "Cheese spread topiony",
+    "ru": "Сырок topiony"
+  },
+  "Ser pleśniowy camembert light": {
+    "en": "Light camembert",
+    "ru": "Камамбер лайт"
+  },
+  "Twaróg klinek": {
+    "en": "Quark/ cottage cheese klinek",
+    "ru": "Творог klinek"
+  },
+  "Chipsy paprykowe": {
+    "en": "Crisps paprykowe",
+    "ru": "Чипсы paprykowe"
+  },
+  "Chipsy serowe": {
+    "en": "Crisps serowe",
+    "ru": "Чипсы serowe"
+  },
+  "Orzeszki solone": {
+    "en": "Nuts solone",
+    "ru": "Орешки solone"
+  },
+  "Orzeszki w miodzie": {
+    "en": "Nuts in miodzie",
+    "ru": "Орешки в miodzie"
+  },
+  "Migdały prażone": {
+    "en": "Almonds roasted",
+    "ru": "Миндаль жареные"
+  },
+  "Kukurydza prażona": {
+    "en": "Roasted corn",
+    "ru": "Жареная кукуруза"
+  },
+  "Gulasz wieprzowy": {
+    "en": "Goulash pork",
+    "ru": "Гуляш свиной"
+  },
+  "Gulasz wołowy z sosem": {
+    "en": "Beef goulash with sauce",
+    "ru": "Говяжий гуляш с соусом"
+  },
+  "Kurczak po tajsku": {
+    "en": "Chicken po tajsku",
+    "ru": "Курица po tajsku"
+  },
+  "Kurczak teriyaki": {
+    "en": "Chicken teriyaki",
+    "ru": "Курица teriyaki"
+  },
+  "Łosoś teriyaki": {
+    "en": "Salmon teriyaki",
+    "ru": "Лосось teriyaki"
+  },
+  "Dorsz w pomidorach": {
+    "en": "Cod in tomato sauce",
+    "ru": "Треска в томатах"
+  },
+  "Warzywa zapiekane": {
+    "en": "Vegetables zapiekane",
+    "ru": "Овощи zapiekane"
+  },
+  "Ziemniaki zapiekane z serem": {
+    "en": "Potatoes zapiekane with serem",
+    "ru": "Картофель zapiekane с serem"
+  },
+  "Makaron z pesto": {
+    "en": "Pasta with pesto",
+    "ru": "Паста с pesto"
+  },
+  "Makaron z tuńczykiem": {
+    "en": "Pasta with tuna",
+    "ru": "Паста с тунцом"
+  },
+  "Makaron z kurczakiem": {
+    "en": "Pasta with chicken",
+    "ru": "Паста с курицей"
+  },
+  "Sałatka z grillowanym kurczakiem": {
+    "en": "Grilled chicken salad",
+    "ru": "Салат с курицей гриль"
+  },
+  "Sałatka z halloumi": {
+    "en": "Salad with halloumi",
+    "ru": "Салат с halloumi"
+  },
+  "Bowl z quinoa i kurczakiem": {
+    "en": "Quinoa bowl with chicken",
+    "ru": "Боул с киноа и курицей"
+  },
+  "Bowl z łososiem": {
+    "en": "Salmon bowl",
+    "ru": "Боул с лососем"
+  },
+  "Boczniak": {
+    "en": "Oyster mushroom",
+    "ru": "Вёшенка"
+  },
+  "Shitake": {
+    "en": "Shiitake",
+    "ru": "Шиитаке"
+  },
+  "Kurki": {
+    "en": "Chanterelles",
+    "ru": "Лисички"
+  },
+  "Podgrzybki": {
+    "en": "Bay bolete",
+    "ru": "Подберёзовики"
+  },
+  "Borowik": {
+    "en": "Porcini",
+    "ru": "Белый гриб"
+  },
+  "Opieńki": {
+    "en": "Honey fungus",
+    "ru": "Опята"
+  },
+  "Pieczarki grillowane": {
+    "en": "Button mushrooms grilled",
+    "ru": "Шампиньоны на гриле"
+  },
+  "Papryka ostra": {
+    "en": "Pepper ostra",
+    "ru": "Перец ostra"
+  },
+  "Jalapeño": {
+    "en": "Jalapeño",
+    "ru": "Jalapeño"
+  },
+  "Cukinia żółta": {
+    "en": "Courgette yellow",
+    "ru": "Цукини жёлтая"
+  },
+  "Kabaczek": {
+    "en": "Summer squash",
+    "ru": "Кабачок"
+  },
+  "Dynia hokkaido": {
+    "en": "Pumpkin hokkaido",
+    "ru": "Тыква hokkaido"
+  },
+  "Dynia piżmowa": {
+    "en": "Butternut squash",
+    "ru": "Мускатная тыква"
+  },
+  "Bataty pieczone": {
+    "en": "Sweet potato roasted",
+    "ru": "Батат печёные"
+  },
+  "Bataty puree": {
+    "en": "Sweet potato puree",
+    "ru": "Батат puree"
+  },
+  "Marchew baby": {
+    "en": "Carrot baby",
+    "ru": "Морковь baby"
+  },
+  "Rzepa gotowana": {
+    "en": "Turnip cooked",
+    "ru": "Репа варёная"
+  },
+  "Kalarepa": {
+    "en": "Kohlrabi",
+    "ru": "Кольраби"
+  },
+  "Kalarepa gotowana": {
+    "en": "Kohlrabi cooked",
+    "ru": "Кольраби варёная"
+  },
+  "Pory duszony": {
+    "en": "Leeks stewed",
+    "ru": "Порей тушёный"
+  },
+  "Cebula karmelizowana": {
+    "en": "Onion karmelizowana",
+    "ru": "Лук karmelizowana"
+  },
+  "Czosnek prażony": {
+    "en": "Garlic roasted",
+    "ru": "Чеснок жареный"
+  },
+  "Pomidory koktajlowe": {
+    "en": "Tomatoes koktajlowe",
+    "ru": "Помидоры koktajlowe"
+  },
+  "Pomidory malinowe": {
+    "en": "Tomatoes malinowe",
+    "ru": "Помидоры malinowe"
+  },
+  "Ogórek gruntowy": {
+    "en": "Cucumber gruntowy",
+    "ru": "Огурец gruntowy"
+  },
+  "Ogórek małosolny": {
+    "en": "Lightly salted cucumber",
+    "ru": "Малосольный огурец"
+  },
+  "Kapusta włoska": {
+    "en": "Savoy cabbage",
+    "ru": "Савойская капуста"
+  },
+  "Kapusta pekińska gotowana": {
+    "en": "Cooked napa cabbage",
+    "ru": "Варёная пекинская капуста"
+  },
+  "Sałata dębolistna": {
+    "en": "Oak leaf lettuce",
+    "ru": "Дуболистный салат"
+  },
+  "Roszponka": {
+    "en": "Lamb’s lettuce",
+    "ru": "Корн"
+  },
+  "Pak choi": {
+    "en": "Pak choi",
+    "ru": "Pak choi"
+  },
+  "Bok choy": {
+    "en": "Bok choy",
+    "ru": "Bok choy"
+  },
+  "Szpinak baby": {
+    "en": "Spinach baby",
+    "ru": "Шпинат baby"
+  },
+  "Jarmuż chipsy": {
+    "en": "Kale chipsy",
+    "ru": "Кале chipsy"
+  },
+  "Rukola dzika": {
+    "en": "Rocket dzika",
+    "ru": "Рукола dzika"
+  },
+  "Kiełki brokuła": {
+    "en": "Broccoli sprouts",
+    "ru": "Проростки брокколи"
+  },
+  "Kiełki lucerny": {
+    "en": "Sprouts lucerny",
+    "ru": "Проростки lucerny"
+  },
+  "Kiełki słonecznika": {
+    "en": "Sunflower sprouts",
+    "ru": "Проростки подсолнечника"
+  },
+  "Groszek cukrowy": {
+    "en": "Green peas cukrowy",
+    "ru": "Зелёный горошек cukrowy"
+  },
+  "Groszek śnieżny": {
+    "en": "Snow peas",
+    "ru": "Сахарный горошек"
+  },
+  "Fasolka edamame w strąkach": {
+    "en": "Edamame in pods",
+    "ru": "Эдамаме в стручках"
+  },
+  "Kukurydza cukrowa gotowana": {
+    "en": "Corn cukrowa cooked",
+    "ru": "Кукуруза cukrowa варёная"
+  },
+  "Szparagi zielone": {
+    "en": "Asparagus green",
+    "ru": "Спаржа зелёные"
+  },
+  "Szparagi białe": {
+    "en": "Asparagus white",
+    "ru": "Спаржа белые"
+  },
+  "Karczochy z puszki": {
+    "en": "Artichokes with puszki",
+    "ru": "Артишоки с puszki"
+  },
+  "Seler naciowy duszony": {
+    "en": "Celery naciowy stewed",
+    "ru": "Сельдерей naciowy тушёный"
+  },
+  "Pietruszka korzeń gotowana": {
+    "en": "Cooked parsley root",
+    "ru": "Варёный корень петрушки"
+  },
+  "Rzepa szwedzka / brukiew": {
+    "en": "Swede / rutabaga",
+    "ru": "Брюква"
+  },
+  "Cykoria": {
+    "en": "Chicory",
+    "ru": "Цикорий"
+  },
+  "Skorzonera": {
+    "en": "Salsify",
+    "ru": "Козелец"
+  },
+  "Rabarbar": {
+    "en": "Rhubarb",
+    "ru": "Ревень"
+  },
+  "Rabarbar duszony z cukrem": {
+    "en": "Rhubarb stewed with cukrem",
+    "ru": "Ревень тушёный с cukrem"
+  },
+  "Jabłko czerwone": {
+    "en": "Apple red",
+    "ru": "Яблоко красные"
+  },
+  "Jabłko złote": {
+    "en": "Golden apple",
+    "ru": "Яблоко голден"
+  },
+  "Gruszka konferencja": {
+    "en": "Pear konferencja",
+    "ru": "Груша konferencja"
+  },
+  "Śliwka węgierka": {
+    "en": "Italian prune plum",
+    "ru": "Венгерка"
+  },
+  "Śliwka renkloda": {
+    "en": "Plum renkloda",
+    "ru": "Слива renkloda"
+  },
+  "Czereśnia kordia": {
+    "en": "Sweet cherry kordia",
+    "ru": "Черешня kordia"
+  },
+  "Wiśnia dżemowa": {
+    "en": "Jam cherry",
+    "ru": "Вишня для джема"
+  },
+  "Morela świeża": {
+    "en": "Apricot fresh",
+    "ru": "Абрикос свежая"
+  },
+  "Brzoskwinia płaska": {
+    "en": "Flat peach",
+    "ru": "Плоский персик"
+  },
+  "Nektarynka żółta": {
+    "en": "Nectarine yellow",
+    "ru": "Нектарин жёлтая"
+  },
+  "Winogrono ciemne": {
+    "en": "Grape dark",
+    "ru": "Виноград тёмное"
+  },
+  "Rodzynki sułtańskie": {
+    "en": "Sultanas",
+    "ru": "Светлый изюм"
+  },
+  "Rodzynki złote": {
+    "en": "Golden raisins",
+    "ru": "Золотой изюм"
+  },
+  "Daktyle medjool": {
+    "en": "Dates medjool",
+    "ru": "Финики medjool"
+  },
+  "Figi w syropie": {
+    "en": "Figs in syropie",
+    "ru": "Инжир в syropie"
+  },
+  "Ananas z puszki": {
+    "en": "Pineapple with puszki",
+    "ru": "Ананас с puszki"
+  },
+  "Brzoskwinie z puszki": {
+    "en": "Peaches with puszki",
+    "ru": "Персики с puszki"
+  },
+  "Mandarynka w puszce": {
+    "en": "Mandarin in puszce",
+    "ru": "Мандарин в puszce"
+  },
+  "Kompot wiśniowy": {
+    "en": "Cherry kompot",
+    "ru": "Вишнёвый компот"
+  },
+  "Kompot jabłkowy": {
+    "en": "Apple kompot",
+    "ru": "Яблочный компот"
+  },
+  "Mus jabłkowy": {
+    "en": "Apple sauce",
+    "ru": "Яблочное пюре"
+  },
+  "Mus jabłkowy bez cukru": {
+    "en": "Unsweetened apple sauce",
+    "ru": "Яблочное пюре без сахара"
+  },
+  "Owocowe puree dla dorosłych": {
+    "en": "Fruit puree",
+    "ru": "Фруктовое пюре"
+  },
+  "Koktajl owocowy z puszki": {
+    "en": "Cocktail fruit with puszki",
+    "ru": "Коктейль фруктовый с puszki"
+  },
+  "Granat ziarna": {
+    "en": "Pomegranate ziarna",
+    "ru": "Гранат ziarna"
+  },
+  "Arbuz bez pestek": {
+    "en": "Watermelon without pestek",
+    "ru": "Арбуз без pestek"
+  },
+  "Melon cantaloupe": {
+    "en": "Melon cantaloupe",
+    "ru": "Дыня cantaloupe"
+  },
+  "Melon galia": {
+    "en": "Melon galia",
+    "ru": "Дыня galia"
+  },
+  "Banan mały": {
+    "en": "Small banana",
+    "ru": "Маленький банан"
+  },
+  "Banan duży": {
+    "en": "Large banana",
+    "ru": "Большой банан"
+  },
+  "Kiwi złote": {
+    "en": "Golden kiwi",
+    "ru": "Золотое киви"
+  },
+  "Limonka sok": {
+    "en": "Lime sok",
+    "ru": "Лайм sok"
+  },
+  "Cytryna sok": {
+    "en": "Lemon sok",
+    "ru": "Лимон sok"
+  },
+  "Pomarańcza sok świeży": {
+    "en": "Fresh orange juice",
+    "ru": "Свежевыжатый апельсиновый сок"
+  },
+  "Grejpfrut różowy miąższ": {
+    "en": "Pink grapefruit flesh",
+    "ru": "Мякоть розового грейпфрута"
+  },
+  "Mandarynka klementynka": {
+    "en": "Mandarin klementynka",
+    "ru": "Мандарин klementynka"
+  },
+  "Pomelo": {
+    "en": "Pomelo",
+    "ru": "Помело"
+  },
+  "Kumkwat": {
+    "en": "Kumquat",
+    "ru": "Кумкват"
+  },
+  "Karambola": {
+    "en": "Starfruit",
+    "ru": "Карамбола"
+  },
+  "Guawa": {
+    "en": "Guava",
+    "ru": "Гуава"
+  },
+  "Feijoa": {
+    "en": "Feijoa",
+    "ru": "Фейхоа"
+  },
+  "Longan": {
+    "en": "Longan",
+    "ru": "Лонган"
+  },
+  "Rambutan": {
+    "en": "Rambutan",
+    "ru": "Рамбутан"
+  },
+  "Jackfruit": {
+    "en": "Jackfruit",
+    "ru": "Джекфрут"
+  },
+  "Durian": {
+    "en": "Durian",
+    "ru": "Дуриан"
+  },
+  "Tamarind": {
+    "en": "Tamarind",
+    "ru": "Тамаринд"
+  },
+  "Jagody goji": {
+    "en": "Berries goji",
+    "ru": "Ягоды goji"
+  },
+  "Jagody acai (pulpa)": {
+    "en": "Açaí pulp",
+    "ru": "Асаи (пюре)"
+  },
+  "Jagody camu camu": {
+    "en": "Berries camu camu",
+    "ru": "Ягоды camu camu"
+  },
+  "Physalis": {
+    "en": "Physalis",
+    "ru": "Физалис"
+  },
+  "Pigwa": {
+    "en": "Quince",
+    "ru": "Айва"
+  },
+  "Pigwa pieczona": {
+    "en": "Quince roasted",
+    "ru": "Айва печёная"
+  },
+  "Dereń": {
+    "en": "Cornelian cherry",
+    "ru": "Кизил"
+  },
+  "Jarzębina": {
+    "en": "Rowanberry",
+    "ru": "Рябина"
+  },
+  "Głóg": {
+    "en": "Hawthorn",
+    "ru": "Боярышник"
+  },
+  "Mirabelki": {
+    "en": "Mirabelle plums",
+    "ru": "Мирабель"
+  },
+  "Tarnina": {
+    "en": "Sloe",
+    "ru": "Тёрн"
+  },
+  "Jajko od kury wiejskiej": {
+    "en": "Free-range egg",
+    "ru": "Деревенское яйцо"
+  },
+  "Jajko XL": {
+    "en": "Egg XL",
+    "ru": "Яйцо XL"
+  },
+  "Jajko M": {
+    "en": "Egg M",
+    "ru": "Яйцо M"
+  },
+  "Białko jajka w proszku": {
+    "en": "Egg white powder",
+    "ru": "Яичный белок в порошке"
+  },
+  "Jajko w proszku": {
+    "en": "Egg in proszku",
+    "ru": "Яйцо в proszku"
+  },
+  "Jogurt naturalny 1,5%": {
+    "en": "Natural yogurt 1.5%",
+    "ru": "Натуральный йогурт 1,5%"
+  },
+  "Jogurt wysokobiałkowy": {
+    "en": "High-protein yogurt",
+    "ru": "Высокобелковый йогурт"
+  },
+  "Jogurt pitny truskawkowy": {
+    "en": "Yogurt pitny strawberry",
+    "ru": "Йогурт pitny клубничный"
+  },
+  "Jogurt pitny waniliowy": {
+    "en": "Yogurt pitny vanilla",
+    "ru": "Йогурт pitny ванильный"
+  },
+  "Kefir 1,5%": {
+    "en": "Kefir 1,5%",
+    "ru": "Кефир 1,5%"
+  },
+  "Kefir 3,2%": {
+    "en": "Kefir 3,2%",
+    "ru": "Кефир 3,2%"
+  },
+  "Maślanka 0,5%": {
+    "en": "Buttermilk 0,5%",
+    "ru": "Пахта 0,5%"
+  },
+  "Mleko 1,5%": {
+    "en": "Milk 1,5%",
+    "ru": "Молоко 1,5%"
+  },
+  "Mleko 3,8%": {
+    "en": "Milk 3,8%",
+    "ru": "Молоко 3,8%"
+  },
+  "Mleko bez laktozy 0%": {
+    "en": "Lactose-free milk 0%",
+    "ru": "Обезжиренное безлактозное молоко"
+  },
+  "Mleko bez laktozy 3,2%": {
+    "en": "Lactose-free milk 3.2%",
+    "ru": "Безлактозное молоко 3,2%"
+  },
+  "Napój ryżowy": {
+    "en": "Rice drink",
+    "ru": "Рисовый напиток"
+  },
+  "Napój orzechowy laskowy": {
+    "en": "Hazelnut drink",
+    "ru": "Фундуковый напиток"
+  },
+  "Napój konopny": {
+    "en": "Drink konopny",
+    "ru": "Напиток konopny"
+  },
+  "Napój grochowy": {
+    "en": "Drink grochowy",
+    "ru": "Напиток grochowy"
+  },
+  "Śmietana 9%": {
+    "en": "Sour cream 9%",
+    "ru": "Сметана 9%"
+  },
+  "Śmietana 10%": {
+    "en": "Sour cream 10%",
+    "ru": "Сметана 10%"
+  },
+  "Śmietana 20%": {
+    "en": "Sour cream 20%",
+    "ru": "Сметана 20%"
+  },
+  "Kremówka 30%": {
+    "en": "Cream puff cake 30%",
+    "ru": "Кремовка 30%"
+  },
+  "Kremówka 36%": {
+    "en": "Cream puff cake 36%",
+    "ru": "Кремовка 36%"
+  },
+  "Serek homogenizowany waniliowy": {
+    "en": "Vanilla fromage frais",
+    "ru": "Ванильный творожок"
+  },
+  "Serek homogenizowany truskawkowy": {
+    "en": "Strawberry fromage frais",
+    "ru": "Клубничный творожок"
+  },
+  "Almette / serek puszysty": {
+    "en": "Almette / whipped cream cheese",
+    "ru": "Almette / воздушный сырок"
+  },
+  "Serek kanapkowy ziołowy": {
+    "en": "Herbed sandwich spread",
+    "ru": "Творожный сыр с зеленью"
+  },
+  "Ser kozi miękki": {
+    "en": "Soft goat cheese",
+    "ru": "Мягкий козий сыр"
+  },
+  "Ser kozi twardy": {
+    "en": "Cheese kozi twardy",
+    "ru": "Сыр kozi twardy"
+  },
+  "Ser owczy": {
+    "en": "Cheese owczy",
+    "ru": "Сыр owczy"
+  },
+  "Pecorino": {
+    "en": "Pecorino",
+    "ru": "Пекорино"
+  },
+  "Roquefort": {
+    "en": "Roquefort",
+    "ru": "Рокфор"
+  },
+  "Gorgonzola": {
+    "en": "Gorgonzola",
+    "ru": "Горгонзола"
+  },
+  "Ser halloumi miętowy": {
+    "en": "Mint halloumi",
+    "ru": "Халлуми с мятой"
+  },
+  "Ser mozzarella bufala": {
+    "en": "Buffalo mozzarella",
+    "ru": "Моцарелла буффало"
+  },
+  "Scamorza": {
+    "en": "Scamorza",
+    "ru": "Скаморца"
+  },
+  "Provolone": {
+    "en": "Provolone",
+    "ru": "Проволоне"
+  },
+  "Manchego": {
+    "en": "Manchego",
+    "ru": "Манчего"
+  },
+  "Ser cheddar light": {
+    "en": "Light cheddar",
+    "ru": "Чеддер лайт"
+  },
+  "Ser żółty light": {
+    "en": "Light yellow cheese",
+    "ru": "Полутвёрдый сыр лайт"
+  },
+  "Ser topiony w plasterkach": {
+    "en": "Sliced processed cheese",
+    "ru": "Плавленый сыр ломтиками"
+  },
+  "Ser wędzony": {
+    "en": "Cheese smoked",
+    "ru": "Сыр копчёный"
+  },
+  "Kurczak całe mięso bez skóry": {
+    "en": "Chicken meat, skinless",
+    "ru": "Куриное мясо без кожи"
+  },
+  "Korpus z kurczaka": {
+    "en": "Chicken carcass",
+    "ru": "Куриная тушка"
+  },
+  "Skrzydełko z kurczaka surowe": {
+    "en": "Raw chicken wing",
+    "ru": "Сырое куриное крылышко"
+  },
+  "Filet z indyka wędzony": {
+    "en": "Smoked turkey fillet",
+    "ru": "Копчёное филе индейки"
+  },
+  "Kiełbasa z indyka": {
+    "en": "Turkey sausage",
+    "ru": "Колбаса из индейки"
+  },
+  "Szynka konserwowa": {
+    "en": "Ham canned",
+    "ru": "Ветчина консервированная"
+  },
+  "Szynka szwarcwaldzka": {
+    "en": "Ham szwarcwaldzka",
+    "ru": "Ветчина szwarcwaldzka"
+  },
+  "Szynka iberyjska": {
+    "en": "Ham iberyjska",
+    "ru": "Ветчина iberyjska"
+  },
+  "Kiełbasa podwawelska": {
+    "en": "Sausage podwawelska",
+    "ru": "Колбаса podwawelska"
+  },
+  "Kiełbasa toruńska": {
+    "en": "Torun sausage",
+    "ru": "Торуньская колбаса"
+  },
+  "Kiełbasa zwyczajna": {
+    "en": "Sausage zwyczajna",
+    "ru": "Колбаса zwyczajna"
+  },
+  "Serdelki": {
+    "en": "Vienna sausages",
+    "ru": "Сардельки"
+  },
+  "Parówki cielęce": {
+    "en": "Veal frankfurters",
+    "ru": "Телячьи сосиски"
+  },
+  "Kabanosy drobiowe": {
+    "en": "Kabanos sausages poultry",
+    "ru": "Кабаносы куриные"
+  },
+  "Salami pikantne": {
+    "en": "Salami pikantne",
+    "ru": "Салями pikantne"
+  },
+  "Pepperoni": {
+    "en": "Pepperoni",
+    "ru": "Пепперони"
+  },
+  "Mortadela z pistacjami": {
+    "en": "Mortadella with pistacjami",
+    "ru": "Мортаделла с pistacjami"
+  },
+  "Pasztet z królika": {
+    "en": "Rabbit pâté",
+    "ru": "Паштет из кролика"
+  },
+  "Pasztet z wątróbki": {
+    "en": "Liver pâté",
+    "ru": "Паштет из печени"
+  },
+  "Mielonka drobiowa": {
+    "en": "Luncheon meat poultry",
+    "ru": "Ветчинная колбаса куриная"
+  },
+  "Kiszka pasztetowa": {
+    "en": "Sausage loaf pasztetowa",
+    "ru": "Кишка pasztetowa"
+  },
+  "Słonina": {
+    "en": "Fatback",
+    "ru": "Сало"
+  },
+  "Smalec gęsi": {
+    "en": "Goose fat",
+    "ru": "Гусиный жир"
+  },
+  "Gęś surowa": {
+    "en": "Goose raw",
+    "ru": "Гусь сырая"
+  },
+  "Kaczka surowa": {
+    "en": "Duck raw",
+    "ru": "Утка сырая"
+  },
+  "Struś": {
+    "en": "Ostrich",
+    "ru": "Страус"
+  },
+  "Dzik": {
+    "en": "Wild boar",
+    "ru": "Кабан"
+  },
+  "Sarna": {
+    "en": "Roe deer",
+    "ru": "Косуля"
+  },
+  "Jeleń": {
+    "en": "Venison",
+    "ru": "Оленина"
+  },
+  "Cielęcina mielona": {
+    "en": "Veal minced",
+    "ru": "Телятина фарш"
+  },
+  "Jagnięcina mielona": {
+    "en": "Lamb minced",
+    "ru": "Ягнятина фарш"
+  },
+  "Żeberka jagnięce": {
+    "en": "Lamb ribs",
+    "ru": "Бараньи рёбра"
+  },
+  "Karkówka pieczona": {
+    "en": "Pork neck roasted",
+    "ru": "Шея свиная печёная"
+  },
+  "Schab pieczony": {
+    "en": "Pork loin roasted",
+    "ru": "Корейка печёный"
+  },
+  "Polędwica wieprzowa pieczona": {
+    "en": "Loin/ tenderloin pork roasted",
+    "ru": "Вырезка свиная печёная"
+  },
+  "Golonka pieczona": {
+    "en": "Pork knuckle roasted",
+    "ru": "Рулька печёная"
+  },
+  "Żeberka pieczone": {
+    "en": "Ribs roasted",
+    "ru": "Рёбра печёные"
+  },
+  "Łosoś surowy": {
+    "en": "Salmon raw",
+    "ru": "Лосось сырой"
+  },
+  "Łosoś grillowany": {
+    "en": "Salmon grilled",
+    "ru": "Лосось на гриле"
+  },
+  "Pstrąg tęczowy": {
+    "en": "Rainbow trout",
+    "ru": "Радужная форель"
+  },
+  "Pstrąg łososiowy": {
+    "en": "Salmon trout",
+    "ru": "Лососёвая форель"
+  },
+  "Sielawa": {
+    "en": "Vendace",
+    "ru": "Ряпушка"
+  },
+  "Sieja": {
+    "en": "Whitefish",
+    "ru": "Сиг"
+  },
+  "Węgorz": {
+    "en": "Eel",
+    "ru": "Угорь"
+  },
+  "Węgorz wędzony": {
+    "en": "Eel smoked",
+    "ru": "Угорь копчёный"
+  },
+  "Dorsz świeży": {
+    "en": "Cod fresh",
+    "ru": "Треска свежий"
+  },
+  "Dorsz wędzony": {
+    "en": "Cod smoked",
+    "ru": "Треска копчёный"
+  },
+  "Morszczuk": {
+    "en": "Hake",
+    "ru": "Хек"
+  },
+  "Czarniak": {
+    "en": "Coley",
+    "ru": "Сайда"
+  },
+  "Plamiak": {
+    "en": "Haddock",
+    "ru": "Пикша"
+  },
+  "Halibut grenlandzki": {
+    "en": "Halibut grenlandzki",
+    "ru": "Палтус grenlandzki"
+  },
+  "Turbot": {
+    "en": "Turbot",
+    "ru": "Тюрбо"
+  },
+  "Ling": {
+    "en": "Ling",
+    "ru": "Мольва"
+  },
+  "Sardynka świeża": {
+    "en": "Sardine fresh",
+    "ru": "Сардина свежая"
+  },
+  "Szprotki w oleju": {
+    "en": "Sprats in oleju",
+    "ru": "Шпроты в oleju"
+  },
+  "Szprotki wędzone": {
+    "en": "Sprats smoked",
+    "ru": "Шпроты копчёные"
+  },
+  "Śledź wędzony": {
+    "en": "Herring smoked",
+    "ru": "Сельдь копчёный"
+  },
+  "Śledź w occie": {
+    "en": "Herring in occie",
+    "ru": "Сельдь в occie"
+  },
+  "Makrela w pomidorach": {
+    "en": "Mackerel in tomato sauce",
+    "ru": "Скумбрия в томатах"
+  },
+  "Tuńczyk w pomidorach": {
+    "en": "Tuna in tomato sauce",
+    "ru": "Тунец в томатах"
+  },
+  "Łosoś w sosie własnym": {
+    "en": "Salmon in brine",
+    "ru": "Лосось в собственном соку"
+  },
+  "Krewetki gotowane": {
+    "en": "Prawns cooked",
+    "ru": "Креветки варёные"
+  },
+  "Krewetki smażone": {
+    "en": "Prawns fried",
+    "ru": "Креветки жареные"
+  },
+  "Langustynki": {
+    "en": "Langoustines",
+    "ru": "Лангустины"
+  },
+  "Ośmiornica": {
+    "en": "Octopus",
+    "ru": "Осьминог"
+  },
+  "Mątwa": {
+    "en": "Cuttlefish",
+    "ru": "Каракатица"
+  },
+  "Przegrzebki": {
+    "en": "Scallops",
+    "ru": "Гребешки"
+  },
+  "Małże nowozelandzkie": {
+    "en": "Mussels nowozelandzkie",
+    "ru": "Мидии nowozelandzkie"
+  },
+  "Ikra łososia": {
+    "en": "Salmon roe",
+    "ru": "Икра лосося"
+  },
+  "Ikra dorsza": {
+    "en": "Roe dorsza",
+    "ru": "Икра dorsza"
+  },
+  "Ryba z patelni (filet)": {
+    "en": "Fish with patelni (filet)",
+    "ru": "Рыба с patelni (filet)"
+  },
+  "Paluszki rybne": {
+    "en": "Sticks rybne",
+    "ru": "Палочки rybne"
+  },
+  "Sałatka rybna": {
+    "en": "Salad rybna",
+    "ru": "Салат rybna"
+  },
+  "Sałatka z krewetek": {
+    "en": "Salad with krewetek",
+    "ru": "Салат с krewetek"
+  },
+  "Zupa pieczarkowa ze śmietaną": {
+    "en": "Mushroom soup with cream",
+    "ru": "Грибной суп со сметаной"
+  },
+  "Zupa jarzynowa": {
+    "en": "Soup jarzynowa",
+    "ru": "Суп jarzynowa"
+  },
+  "Zupa kalafiorowa": {
+    "en": "Soup kalafiorowa",
+    "ru": "Суп kalafiorowa"
+  },
+  "Zupa szczawiowa": {
+    "en": "Soup szczawiowa",
+    "ru": "Суп szczawiowa"
+  },
+  "Zupa grochowa": {
+    "en": "Soup grochowa",
+    "ru": "Суп grochowa"
+  },
+  "Zupa fasolowa": {
+    "en": "Soup fasolowa",
+    "ru": "Суп fasolowa"
+  },
+  "Zupa rybna": {
+    "en": "Soup rybna",
+    "ru": "Суп rybna"
+  },
+  "Zupa gulaszowa": {
+    "en": "Soup gulaszowa",
+    "ru": "Суп gulaszowa"
+  },
+  "Krem z pomidorów": {
+    "en": "Tomato cream soup",
+    "ru": "Томатный крем-суп"
+  },
+  "Krem z pieczarek": {
+    "en": "Cream/ spread with pieczarek",
+    "ru": "Крем с pieczarek"
+  },
+  "Krem z pora": {
+    "en": "Cream/ spread with pora",
+    "ru": "Крем с pora"
+  },
+  "Krem z kalafiora": {
+    "en": "Cream/ spread with kalafiora",
+    "ru": "Крем с kalafiora"
+  },
+  "Rosół czysty": {
+    "en": "Broth czysty",
+    "ru": "Бульон czysty"
+  },
+  "Rosół z kury z makaronem": {
+    "en": "Chicken broth with noodles",
+    "ru": "Куриный бульон с лапшой"
+  },
+  "Flaki po warszawsku": {
+    "en": "Warsaw-style tripe soup",
+    "ru": "Фляки по-варшавски"
+  },
+  "Kapuśniak na żeberkach": {
+    "en": "Cabbage soup with ribs",
+    "ru": "Капустняк на рёбрышках"
+  },
+  "Kwaśnica": {
+    "en": "Sauerkraut soup",
+    "ru": "Квасни́ца"
+  },
+  "Żurek ze kiełbasą": {
+    "en": "Sour rye soup with sausage",
+    "ru": "Журек с колбасой"
+  },
+  "Barszcz z uszkami": {
+    "en": "Borscht with dumplings",
+    "ru": "Борщ с ушками"
+  },
+  "Chłodnik litewski": {
+    "en": "Cold beet soup litewski",
+    "ru": "Холодник litewski"
+  },
+  "Okroshka": {
+    "en": "Okroshka",
+    "ru": "Окрошка"
+  },
+  "Gazpacho": {
+    "en": "Gazpacho",
+    "ru": "Гаспачо"
+  },
+  "Minestrone": {
+    "en": "Minestrone",
+    "ru": "Минестроне"
+  },
+  "Zupa miso": {
+    "en": "Soup miso",
+    "ru": "Суп miso"
+  },
+  "Tom yum": {
+    "en": "Tom yum",
+    "ru": "Tom yum"
+  },
+  "Zupa kokosowa z kurczakiem": {
+    "en": "Coconut chicken soup",
+    "ru": "Кокосовый суп с курицей"
+  },
+  "Chleb tostowy maślany": {
+    "en": "Buttered toast bread",
+    "ru": "Сливочный тостовый хлеб"
+  },
+  "Chleb wieloziarnisty": {
+    "en": "Bread wieloziarnisty",
+    "ru": "Хлеб wieloziarnisty"
+  },
+  "Chleb słonecznikowy": {
+    "en": "Sunflower-seed bread",
+    "ru": "Хлеб с семечками"
+  },
+  "Chleb z dynią": {
+    "en": "Pumpkin-seed bread",
+    "ru": "Хлеб с тыквой"
+  },
+  "Chleb bez drożdży": {
+    "en": "Yeast-free bread",
+    "ru": "Бездрожжевой хлеб"
+  },
+  "Bułka kajzerka pełnoziarnista": {
+    "en": "Wholegrain kaiser roll",
+    "ru": "Цельнозерновая кайзерка"
+  },
+  "Bułka mleczna": {
+    "en": "Roll mleczna",
+    "ru": "Булочка mleczna"
+  },
+  "Bułka maślana": {
+    "en": "Butter roll",
+    "ru": "Сдобная булочка"
+  },
+  "Precel maślany": {
+    "en": "Butter pretzel",
+    "ru": "Сливочный крендель"
+  },
+  "Bretzel": {
+    "en": "Pretzel",
+    "ru": "Брецель"
+  },
+  "Focaccia": {
+    "en": "Focaccia",
+    "ru": "Фокачча"
+  },
+  "Pita pełnoziarnista": {
+    "en": "Pita wholegrain",
+    "ru": "Пита цельнозерновая"
+  },
+  "Lavash": {
+    "en": "Lavash",
+    "ru": "Лаваш"
+  },
+  "Tortilla spinach": {
+    "en": "Tortilla spinach",
+    "ru": "Тортилья spinach"
+  },
+  "Naleśniki pełnoziarniste": {
+    "en": "Pancakes/ crêpes wholegrain",
+    "ru": "Блины цельнозерновые"
+  },
+  "Omlet z warzywami": {
+    "en": "Omelette with warzywami",
+    "ru": "Омлет с warzywami"
+  },
+  "Omlet z serem": {
+    "en": "Omelette with serem",
+    "ru": "Омлет с serem"
+  },
+  "Omlet z szynką": {
+    "en": "Ham omelette",
+    "ru": "Омлет с ветчиной"
+  },
+  "Jajecznica na maśle": {
+    "en": "Scrambled eggs in butter",
+    "ru": "Яичница на масле"
+  },
+  "Jajecznica na oliwie": {
+    "en": "Scrambled eggs in olive oil",
+    "ru": "Яичница на оливковом масле"
+  },
+  "Jajecznica z warzywami na oliwie": {
+    "en": "Scrambled eggs with vegetables in olive oil",
+    "ru": "Яичница с овощами на оливковом масле"
+  },
+  "Omlet na oliwie": {
+    "en": "Omelette in olive oil",
+    "ru": "Омлет на оливковом масле"
+  },
+  "Jajko sadzone na oliwie": {
+    "en": "Fried egg in olive oil",
+    "ru": "Яичница-глазунья на оливковом масле"
+  },
+  "Pierś z kurczaka smażona na oliwie": {
+    "en": "Chicken breast fried in olive oil",
+    "ru": "Куриная грудка на оливковом масле"
+  },
+  "Tofu smażone na oliwie": {
+    "en": "Tofu fried in olive oil",
+    "ru": "Тофу на оливковом масле"
+  },
+  "Dorsz smażony na oliwie": {
+    "en": "Cod fried in olive oil",
+    "ru": "Треска на оливковом масле"
+  },
+  "Łosoś smażony na oliwie": {
+    "en": "Salmon fried in olive oil",
+    "ru": "Лосось на оливковом масле"
+  },
+  "Warzywa smażone na oliwie": {
+    "en": "Vegetables fried in olive oil",
+    "ru": "Овощи на оливковом масле"
+  },
+  "Cukinia smażona na oliwie": {
+    "en": "Zucchini fried in olive oil",
+    "ru": "Кабачок на оливковом масле"
+  },
+  "Pieczarki smażone na oliwie": {
+    "en": "Mushrooms fried in olive oil",
+    "ru": "Шампиньоны на оливковом масле"
+  },
+  "Szpinak smażony na oliwie": {
+    "en": "Spinach fried in olive oil",
+    "ru": "Шпинат на оливковом масле"
+  },
+  "Papryka smażona na oliwie": {
+    "en": "Peppers fried in olive oil",
+    "ru": "Перец на оливковом масле"
+  },
+  "Cebula smażona na oliwie": {
+    "en": "Onions fried in olive oil",
+    "ru": "Лук на оливковом масле"
+  },
+  "Bakłażan smażony na oliwie": {
+    "en": "Eggplant fried in olive oil",
+    "ru": "Баклажан на оливковом масле"
+  },
+  "Ziemniaki smażone na oliwie": {
+    "en": "Potatoes fried in olive oil",
+    "ru": "Картофель на оливковом масле"
+  },
+  "Makaron z oliwą": {
+    "en": "Pasta with olive oil",
+    "ru": "Паста с оливковым маслом"
+  },
+  "Szakszuka": {
+    "en": "Shakshuka",
+    "ru": "Шакшука"
+  },
+  "Tost francuski": {
+    "en": "Toast francuski",
+    "ru": "Тост francuski"
+  },
+  "Granola z jogurtem": {
+    "en": "Granola with jogurtem",
+    "ru": "Гранола с jogurtem"
+  },
+  "Musli bez cukru": {
+    "en": "Muesli without cukru",
+    "ru": "Мюсли без cukru"
+  },
+  "Płatki owsiane górskie": {
+    "en": "Jumbo oats",
+    "ru": "Крупная овсянка"
+  },
+  "Płatki owsiane instant": {
+    "en": "Flakes oat instant",
+    "ru": "Хлопья овсяные instant"
+  },
+  "Płatki żytnie": {
+    "en": "Flakes rye",
+    "ru": "Хлопья ржаные"
+  },
+  "Płatki orkiszowe": {
+    "en": "Flakes orkiszowe",
+    "ru": "Хлопья orkiszowe"
+  },
+  "Otręby owsiane": {
+    "en": "Bran oat",
+    "ru": "Отруби овсяные"
+  },
+  "Otręby pszenne": {
+    "en": "Bran pszenne",
+    "ru": "Отруби pszenne"
+  },
+  "Otręby żytnie": {
+    "en": "Bran rye",
+    "ru": "Отруби ржаные"
+  },
+  "Siemię lniane mielone": {
+    "en": "Flaxseed lniane mielone",
+    "ru": "Льняное семя lniane mielone"
+  },
+  "Mieszanka nasion na owsiankę": {
+    "en": "Seed mix for oatmeal",
+    "ru": "Смесь семян для овсянки"
+  },
+  "Lody śmietankowe": {
+    "en": "Vanilla cream ice cream",
+    "ru": "Сливочное мороженое"
+  },
+  "Lody pistacjowe": {
+    "en": "Ice cream pistacjowe",
+    "ru": "Мороженое pistacjowe"
+  },
+  "Lody truskawkowe": {
+    "en": "Ice cream truskawkowe",
+    "ru": "Мороженое truskawkowe"
+  },
+  "Sorbet owocowy": {
+    "en": "Sorbet fruit",
+    "ru": "Сорбет фруктовый"
+  },
+  "Lody bez laktozy": {
+    "en": "Ice cream without laktozy",
+    "ru": "Мороженое без laktozy"
+  },
+  "Lody proteinowe": {
+    "en": "Ice cream proteinowe",
+    "ru": "Мороженое proteinowe"
+  },
+  "Sernik nowojorski": {
+    "en": "Cheesecake nowojorski",
+    "ru": "Чизкейк nowojorski"
+  },
+  "Sernik wiedeński": {
+    "en": "Viennese cheesecake",
+    "ru": "Венский чизкейк"
+  },
+  "Tort czekoladowy": {
+    "en": "Torte chocolate",
+    "ru": "Торт шоколадный"
+  },
+  "Tort bezowy": {
+    "en": "Torte bezowy",
+    "ru": "Торт bezowy"
+  },
+  "Beza Pavlova": {
+    "en": "Meringue Pavlova",
+    "ru": "Безе Pavlova"
+  },
+  "Eklerek": {
+    "en": "Eclair",
+    "ru": "Эклер"
+  },
+  "Ptysie": {
+    "en": "Cream puffs",
+    "ru": "Профитроли"
+  },
+  "Napoleonka": {
+    "en": "Napoleon cake",
+    "ru": "Наполеон"
+  },
+  "Karpatka": {
+    "en": "Karpatka cake",
+    "ru": "Карпатка"
+  },
+  "Szarlotka z kruszonką": {
+    "en": "Apple crumble pie",
+    "ru": "Шарлотка с крошкой"
+  },
+  "Makowiec drożdżowy": {
+    "en": "Yeast poppy-seed roll",
+    "ru": "Дрожжевой маковник"
+  },
+  "Placek drożdżowy": {
+    "en": "Yeast cake",
+    "ru": "Дрожжевой пирог"
+  },
+  "Mazurek": {
+    "en": "Mazurek cake",
+    "ru": "Мазурек"
+  },
+  "Sernik krakowski": {
+    "en": "Cheesecake krakowski",
+    "ru": "Чизкейк krakowski"
+  },
+  "Kremówka wiedeńska": {
+    "en": "Viennese cream slice",
+    "ru": "Венская кремовка"
+  },
+  "Pączek z różą": {
+    "en": "Rose-jam doughnut",
+    "ru": "Пончик с розой"
+  },
+  "Pączek z budyniem": {
+    "en": "Doughnut with budyniem",
+    "ru": "Пончик с budyniem"
+  },
+  "Oponka pączkowa": {
+    "en": "Ring doughnut",
+    "ru": "Пончик-кольцо"
+  },
+  "Faworki": {
+    "en": "Angel wings",
+    "ru": "Хворост"
+  },
+  "Chrust": {
+    "en": "Angel wings pastry",
+    "ru": "Хворост"
+  },
+  "Racuchy z jabłkiem": {
+    "en": "Apple fritters",
+    "ru": "Оладьи с яблоком"
+  },
+  "Naleśniki z Nutellą": {
+    "en": "Pancakes with Nutella",
+    "ru": "Блины с Nutella"
+  },
+  "Naleśniki z dżemem": {
+    "en": "Pancakes with jam",
+    "ru": "Блины с джемом"
+  },
+  "Gofry z bitą śmietaną": {
+    "en": "Waffles with whipped cream",
+    "ru": "Вафли со взбитыми сливками"
+  },
+  "Gofry z owocami": {
+    "en": "Waffles with owocami",
+    "ru": "Вафли с owocami"
+  },
+  "Brownie z orzechami": {
+    "en": "Brownie with nuts",
+    "ru": "Брауни с орехами"
+  },
+  "Ciasteczka maślane": {
+    "en": "Butter cookies",
+    "ru": "Сливочное печенье"
+  },
+  "Ciasteczka owsiane z rodzynkami": {
+    "en": "Cookies oat with rodzynkami",
+    "ru": "Печенье овсяные с rodzynkami"
+  },
+  "Ciastka francuskie": {
+    "en": "Pastries francuskie",
+    "ru": "Слойки francuskie"
+  },
+  "Rożek francuski": {
+    "en": "Pastry horn francuski",
+    "ru": "Рожок francuski"
+  },
+  "Drożdżówka z serem": {
+    "en": "Sweet bun with serem",
+    "ru": "Сдоба с serem"
+  },
+  "Drożdżówka z makiem": {
+    "en": "Sweet bun with makiem",
+    "ru": "Сдоба с makiem"
+  },
+  "Muffin jagodowy": {
+    "en": "Muffin jagodowy",
+    "ru": "Маффин jagodowy"
+  },
+  "Cupcake": {
+    "en": "Cupcake",
+    "ru": "Капкейк"
+  },
+  "Donut glazurowany": {
+    "en": "Donut glazurowany",
+    "ru": "Пончик glazurowany"
+  },
+  "Baton Mars": {
+    "en": "Baton Mars",
+    "ru": "Baton Mars"
+  },
+  "Baton Snickers": {
+    "en": "Baton Snickers",
+    "ru": "Baton Snickers"
+  },
+  "Baton Twix": {
+    "en": "Baton Twix",
+    "ru": "Baton Twix"
+  },
+  "Baton KitKat": {
+    "en": "Baton KitKat",
+    "ru": "Baton KitKat"
+  },
+  "Baton Lion": {
+    "en": "Baton Lion",
+    "ru": "Baton Lion"
+  },
+  "Baton Bounty": {
+    "en": "Baton Bounty",
+    "ru": "Baton Bounty"
+  },
+  "Milka mleczna": {
+    "en": "Milka mleczna",
+    "ru": "Milka mleczna"
+  },
+  "Wedel mleczna": {
+    "en": "Wedel mleczna",
+    "ru": "Wedel mleczna"
+  },
+  "Lindt 70%": {
+    "en": "Lindt 70%",
+    "ru": "Lindt 70%"
+  },
+  "Czekolada z orzechami": {
+    "en": "Chocolate with nuts",
+    "ru": "Шоколад с орехами"
+  },
+  "Czekolada z rodzynkami": {
+    "en": "Chocolate with rodzynkami",
+    "ru": "Шоколад с rodzynkami"
+  },
+  "Michałki": {
+    "en": "Michalki candies",
+    "ru": "Конфеты Михалки"
+  },
+  "Kukułki": {
+    "en": "Cuckoo candies",
+    "ru": "Ириски «кукушки»"
+  },
+  "Krówki": {
+    "en": "Fudge",
+    "ru": "Коровки"
+  },
+  "Irysy": {
+    "en": "Toffees",
+    "ru": "Ириски"
+  },
+  "Landrynki": {
+    "en": "Hard candies",
+    "ru": "Леденцы"
+  },
+  "Mieszanka krówka-irys": {
+    "en": "Fudge-toffee mix",
+    "ru": "Смесь ирисок"
+  },
+  "Chałwa sezamowa": {
+    "en": "Halva sezamowa",
+    "ru": "Халва sezamowa"
+  },
+  "Chałwa słonecznikowa": {
+    "en": "Sunflower halva",
+    "ru": "Подсолнечная халва"
+  },
+  "Rachatłukum": {
+    "en": "Turkish delight",
+    "ru": "Рахат-лукум"
+  },
+  "Żelki misie": {
+    "en": "Gummies misie",
+    "ru": "Мармелад misie"
+  },
+  "Haribo": {
+    "en": "Haribo",
+    "ru": "Haribo"
+  },
+  "Galaretki owocowe": {
+    "en": "Fruit jellies fruit",
+    "ru": "Мармеладки фруктовое"
+  },
+  "Pianki marshmallow": {
+    "en": "Marshmallows marshmallow",
+    "ru": "Зефир marshmallow"
+  },
+  "Beza w czekoladzie": {
+    "en": "Meringue in czekoladzie",
+    "ru": "Безе в czekoladzie"
+  },
+  "Pizza z szynką": {
+    "en": "Ham pizza",
+    "ru": "Пицца с ветчиной"
+  },
+  "Pizza hawajska na cienkim cieście": {
+    "en": "Thin-crust Hawaiian pizza",
+    "ru": "Гавайская пицца на тонком тесте"
+  },
+  "Pizza vege": {
+    "en": "Pizza vege",
+    "ru": "Пицца vege"
+  },
+  "Kebab talerz": {
+    "en": "Kebab talerz",
+    "ru": "Кебаб talerz"
+  },
+  "Kebab box": {
+    "en": "Kebab box",
+    "ru": "Кебаб box"
+  },
+  "Falafel w picie": {
+    "en": "Falafel in picie",
+    "ru": "Фалафель в picie"
+  },
+  "Hummus talerz": {
+    "en": "Hummus talerz",
+    "ru": "Хумус talerz"
+  },
+  "Frytki małe": {
+    "en": "Small fries",
+    "ru": "Картофель фри маленький"
+  },
+  "Frytki duże": {
+    "en": "Large fries",
+    "ru": "Картофель фри большой"
+  },
+  "Krążki cebulowe": {
+    "en": "Rings cebulowe",
+    "ru": "Кольца cebulowe"
+  },
+  "Chicken wings": {
+    "en": "Chicken wings",
+    "ru": "Chicken wings"
+  },
+  "Nuggetsy 6 szt.": {
+    "en": "Chicken nuggets, 6 pcs",
+    "ru": "Наггетсы, 6 шт."
+  },
+  "McChicken (kanapka)": {
+    "en": "McChicken sandwich",
+    "ru": "Сэндвич McChicken"
+  },
+  "Hamburger klasyczny": {
+    "en": "Hamburger klasyczny",
+    "ru": "Гамбургер klasyczny"
+  },
+  "Cheeseburger podwójny": {
+    "en": "Double cheeseburger",
+    "ru": "Двойной чизбургер"
+  },
+  "Wrap vege": {
+    "en": "Wrap vege",
+    "ru": "Ролл vege"
+  },
+  "Sałatka z grillowanym halloumi": {
+    "en": "Grilled halloumi salad",
+    "ru": "Салат с жареным халлуми"
+  },
+  "Zestaw sushi 8 szt.": {
+    "en": "Sushi set, 8 pcs",
+    "ru": "Набор суши, 8 шт."
+  },
+  "Ramen z kurczakiem": {
+    "en": "Chicken ramen",
+    "ru": "Рамен с курицей"
+  },
+  "Pad Thai z krewetkami": {
+    "en": "Pad Thai with prawns",
+    "ru": "Пад-тай с креветками"
+  },
+  "Curry czerwone z kurczakiem": {
+    "en": "Red chicken curry",
+    "ru": "Красное карри с курицей"
+  },
+  "Curry zielone z kurczakiem": {
+    "en": "Green chicken curry",
+    "ru": "Зелёное карри с курицей"
+  },
+  "Ryż jaśminowy do dań azjatyckich": {
+    "en": "Jasmine rice for Asian dishes",
+    "ru": "Жасминовый рис к азиатским блюдам"
+  },
+  "Wonton smażony": {
+    "en": "Wonton fried",
+    "ru": "Вонтон жареный"
+  },
+  "Sajgonki": {
+    "en": "Spring rolls",
+    "ru": "Спринг-роллы"
+  },
+  "Dim sum": {
+    "en": "Dim sum",
+    "ru": "Dim sum"
+  },
+  "Bao bun": {
+    "en": "Bao bun",
+    "ru": "Bao bun"
+  },
+  "Bulion warzywny": {
+    "en": "Broth warzywny",
+    "ru": "Бульон warzywny"
+  },
+  "Bulion drobiowy": {
+    "en": "Broth poultry",
+    "ru": "Бульон куриный"
+  },
+  "Bulion wołowy": {
+    "en": "Broth beef",
+    "ru": "Бульон говяжий"
+  },
+  "Kostka rosołowa (rozpuszczona)": {
+    "en": "Stock cube (prepared)",
+    "ru": "Бульонный кубик (разведённый)"
+  },
+  "Sos pieczeniowy": {
+    "en": "Sauce pieczeniowy",
+    "ru": "Соус pieczeniowy"
+  },
+  "Sos grzybowy": {
+    "en": "Sauce grzybowy",
+    "ru": "Соус grzybowy"
+  },
+  "Sos koperkowy": {
+    "en": "Sauce koperkowy",
+    "ru": "Соус koperkowy"
+  },
+  "Sos chrzanowy": {
+    "en": "Sauce chrzanowy",
+    "ru": "Соус chrzanowy"
+  },
+  "Sos tatarski": {
+    "en": "Sauce tatarski",
+    "ru": "Соус tatarski"
+  },
+  "Sos serowy": {
+    "en": "Sauce serowy",
+    "ru": "Соус serowy"
+  },
+  "Sos śmietanowy": {
+    "en": "Cream sauce",
+    "ru": "Сливочный соус"
+  },
+  "Sos pomidorowy do pizzy": {
+    "en": "Pizza tomato sauce",
+    "ru": "Томатный соус для пиццы"
+  },
+  "Passata rustica": {
+    "en": "Passata rustica",
+    "ru": "Пассата rustica"
+  },
+  "Pesto rosso": {
+    "en": "Pesto rosso",
+    "ru": "Песто rosso"
+  },
+  "Tapenade": {
+    "en": "Tapenade",
+    "ru": "Тапенад"
+  },
+  "Olivada": {
+    "en": "Olivada",
+    "ru": "Оливада"
+  },
+  "Pasta z oliwek": {
+    "en": "Spread/ pasta with oliwek",
+    "ru": "Паста с oliwek"
+  },
+  "Pasta z suszonych pomidorów": {
+    "en": "Sun-dried tomato paste",
+    "ru": "Паста из вяленых томатов"
+  },
+  "Pasta z bakłażana (baba ganoush)": {
+    "en": "Baba ganoush",
+    "ru": "Баба гануш"
+  },
+  "Muhammara": {
+    "en": "Muhammara",
+    "ru": "Мухаммара"
+  },
+  "Labneh": {
+    "en": "Labneh",
+    "ru": "Лабне"
+  },
+  "Skyr waniliowy": {
+    "en": "Skyr vanilla",
+    "ru": "Скир ванильный"
+  },
+  "Skyr truskawkowy": {
+    "en": "Skyr strawberry",
+    "ru": "Скир клубничный"
+  },
+  "Skyr mango": {
+    "en": "Skyr mango",
+    "ru": "Скир mango"
+  },
+  "Tic Tac miętowy": {
+    "en": "Tic Tac mint",
+    "ru": "Tic Tac мятный"
+  },
+  "Tic Tac pomarańczowy": {
+    "en": "Tic Tac orange",
+    "ru": "Tic Tac апельсиновый"
+  },
+  "Mentos miętowy": {
+    "en": "Mentos mint",
+    "ru": "Mentos мятный"
+  },
+  "Halls mentolowe": {
+    "en": "Halls menthol",
+    "ru": "Halls ментоловые"
+  },
+  "Cukierki miętowe": {
+    "en": "Mint sweets",
+    "ru": "Мятные конфеты"
+  },
+  "Drażetki miętowe": {
+    "en": "Mint dragées",
+    "ru": "Мятные драже"
+  }
+}

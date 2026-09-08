@@ -5,15 +5,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date().toISOString();
   const paths = [
     '/',
-    '/o-mnie',
-    '/treningi-dieta',
     '/kontakt',
     '/polityka-prywatnosci',
-    '/program/indywidualny-trening',
-    '/program/swiadome-odzywianie',
-    '/motywacja',
-    '/przepisy',
-    '/sklep',
+    '/regulamin',
   ];
   return paths.map((p) => ({ url: `${base}${p}`, lastModified: now, changeFrequency: 'weekly', priority: p === '/' ? 1 : 0.6 }));
 }

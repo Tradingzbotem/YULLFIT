@@ -8,14 +8,21 @@ datasource db {
 }
 
 model User {
-  id           String   @id
-  email        String   @unique
-  passwordHash String   @map("password_hash")
-  name         String?
-  surname      String?
-  phone        String?
-  country      String?
-  createdAt    DateTime @default(now()) @map("created_at")
+  id                    String    @id
+  email                 String    @unique
+  passwordHash          String    @map("password_hash")
+  name                  String?
+  surname               String?
+  phone                 String?
+  country               String?
+  createdAt             DateTime  @default(now()) @map("created_at")
+  termsAcceptedAt          DateTime? @map("terms_accepted_at")
+  termsVersion             String?   @map("terms_version")
+  privacyAcknowledgedAt    DateTime? @map("privacy_acknowledged_at")
+  privacyVersion           String?   @map("privacy_version")
+  healthConsentGrantedAt   DateTime? @map("health_consent_granted_at")
+  healthConsentVersion     String?   @map("health_consent_version")
+  healthConsentWithdrawnAt DateTime? @map("health_consent_withdrawn_at")
 
   @@map("users")
 }

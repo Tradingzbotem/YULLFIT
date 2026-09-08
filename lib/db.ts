@@ -49,7 +49,19 @@ export interface DbAdapter {
     table: TableName,
     id: string
   ): Promise<boolean>;
+  getEntry<T = unknown>(
+    userId: string,
+    table: TableName,
+    id: string
+  ): Promise<DbRecord<T> | null>;
+  updateEntry<T = unknown>(
+    userId: string,
+    table: TableName,
+    id: string,
+    data: T
+  ): Promise<DbRecord<T> | null>;
   listUsers(table: TableName): Promise<string[]>;
+  deleteAllForUser(userId: string): Promise<void>;
 }
 
 const TABLES: TableName[] = [
@@ -84,6 +96,35 @@ function generateId(): string {
   const randomUUID = maybeCrypto?.randomUUID;
   if (typeof randomUUID === 'function') return randomUUID();
   return `id_${Math.random().toString(36).slice(2)}_${Date.now()}`;
+}
+
+function pad2(value: number): string {
+  return String(value).padStart(2, "0");
+}
+
+function calendarDateFromJs(value: Date): string {
+  const utcMidnight =
+    value.getUTCHours() === 0 &&
+    value.getUTCMinutes() === 0 &&
+    value.getUTCSeconds() === 0 &&
+    value.getUTCMilliseconds() === 0;
+  if (utcMidnight) return value.toISOString().slice(0, 10);
+  return `${value.getFullYear()}-${pad2(value.getMonth() + 1)}-${pad2(value.getDate())}`;
+}
+
+function normalizeRecordDate(date: unknown): string {
+  if (typeof date === "string") {
+    const ymd = /^(\d{4}-\d{2}-\d{2})/.exec(date);
+    if (ymd) return ymd[1];
+    const parsed = new Date(date);
+    if (!Number.isNaN(parsed.getTime())) return calendarDateFromJs(parsed);
+    return date;
+  }
+  try {
+    return calendarDateFromJs(new Date(date as Date));
+  } catch {
+    return String(date);
+  }
 }
 
 function compareByDateAndCreatedAt(a: DbRecord, b: DbRecord, order: Order): number {
@@ -189,10 +230,46 @@ function createFileAdapter(): DbAdapter {
       if (changed) await writeFileDb(db);
       return changed;
     },
+    async getEntry<T = unknown>(userId: string, table: TableName, id: string): Promise<DbRecord<T> | null> {
+      const db = await readFileDb();
+      const row = (db[table]?.[userId] ?? []).find((r) => r.id === id);
+      return (row as DbRecord<T> | undefined) ?? null;
+    },
+    async updateEntry<T = unknown>(
+      userId: string,
+      table: TableName,
+      id: string,
+      data: T
+    ): Promise<DbRecord<T> | null> {
+      const db = await readFileDb();
+      const tableMap = db[table] ?? (db[table] = {} as Record<string, DbRecord[]>);
+      const userArray = tableMap[userId] ?? (tableMap[userId] = []);
+      const index = userArray.findIndex((r) => r.id === id);
+      if (index < 0) return null;
+      const updated: DbRecord<T> = {
+        ...userArray[index],
+        payload: data,
+        date: ensureDateString((data as { date?: string })?.date),
+      };
+      userArray[index] = updated;
+      await writeFileDb(db);
+      return updated;
+    },
     async listUsers(table: TableName): Promise<string[]> {
       const db = await readFileDb();
       const tableMap = db[table] ?? {};
       return Object.keys(tableMap);
+    },
+    async deleteAllForUser(userId: string): Promise<void> {
+      const db = await readFileDb();
+      let changed = false;
+      for (const table of TABLES) {
+        if (db[table]?.[userId]) {
+          delete db[table][userId];
+          changed = true;
+        }
+      }
+      if (changed) await writeFileDb(db);
     },
   };
 }
@@ -260,12 +337,8 @@ function createPgAdapter(): DbAdapter {
       row.created_at = new Date(row.created_at).toISOString();
       // Ensure date is a YYYY-MM-DD string for React rendering
       // Postgres client may return Date object for DATE type depending on parsers
-      if (row && typeof row.date !== 'string') {
-        try {
-          row.date = new Date(row.date).toISOString().slice(0, 10);
-        } catch {
-          row.date = String(row.date);
-        }
+      if (row) {
+        row.date = normalizeRecordDate(row.date);
       }
       return row as DbRecord<typeof data>;
     },
@@ -298,19 +371,9 @@ function createPgAdapter(): DbAdapter {
       const res = await client.query(sql, params);
       const rows = res.rows.map((r) => {
         const createdAtIso = new Date(r.created_at).toISOString();
-        let dateStr: string;
-        if (typeof (r as unknown as { date: unknown }).date === 'string') {
-          dateStr = (r as unknown as { date: string }).date;
-        } else {
-          try {
-            dateStr = new Date((r as unknown as { date: unknown }).date as Date).toISOString().slice(0, 10);
-          } catch {
-            dateStr = String((r as unknown as { date: unknown }).date);
-          }
-        }
         return {
           ...r,
-          date: dateStr,
+          date: normalizeRecordDate((r as unknown as { date: unknown }).date),
           created_at: createdAtIso,
         };
       }) as DbRecord[];
@@ -324,11 +387,47 @@ function createPgAdapter(): DbAdapter {
       const rowCount = (res as unknown as { rowCount?: number }).rowCount ?? 0;
       return rowCount > 0;
     },
+    async getEntry<T = unknown>(userId: string, table: TableName, id: string): Promise<DbRecord<T> | null> {
+      const { client } = await pgEnvPromise!;
+      const sql = `SELECT id, user_id, payload, date, created_at FROM ${table} WHERE id = $1 AND user_id = $2 LIMIT 1`;
+      const res = await client.query(sql, [id, userId]);
+      const row = res.rows[0];
+      if (!row) return null;
+      return {
+        ...row,
+        date: normalizeRecordDate(row.date),
+        created_at: new Date(row.created_at).toISOString(),
+      } as DbRecord<T>;
+    },
+    async updateEntry<T = unknown>(
+      userId: string,
+      table: TableName,
+      id: string,
+      data: T
+    ): Promise<DbRecord<T> | null> {
+      const { client } = await pgEnvPromise!;
+      const date = ensureDateString((data as { date?: string })?.date);
+      const sql = `UPDATE ${table} SET payload = $3, date = $4 WHERE id = $1 AND user_id = $2 RETURNING id, user_id, payload, date, created_at`;
+      const res = await client.query(sql, [id, userId, data, date]);
+      const row = res.rows[0];
+      if (!row) return null;
+      return {
+        ...row,
+        date: normalizeRecordDate(row.date),
+        created_at: new Date(row.created_at).toISOString(),
+      } as DbRecord<T>;
+    },
     async listUsers(table: TableName): Promise<string[]> {
       const { client } = await pgEnvPromise!;
       const sql = `SELECT DISTINCT user_id FROM ${table}`;
       const res = await client.query(sql);
       return res.rows.map((r) => r.user_id as string);
+    },
+    async deleteAllForUser(userId: string): Promise<void> {
+      const { client } = await pgEnvPromise!;
+      for (const table of TABLES) {
+        await client.query(`DELETE FROM ${table} WHERE user_id = $1`, [userId]);
+      }
     },
   };
 }
@@ -403,6 +502,32 @@ export function getDb(): DbAdapter {
         throw err;
       }
     },
+    async getEntry(userId, table, id) {
+      try {
+        return await pg.getEntry(userId, table, id);
+      } catch (err) {
+        if (isPgUnavailableError(err)) {
+          // eslint-disable-next-line no-console
+          console.error('[db] PG_UNAVAILABLE getEntry -> falling back to file', { table, err: String((err as Error)?.message ?? err) });
+          cachedAdapter = file;
+          return file.getEntry(userId, table, id);
+        }
+        throw err;
+      }
+    },
+    async updateEntry(userId, table, id, data) {
+      try {
+        return await pg.updateEntry(userId, table, id, data);
+      } catch (err) {
+        if (isPgUnavailableError(err)) {
+          // eslint-disable-next-line no-console
+          console.error('[db] PG_UNAVAILABLE updateEntry -> falling back to file', { table, err: String((err as Error)?.message ?? err) });
+          cachedAdapter = file;
+          return file.updateEntry(userId, table, id, data);
+        }
+        throw err;
+      }
+    },
     async listUsers(table) {
       try {
         return await pg.listUsers(table);
@@ -412,6 +537,19 @@ export function getDb(): DbAdapter {
           console.error('[db] PG_UNAVAILABLE listUsers -> falling back to file', { table, err: String((err as Error)?.message ?? err) });
           cachedAdapter = file;
           return file.listUsers(table);
+        }
+        throw err;
+      }
+    },
+    async deleteAllForUser(userId) {
+      try {
+        return await pg.deleteAllForUser(userId);
+      } catch (err) {
+        if (isPgUnavailableError(err)) {
+          // eslint-disable-next-line no-console
+          console.error('[db] PG_UNAVAILABLE deleteAllForUser -> falling back to file', { err: String((err as Error)?.message ?? err) });
+          cachedAdapter = file;
+          return file.deleteAllForUser(userId);
         }
         throw err;
       }
@@ -450,6 +588,30 @@ export async function deleteEntry(
 ): Promise<boolean> {
   const db = getDb();
   return db.deleteEntry(userId, table, id);
+}
+
+export async function getEntry<T = unknown>(
+  userId: string,
+  table: TableName,
+  id: string
+): Promise<DbRecord<T> | null> {
+  const db = getDb();
+  return db.getEntry<T>(userId, table, id);
+}
+
+export async function updateEntry<T = unknown>(
+  userId: string,
+  table: TableName,
+  id: string,
+  data: T
+): Promise<DbRecord<T> | null> {
+  const db = getDb();
+  return db.updateEntry<T>(userId, table, id, data);
+}
+
+export async function deleteAllForUser(userId: string): Promise<void> {
+  const db = getDb();
+  return db.deleteAllForUser(userId);
 }
 
 

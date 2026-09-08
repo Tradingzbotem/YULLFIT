@@ -2,39 +2,13 @@ import { NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import { getSessionEmailFromCookie, isAdminEmail } from '@/lib/yullfit/utils';
 import { DB_URL } from '@/lib/env';
-// PROD FIX: używamy bcryptjs dla wstecznej kompatybilności
-import bcrypt from 'bcryptjs';
+import { passwordHashType, verifyPassword } from '@/lib/auth/password';
 
 // LOGIN HOTFIX: force Node runtime and dynamic SSR
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 type LoginBody = { email?: string; password?: string };
-
-// LOGIN HOTFIX: hash type helpers
-const isBcrypt = (h: string) => typeof h === 'string' && /^\$2[aby]\$/.test(h);
-// our legacy scrypt format is typically "scrypt:<salt>:<hex>"; allow raw hex just in case
-const isScrypt = (h: string) => typeof h === 'string' && (h.startsWith('scrypt:') || /^[0-9a-f]{64,}$/i.test(h));
-
-// LOGIN HOTFIX: scrypt verification (legacy)
-async function verifyWithScrypt(plain: string, stored: string): Promise<boolean> {
-  try {
-    const { scrypt } = await import('crypto');
-    const { promisify } = await import('util');
-    const scryptAsync = promisify(scrypt);
-    // stored either "scrypt:<salt>:<hex>" or just hex (fallback)
-    if (stored.startsWith('scrypt:')) {
-      const [, salt, hex] = stored.split(':');
-      if (!salt || !hex) return false;
-      const derived = (await scryptAsync(plain, salt, 64)) as Buffer;
-      return derived.toString('hex') === hex;
-    }
-    const derived = (await scryptAsync(plain, 'legacy', 64)) as Buffer; // minimal fallback salt
-    return derived.toString('hex') === stored;
-  } catch {
-    return false;
-  }
-}
 
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as LoginBody;
@@ -47,7 +21,7 @@ export async function POST(req: Request) {
 
   if (!DB_URL && !process.env.NEON_DATABASE_URL && !process.env.POSTGRES_URL_NON_POOLING) {
     // Fallback demo mode if DB not configured
-    const nextDemo = isAdminEmail(email) ? '/admin' : '/konto';
+    const nextDemo = '/konto';
     const resDemo = NextResponse.json({ ok: true, next: nextDemo });
     resDemo.cookies.set('session', JSON.stringify({ email }), {
       httpOnly: true,
@@ -86,18 +60,14 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: 'Nieprawidłowy email lub hasło' }, { status: 401 });
     }
     const hash = user.password_hash;
-    const hashType = isBcrypt(hash) ? 'bcrypt' : isScrypt(hash) ? 'scrypt' : 'unknown';
+    const hashType = passwordHashType(hash);
     if (hashType === 'unknown') {
       console.error('LOGIN_ERROR', { step: 'verify', email, reason: 'unknown_hash_type', hashType, err: '' });
       return NextResponse.json({ ok: false, error: 'Nieprawidłowy email lub hasło' }, { status: 401 });
     }
     let ok = false;
     try {
-      if (hashType === 'bcrypt') {
-        ok = await bcrypt.compare(password, hash);
-      } else {
-        ok = await verifyWithScrypt(password, hash);
-      }
+      ok = await verifyPassword(password, hash);
     } catch (err) {
       console.error('LOGIN_ERROR', { step: 'verify', email, reason: 'exception', hashType, err: String(err) });
       ok = false;
@@ -106,7 +76,7 @@ export async function POST(req: Request) {
       console.error('LOGIN_ERROR', { step: 'verify', email, reason: 'mismatch', hashType, err: '' });
       return NextResponse.json({ ok: false, error: 'Nieprawidłowy email lub hasło' }, { status: 401 });
     }
-    const next = isAdminEmail(email) ? '/admin' : '/konto';
+    const next = '/konto';
     const res = NextResponse.json({ ok: true, next });
     res.cookies.set('session', JSON.stringify({ email }), {
       httpOnly: true,
@@ -114,7 +84,7 @@ export async function POST(req: Request) {
       path: '/',
       maxAge: 60 * 60 * 24 * 7,
     });
-    console.log('LOGIN_OK', { email, hashType });
+    console.log('LOGIN_OK', { email, hashType, isAdmin: isAdminEmail(email) });
     return res;
   } catch (err) {
     console.error('LOGIN_ERROR', { step: 'unknown', email, reason: 'exception', hashType: null, err: String(err) });
@@ -151,7 +121,7 @@ export async function GET(req: Request) {
       const row = result.rows[0] as { email: string; password_hash: string; created_at: Date } | undefined;
       if (!row) return NextResponse.json({ ok: true, exists: false });
       const hash = row.password_hash;
-      const hashType = isBcrypt(hash) ? 'bcrypt' : isScrypt(hash) ? 'scrypt' : 'unknown';
+      const hashType = passwordHashType(hash);
       return NextResponse.json({ ok: true, exists: true, hashType, createdAt: (row.created_at as any)?.toISOString?.() ?? String(row.created_at) });
     } finally {
       try { await client.end(); } catch { }

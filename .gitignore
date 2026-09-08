@@ -45,3 +45,9 @@ next-env.d.ts
 
 # local data storage for file DB adapter
 /.data/
+
+# user-generated uploads (photos, chat attachments)
+/public/uploads/
+
+# local scratch files
+.tmp-*.png

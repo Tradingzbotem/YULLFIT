@@ -25,7 +25,7 @@ function extFromMime(mime: string): string | null {
 export async function POST(req: Request) {
   const cookieStore = await cookies();
   const userId = getSessionEmailFromCookie(cookieStore.get('session')?.value ?? '') ?? 'demo';
-  const { date, dataUrl } = await req.json();
+  const { date, dataUrl, slot } = (await req.json()) as { date?: string; dataUrl?: string; slot?: string };
   if (!date || !dataUrl || typeof dataUrl !== 'string') {
     return NextResponse.json({ error: 'Invalid payload' }, { status: 400 });
   }
@@ -40,7 +40,8 @@ export async function POST(req: Request) {
   const ym = date.slice(0, 7); // YYYY-MM
   const dir = path.join(process.cwd(), 'public', 'uploads', userId, ym);
   await fs.mkdir(dir, { recursive: true });
-  const filename = `${date}_${Date.now()}${ext}`;
+  const safeSlot = typeof slot === 'string' && /^[a-z]+$/.test(slot) ? slot : 'photo';
+  const filename = `${safeSlot}_${date}_${Date.now()}${ext}`;
   const filePath = path.join(dir, filename);
   await fs.writeFile(filePath, parsed.buffer);
   const url = `/uploads/${encodeURIComponent(userId)}/${ym}/${filename}`;

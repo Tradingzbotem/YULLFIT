@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
   },
   experimental: {},
   eslint: { ignoreDuringBuilds: true },
+  async redirects() {
+    return [
+      { source: '/o-mnie', destination: '/#o-mnie', permanent: true },
+      { source: '/sklep', destination: '/', permanent: true },
+      { source: '/przepisy', destination: '/', permanent: true },
+      { source: '/motywacja', destination: '/', permanent: true },
+      { source: '/treningi-dieta', destination: '/', permanent: true },
+      { source: '/program/indywidualny-trening', destination: '/', permanent: true },
+      { source: '/program/swiadome-odzywianie', destination: '/', permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;
